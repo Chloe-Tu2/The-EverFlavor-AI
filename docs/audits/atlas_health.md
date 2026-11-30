@@ -17,7 +17,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 - **Representation:** dish families and categories 711; countries with three dishes or more 130; countries with a story 145; Indigenous traditions tracked 6
 - **Enrichment:** entries with a story (History or Origin sentences) 2,759; entries with a Wikidata origin 4,194; entries linked to a family 3,780; entries with a culinary region 644; rich dishes 532; fair dishes 1,490; thin dishes 1,847
 - **Preservation:** entries with an Indigenous tradition 29; Indigenous traditions tracked 6
-- **Governance:** 41 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 11 answered by a person; none closed by Claude.
+- **Governance:** 42 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 11 answered by a person; none closed by Claude.
 
 ## Atlas debt
 

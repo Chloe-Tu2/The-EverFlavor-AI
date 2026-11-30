@@ -5,12 +5,12 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Generated at
 
 - Date: 2026-11-30
-- Time: 07:14
-- Git commit: 58ba375+work (compared with 38ce9bc+work, 2026-11-30)
+- Time: 07:57
+- Git commit: 17b12a6+work (compared with 58ba375+work, 2026-11-30)
 
 ## Current status
 
-- Branch: release/0.8.0
+- Branch: walter/version-sources
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
 - Version: 0.8.0
 - Release readiness 0.8: 9 of 9 conditions done
@@ -74,22 +74,22 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 ## Governance
 
-- Review items open: 30
-- Review items added since the last run: 0
+- Review items open: 31
+- Review items added since the last run: 1
 - Review items answered by a person: 11 (items 21, 24, 28, 29, 30, 32, 33, 34, 36, 37, 40)
-- Change since the last run: no change
+- Change since the last run: review items open 30 -> 31
 
 ## Work completed since the last snapshot
 
-- 9789161 Dish photo review by Eva and Chloe recorded and linked; 0.8 is 8 of 9
+- 46a7ed1 v0.8.0: Atlas Foundations
 
 ## What improved
 
-- nothing measured changed
+- review items logged: 41 -> 42
 
 ## What regressed
 
-- nothing
+- review items open: 30 -> 31
 
 ## Human review required
 
