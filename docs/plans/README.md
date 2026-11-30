@@ -33,7 +33,7 @@ How a version moves, as most teams do it:
 | 0.7.1 | **Released** 2026-11-17 (in CHANGELOG; no git tag) | `release/0.7.1` |
 | 0.7.2 | **Released** 2026-11-22 (tag `v0.7.2`) | |
 | After 0.7.2 | **Order of work** (below): foundations first, then discovery | |
-| 0.8.0 | **In review** (2026-11-30: 7 of 9 conditions met; the dish photo review is left, then `apply --write` and `/release`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
+| 0.8.0 | **Ready for the team's go** (2026-11-30: every review done; the team tries `main`, then `/release 0.8.0`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
 | 0.9.0 | **Planned** (below): chat with the chef (moved from 0.8.0 by med27-coder, 2026-11-22), the Africa sprint (38 ready dishes first), Walter's five questions | |
 | 1.0.0 | Final presentation | |
 
@@ -327,7 +327,7 @@ with confidence.
 |---|---|---|---|
 | Coverage | Coverage counting rule confirmed (review item 21), then world coverage shown in the app | person, then Claude | met (2026-11-25): item 21 answered by med27-coder; the landing page shows UN member states with a dish (breadth) and coverage depth |
 | Coverage | README dashboard (with exact counts), metrics and sprint impact reports generated automatically | Claude | met |
-| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | person, then Claude | open |
+| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | person, then Claude | met (2026-11-30): all 1,147 numbered photos reviewed by Eva (1-588) and Chloe (589-1147); 1,087 kept, 60 turned down with a reason; `apply --write` gave 198 dishes a photo for 458 recipes that had none |
 | Images | Cuisine image fallbacks, checked by a person; no broken image path | Claude, then person | met (2026-11-26): all 111 rows reviewed by Eva and med27-coder; 86 kept, each with a free licence and a named author (`data/knowledge/review/cuisine_images.csv`) |
 | Discovery | Related dishes in Check my recipe | Claude | met (branch `release/0.8.0`) |
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | Claude | met: 23 added; the other 88 have no such word yet |
