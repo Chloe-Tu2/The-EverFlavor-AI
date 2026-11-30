@@ -14,6 +14,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ## [Unreleased]
 
+### Added
+
+- **Walter debt, phase 0** (2026-11-30): `scripts/knowledge/version_sources.py` measures how many dishes
+  without a version have a Variations-type section in their own Wikipedia article (769 of 3,619, from the cached
+  articles); whether it may answer Walter's "its versions" is review item 42. Audit only.
+
 ## [0.8.0] - 2026-11-30
 
 **Atlas Foundations.** A person can now browse countries, dishes, maps, photos and related foods with confidence:
