@@ -12,8 +12,9 @@ Run from the project folder, stage by stage (each is resumable):
 
 Staging: data/raw/dish_photos_approved/ (git-ignored): the photos, staging.parquet and sheets/. The check by eye
 goes into data/reference/dish_photo_review.csv (keep = no with a reason), as for every dish photo; `apply` takes
-a photo only when it passed the CLIP check, was not marked "no", and its dish's sheet is listed with a reviewer in
-data/reference/contact_sheet_review.csv (or the older approved_photo_sheets_checked.txt).
+a photo only when it passed the CLIP check, was not marked "no", and a person checked it: its row in
+data/knowledge/review/dish_photo_numbers.csv (from `numbered`) has a reviewer, or its sheet is listed with a reviewer
+in data/reference/contact_sheet_review.csv (or the older approved_photo_sheets_checked.txt).
 """
 from __future__ import annotations
 
@@ -30,6 +31,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import fetch_tools as ft
 from fetch_dish_photos import UA, WIDTH, passes, score_images
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
+from everflavor.review_words import verdict
+
 QUEUE = Path("data/knowledge/media/approved_image_queue.json")
 STAGE = Path("data/raw/dish_photos_approved")
 TABLE = STAGE / "staging.parquet"
@@ -37,6 +41,7 @@ SHEETS = STAGE / "sheets"
 REVIEW = Path("data/reference/dish_photo_review.csv")
 CHECKED = Path("data/reference/approved_photo_sheets_checked.txt")   # older sign-off list, still read
 SIGNED = Path("data/reference/contact_sheet_review.csv")            # sheet, reviewer, date, note
+NUMBERS = Path("data/knowledge/review/dish_photo_numbers.csv")      # one row per numbered photo: keep, reason, reviewer
 PASSED_SHEETS = [f"sheet_{n:03d}.jpg" for n in range(37, 109)]      # the sheets the photo check passed
 PHOTOS = Path("data/processed/dish_photos.parquet")
 PER_SHEET = 16
@@ -127,6 +132,8 @@ def stage_numbered() -> None:
     out.mkdir(exist_ok=True)
     rows = pd.read_csv(SHEETS / "index.csv")
     rows = rows[rows.sheet.isin(PASSED_SHEETS)].reset_index(drop=True)
+    font: ImageFont.FreeTypeFont | ImageFont.ImageFont
+    big: ImageFont.FreeTypeFont | ImageFont.ImageFont
     try:
         font, big = ImageFont.truetype("arial.ttf", 15), ImageFont.truetype("arialbd.ttf", 22)
     except OSError:   # no Arial (Colab, Linux): the built-in font
@@ -149,7 +156,14 @@ def stage_numbered() -> None:
             draw.text((x + 70, y + 278), f"{r.dish_qid}  (old {r.sheet[6:9]})", fill="gray", font=font)
         page.save(out / f"photos_{start // 12 + 1:03d}_numbers_{start + 1}-{start + len(part)}.jpg", quality=85)
     rows[["number", "dish_qid", "dish_label", "sheet"]].to_csv(out / "numbers.csv", index=False)
-    print(len(rows), "photos on", -(-len(rows) // 12), "pages in", out)
+    # the sheet people fill in (in git, so teammates review by pull request); answers already given are kept
+    sheet = rows.rename(columns={"sheet": "old_sheet"})[["number", "dish_qid", "dish_label", "old_sheet"]]
+    old = pd.read_csv(NUMBERS, dtype=str).fillna("") if NUMBERS.exists() else pd.DataFrame(columns=["dish_qid"])
+    kept = {r["dish_qid"]: r for r in old.to_dict("records")}
+    for col in ("keep", "reason", "reviewer"):
+        sheet[col] = [kept.get(q, {}).get(col, "") for q in sheet.dish_qid]
+    sheet.to_csv(NUMBERS, index=False)
+    print(len(rows), "photos on", -(-len(rows) // 12), "pages in", out, "; review sheet", NUMBERS)
 
 
 def checked_sheets() -> set[str]:
@@ -167,11 +181,16 @@ def checked_sheets() -> set[str]:
 def stage_apply() -> None:
     """Add the reviewed photos to dish_photos.parquet: passed the check, not marked "no", on a checked sheet."""
     sheets = checked_sheets()
-    if not sheets:
-        raise SystemExit(f"no sheet in {SIGNED} yet: no sheet has been checked by a person, so nothing is added")
     index = pd.read_csv(SHEETS / "index.csv")
     checked = set(index[index.sheet.isin(sheets)].dish_qid)
-    rejected = set(pd.read_csv(REVIEW).query("keep == 'no'").dish_qid)
+    rejected = set((r := pd.read_csv(REVIEW, dtype=str).fillna(""))[r["keep"].map(verdict) == "no"].dish_qid)
+    if NUMBERS.exists():   # the numbered review sheet: a row with a reviewer is checked; keep = no rejects it
+        n = pd.read_csv(NUMBERS, dtype=str).fillna("")
+        n = n[n.reviewer.str.strip() != ""]
+        checked |= set(n.dish_qid)
+        rejected |= set(n[n["keep"].map(verdict) == "no"].dish_qid)
+    if not checked:
+        raise SystemExit(f"no photo checked yet ({NUMBERS}, {SIGNED}): nothing is added")
     t = pd.read_parquet(TABLE)
     keep = t[t.clip_pass & t.dish_qid.isin(checked) & ~t.dish_qid.isin(rejected)]
     print(f"{len(keep)} photos to add (checked {len(checked)}, rejected by eye {len(rejected & checked)})")

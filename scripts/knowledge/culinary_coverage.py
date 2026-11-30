@@ -32,6 +32,8 @@ from dish_origins import countries_of
 from quality_reports import read, save_md, table
 from story_rules import has_story
 
+from everflavor.review_words import verdict
+
 KNOW = ROOT / "data" / "knowledge"
 OUT = KNOW / "atlas" / "culinary_coverage.json"
 MIN_PEOPLE = 100_000
@@ -76,7 +78,7 @@ def review_sheet(foods: list[dict]) -> dict[tuple[str, str], dict]:
 
 
 def is_reviewed(row: dict) -> bool:
-    return row.get("verdict", "").strip().lower() == "keep" and bool(row.get("reviewer", "").strip())
+    return verdict(row.get("verdict")) == "yes" and bool(row.get("reviewer", "").strip())
 
 
 # Wikidata's names for some UN members -> ours (the Kingdom of the Netherlands is the Netherlands here)

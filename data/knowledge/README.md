@@ -97,6 +97,9 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
 - `review/empty_country_packets.csv`: campaign A's dishes for the six empty UN members whose dishes Wikidata
   knows, with where the atlas has each now; a person writes `verdict` (move, keep or both) and `note`, kept on
   rerun (`scripts/knowledge/empty_country_packets.py`, review item 32).
+- `review/dish_photo_numbers.csv`: the dish photo review (0.8.0), one row per numbered photo of the passed contact
+  sheets (`fetch_approved.py numbered`); a person writes `keep` no and a `reason` for a wrong photo and their name in
+  `reviewer` on every row checked. Answers are kept on rerun; see `docs/governance/how_to_review.md`.
 - `review/cuisine_page_picks.csv`: campaign G's pick sheets, the dish and food articles the cuisine pages of the
   UN members without a dish link, with Wikidata's origin and whether the intro names the country; a person writes
   `verdict` (add or skip) and `note`, kept on rerun (`scripts/knowledge/cuisine_page_picks.py`, review item 38).

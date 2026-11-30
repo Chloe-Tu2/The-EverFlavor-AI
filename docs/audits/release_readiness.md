@@ -1,14 +1,14 @@
-# Release readiness (2026-11-27)
+# Release readiness (2026-11-29)
 
 Done, waiting on a person, open for Claude, per release gate in the planner. From `scripts/knowledge/atlas_health.py`.
 
 ## 0.8 release countdown
 
 - Readiness: 7 of 9 conditions done
-- Reviews left: 1, about 90 minutes in all (estimates)
+- Reviews left: 1, about 96 minutes in all (estimates)
 - Blocked only by: human review
 
-1. **Contact sheets: 72 of 72 passed sheets not yet read**, about 90 minutes. `data/raw/dish_photos_approved/sheets/` (local); a wrong photo goes in `data/reference/dish_photo_review.csv`, a finished sheet in `data/reference/contact_sheet_review.csv`
+1. **Dish photos: 1147 of 1147 numbered photos not yet checked**, about 96 minutes. pages in `data/raw/dish_photo_review_sheets/` (`fetch_approved.py numbered`); answers in `data/knowledge/review/dish_photo_numbers.csv`: `keep` no for a wrong photo, and `reviewer` on every row checked (see docs/governance/how_to_review.md)
 
 ### 0.8.0: 7 of 9 conditions done
 
