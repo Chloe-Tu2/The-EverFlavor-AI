@@ -33,7 +33,7 @@ How a version moves, as most teams do it:
 | 0.7.1 | **Released** 2026-11-17 (in CHANGELOG; no git tag) | `release/0.7.1` |
 | 0.7.2 | **Released** 2026-11-22 (tag `v0.7.2`) | |
 | After 0.7.2 | **Order of work** (below): foundations first, then discovery | |
-| 0.8.0 | **Ready for the team's go** (2026-11-30: every review done; the team tries `main`, then `/release 0.8.0`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
+| 0.8.0 | **Released** 2026-11-30 (tag `v0.8.0`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
 | 0.9.0 | **Planned** (below): chat with the chef (moved from 0.8.0 by med27-coder, 2026-11-22), the Africa sprint (38 ready dishes first), Walter's five questions | |
 | 1.0.0 | Final presentation | |
 
@@ -333,7 +333,7 @@ with confidence.
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | Claude | met: 23 added; the other 88 have no such word yet |
 | Discovery | The store locator works (ZIP search, details, directions) | Claude | met in Python (ZIP, distance, nearest list, card with map link); clustering, "search this area" and "use my location" wait for the MapLibre step |
 | Reviews | Items 24, 28, 29 and 30 (moved dishes, country scores, sprint entries) answered | person | met (2026-11-25): all four answered by med27-coder |
-| Release | CI green; the 0.8 work is merged into `main` as it is verified (2026-11-23, med27-coder: merge as needed); the team tries `main`, approves, then `/release 0.8.0` | person | after the above |
+| Release | CI green; the 0.8 work is merged into `main` as it is verified (2026-11-23, med27-coder: merge as needed); the team tries `main`, approves, then `/release 0.8.0` | person | met (2026-11-30): released on med27-coder's go, CI green |
 
 **0.9.0 beta, Atlas Experience.** Done when a person can explore regions, traditions and food culture, not only
 dishes.

@@ -115,7 +115,7 @@ The average of Walter's five questions their dishes answer (0 to 5); enrichment 
 
 ## Release readiness
 
-### 0.8.0: 8 of 9 conditions done
+### 0.8.0: 9 of 9 conditions done
 
 | Area | Condition | Readiness |
 |---|---:|---:|
@@ -127,7 +127,7 @@ The average of Walter's five questions their dishes answer (0 to 5); enrichment 
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | done |
 | Discovery | The store locator works (ZIP search, details, directions) | done |
 | Reviews | Items 24, 28, 29 and 30 (moved dishes, country scores, sprint entries) answered | done |
-| Release | CI green | last step |
+| Release | CI green | done |
 
 ### 0.9.0: 2 of 10 conditions done
 

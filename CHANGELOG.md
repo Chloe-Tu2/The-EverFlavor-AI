@@ -14,6 +14,13 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-11-30
+
+**Atlas Foundations.** A person can now browse countries, dishes, maps, photos and related foods with confidence:
+163 of 193 UN member states have a dish and world culinary coverage is 70.7% (all three 1.0 coverage targets
+met); 86 cuisine photos and 1,087 dish photos were checked by the team (Eva, Chloe and med27-coder); related
+dishes in Check my recipe; a first store locator; and the review, governance and hosting groundwork behind them.
+
 ### Added
 
 - **The atlas sprint** (decided by med27-coder, 2026-11-22; Africa first): 169 dishes and 75 foods from the Wikipedia
@@ -386,6 +393,7 @@ The first numbered release (beta). It sums up the work since the project started
 - Chosen allergy and diet tags, and the recipe cards, were not styled in Streamlit 1.65.
 - Recipe cards without a photo showed an empty space (for example Poblano Posole); they now show a covered dish.
 
+[0.8.0]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.8.0
 [0.7.2]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.7.2
 [0.7.1]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.7.1
 [0.5.1]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.5.1
