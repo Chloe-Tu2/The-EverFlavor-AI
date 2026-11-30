@@ -120,6 +120,7 @@ from everflavor.restrictions import (
     rule_ids_from_profile,
     rules_in,
 )
+from everflavor.review_words import verdict
 from everflavor.safety import UserProfile
 from everflavor.stores import COUNTRY_CUISINES
 from everflavor.taxonomy import load_taxonomy
@@ -223,7 +224,7 @@ def load_recipes() -> pd.DataFrame:
     # not the sauce): hidden too, so the card falls back to a photo of the dish in general or the no-photo skillet
     recipe_review = ROOT / "data" / "reference" / "recipe_photo_review.csv"
     if recipe_review.exists() and "photo_ok" in df and "recipe_id" in df:
-        turned_down = pd.read_csv(recipe_review).query("keep == 'no'")["recipe_id"]
+        turned_down = (r := pd.read_csv(recipe_review, dtype=str))[r["keep"].map(verdict) == "no"]["recipe_id"]
         df.loc[df["recipe_id"].isin(turned_down), "photo_ok"] = False
     # Free photos of dishes in general (scripts/dish_photos/), only for recipes with no photo of their own and only
     # the dishes the review has not turned down (data/reference/dish_photo_review.csv)
@@ -232,7 +233,7 @@ def load_recipes() -> pd.DataFrame:
         dish_rows = pd.read_parquet(dish_photos, columns=["recipe_id", "dish_qid", "dish_label", "thumb_url", "file_page",
                                                       "credit"])
         if review.exists():
-            refused = pd.read_csv(review).query("keep == 'no'")["dish_qid"]
+            refused = (r := pd.read_csv(review, dtype=str))[r["keep"].map(verdict) == "no"]["dish_qid"]
             dish_rows = dish_rows[~dish_rows["dish_qid"].isin(refused)]
         df = df.merge(dish_rows, on="recipe_id", how="left")
     return df

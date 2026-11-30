@@ -22,6 +22,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(ROOT / "src"))
+
+from everflavor.review_words import verdict
 
 KNOW = ROOT / "data" / "knowledge"
 SHEET = KNOW / "review" / "shared_dish_origins.csv"
@@ -44,7 +47,7 @@ def dropped() -> frozenset[tuple[str, str]]:
         return frozenset()
     with SHEET.open(encoding="utf-8", newline="") as f:
         return frozenset((r["qid"], r["added_country"]) for r in csv.DictReader(f)
-                         if r.get("verdict", "").strip().lower() == "drop")
+                         if verdict(r.get("verdict")) == "no")
 
 
 DECISIONS = ROOT / "data" / "reference" / "dish_decisions.csv"
@@ -103,7 +106,7 @@ def main() -> None:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
-    counted = [r for r in rows if r["verdict"].strip().lower() != "drop"]
+    counted = [r for r in rows if verdict(r["verdict"]) != "no"]
     gained = sorted({r["added_country"] for r in counted if r["first_dish_for_country"] == "yes"})
     per = Counter(r["added_country"] for r in counted)
     multi = sum(1 for d in dishes if added_countries(d))

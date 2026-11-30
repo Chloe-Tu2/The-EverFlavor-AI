@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from image_queue import META, check, fetch_meta
 
 from everflavor.knowledge import _sparql
+from everflavor.review_words import verdict
 
 KNOW = ROOT / "data" / "knowledge"
 OUT = KNOW / "media" / "cuisine_image_queue.json"
@@ -74,8 +75,8 @@ def risk(country: str, file: str, description: str, passes: bool, names: dict[st
 
 
 def is_kept(row: dict) -> bool:
-    # "yes" is what the release countdown asked reviewers to write (2026-11-25); "keep" is the older word
-    return row.get("verdict", "").strip().lower() in ("keep", "yes") and bool(row.get("reviewer", "").strip())
+    # yes, keep and the other approval words (everflavor.review_words), with a reviewer's name
+    return verdict(row.get("verdict")) == "yes" and bool(row.get("reviewer", "").strip())
 
 
 def main() -> None:

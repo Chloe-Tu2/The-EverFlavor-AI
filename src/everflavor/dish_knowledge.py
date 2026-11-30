@@ -11,6 +11,8 @@ import re
 from collections.abc import Iterable
 from pathlib import Path
 
+from everflavor.review_words import verdict
+
 # Translations and romanisations in brackets: "(Swedish: Britatarta)", "(Chinese: ...)", "(lit. 'black beans')"
 _LANGUAGE_BRACKET = re.compile(r"\s*\((?:[A-Z][a-z]+(?:[ -][A-Za-z]+)?:|lit\.|literally|pronounced|IPA)[^()]*\)")
 # Brackets that hold another script (Chinese, Arabic, Greek ...): a name the reader cannot use
@@ -194,7 +196,7 @@ def review_drops(path: str | Path) -> frozenset[str]:
         return frozenset()
     import csv
     with path.open(encoding="utf-8", newline="") as f:
-        return frozenset(row["text"] for row in csv.DictReader(f) if row.get("verdict", "").strip().lower() == "drop")
+        return frozenset(row["text"] for row in csv.DictReader(f) if verdict(row.get("verdict")) == "no")
 
 
 def load_dishes(path: str | Path) -> list[dict]:
