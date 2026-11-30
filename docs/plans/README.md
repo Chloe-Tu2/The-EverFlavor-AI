@@ -30,10 +30,10 @@ How a version moves, as most teams do it:
 | Version | State | Branch |
 |---|---|---|
 | 0.5.1 | **Released** 2026-10-22 (merged into `main`, tag `v0.5.1`) | `release/0.5.1` |
-| 0.7.1 | **Ready to release** 2026-11-17: the 0.5.2 and 0.6.3 work and PRs #10 to #20 are on `main`; version, CHANGELOG, What's new and READMEs updated; the tag waits for med27-coder's go | `release/0.7.1` |
-| 0.7.2 | Next: speed (scene files cached), `st.iframe` for the kitchen, a clearer profile button, UI clean-up, Check my recipe phases 2-3, an "Open in maps" button. Local branch `fix/0.7.2-repairs` (not pushed, 2026-11-17): scene files cached, profile button, Open in maps | |
+| 0.7.1 | **Released** 2026-11-17 (in CHANGELOG; no git tag) | `release/0.7.1` |
+| 0.7.2 | **Released** 2026-11-22 (tag `v0.7.2`) | |
 | After 0.7.2 | **Order of work** (below): foundations first, then discovery | |
-| 0.8.0 | **Planned** (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
+| 0.8.0 | **In review** (2026-11-30: 7 of 9 conditions met; the dish photo review is left, then `apply --write` and `/release`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
 | 0.9.0 | **Planned** (below): chat with the chef (moved from 0.8.0 by med27-coder, 2026-11-22), the Africa sprint (38 ready dishes first), Walter's five questions | |
 | 1.0.0 | Final presentation | |
 
