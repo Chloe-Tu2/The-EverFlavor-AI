@@ -155,6 +155,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 - World culinary coverage: a country with no culinary regions in the place tree has no level 2, and its
   regional-styles check does not apply (instead of counting as met).
 
+### Fixed
+
+- **Check my recipe uses half the memory** (hosting measurement, 2026-11-30): the household weights are read
+  from their saved 1 MB copy (`data/processed/usda_portions.json`, made once from the USDA SR Legacy zip) instead of
+  parsing the zip on every start. Peak memory falls from about 2.1 GB to 1.1 GB, and the first check from 5 s to 1 s.
+
 ## [0.7.2] - 2026-11-22
 
 Phase 0 of the roadmap (the safety refactor), finished; the first step of phase 1; three 0.7.2 repairs; the
