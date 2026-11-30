@@ -4,7 +4,7 @@ Where every campaign stands, in the planner's order: the number now, the next ta
 
 **Debt first.** Debt per country did not fall since the last snapshot (3.15 -> 3.15), so the charter's rule applies: reduce the debt (Q1, Q2, Walter, Q4) before further expansion, so Q1 comes first.
 
-**Debt velocity** since 58ba375+work (2026-11-30): atlas debt 538 -> 538 (+0); no culinary region 116 -> 116 (+0); no story 26 -> 26 (+0); no family 17 -> 17 (+0); one dish only 28 -> 28 (+0); no photo 45 -> 45 (+0); weak Walter 3 -> 3 (+0).
+**Debt velocity** since 17b12a6+work (2026-11-30): atlas debt 538 -> 538 (+0); no culinary region 116 -> 116 (+0); no story 26 -> 26 (+0); no family 17 -> 17 (+0); one dish only 28 -> 28 (+0); no photo 45 -> 45 (+0); weak Walter 3 -> 3 (+0).
 
 **Debt reduction efficiency:** no new dishes; +0 debt points removed (+0.00 per country)
 
@@ -14,7 +14,7 @@ Where every campaign stands, in the planner's order: the number now, the next ta
 | F. Southern Africa 50% | 39.8% | 50% | 10.2 points | none |
 | C. Oceania 35% | 35.2% | 35% | met | none |
 | Q2b. New story sources | 26 countries without a story | 0 | 26 | a new free story source (Q2a, the existing sources, is largely exhausted) |
-| Walter debt | 3 weak countries; average 3.61 of 5 | 0 weak | 3 | none |
+| Walter debt | 3 weak countries; average 3.75 of 5 | 0 weak | 3 | none |
 | Q4. Family recovery | 17 countries without a family | 0 | 17 | none |
 | Q3. Image completion | 45 countries without a photo | 0 | 45 | a person approves every photo |
 | G. Manual country research | 30 UN members without a dish | 0 | 30 members | a person or a new approved source (A's automatic routes are exhausted) |
@@ -49,7 +49,7 @@ A campaign is complete only when every condition holds (med27-coder, 2026-11-25)
 | Q1. Regional source discovery | countries without regional data at most 90 (phase 1, Wikidata links) | 116 | no |
 | Q1. Regional source discovery | at most 50 (phase 2, needs a second regional source) | 116 | no |
 | F. Southern Africa 50% | coverage at least 50% | 39.8% | no |
-| F. Southern Africa 50% | average Walter score at least 4.0 | 3.5 | no |
+| F. Southern Africa 50% | average Walter score at least 4.0 | 3.51 | no |
 | F. Southern Africa 50% | every covered country has regional data | all have it | yes |
 | C. Oceania 35% | coverage at least 35% | 35.2% | yes |
 | C. Oceania 35% | no Oceania country among the 10 highest-debt countries | Samoa, Marshall Islands | no |

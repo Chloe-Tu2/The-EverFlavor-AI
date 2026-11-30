@@ -7,7 +7,8 @@ dishes and its versions, each from a sourced field only. Audit only: nothing is 
 - Where is it from: a country, and Wikidata's origin or a culinary region.
 - Why it matters: a story sentence (History, Origin, Culture), a UNESCO or heritage listing, or a fun-fact candidate.
 - Similar dishes: a next dish to try along the Food Graph (discovery_paths.json).
-- Its versions: Wikidata variants (walter_context.json).
+- Its versions: Wikidata variants (walter_context.json), or since review item 42 (2026-11-30) a Variations-type
+  section of the dish's own Wikipedia article (dish_versions.json, scripts/knowledge/version_sources.py).
 
 Writes docs/audits/walter_five_questions.md and data/knowledge/quality/walter_gap_queue.json (dishes missing an
 answer, those with the most linked recipes first).
@@ -31,13 +32,13 @@ KNOW = ROOT / "data" / "knowledge"
 QUESTIONS = ["what is it", "where is it from", "why it matters", "similar dishes", "its versions"]
 
 
-def answers(d: dict, walter: dict, paths: dict) -> dict[str, bool]:
+def answers(d: dict, walter: dict, paths: dict, versions: dict | None = None) -> dict[str, bool]:
     w = walter.get(d["qid"], {})
     return {"what is it": bool(d.get("summary")),
             "where is it from": bool(d.get("country")) and bool(d.get("origin") or d.get("region")),
             "why it matters": bool(has_story(d) or d.get("heritage") or d.get("fun_fact_candidates")),
             "similar dishes": bool(paths.get(d["qid"], {}).get("next")),
-            "its versions": bool(w.get("variants") or w.get("variants_not_in_everflavor"))}
+            "its versions": bool(w.get("variants") or w.get("variants_not_in_everflavor") or d["qid"] in (versions or {}))}
 
 
 def main() -> None:
@@ -46,7 +47,9 @@ def main() -> None:
     recipes = {q: v["recipes"] for q, v in read(KNOW / "dish_recipe_counts.json")["dishes"].items()}
     dishes = [json.loads(line) for line in (KNOW / "dishes.jsonl").open(encoding="utf-8")]
     dishes = [d for d in dishes if d.get("kind") == "dish"]
-    got = {d["qid"]: answers(d, walter, paths) for d in dishes}
+    file = KNOW / "dish_versions.json"   # review item 42
+    versions = read(file)["dishes"] if file.exists() else {}
+    got = {d["qid"]: answers(d, walter, paths, versions) for d in dishes}
     per_q = {q: sum(a[q] for a in got.values()) for q in QUESTIONS}
     full = Counter(sum(a.values()) for a in got.values())
     queue = sorted(({"qid": d["qid"], "name": d["name"], "country": d["country"], "recipes": recipes.get(d["qid"], 0),

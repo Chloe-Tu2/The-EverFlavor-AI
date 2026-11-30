@@ -690,11 +690,31 @@ def graph_link(node: FoodNode) -> str:
     return plain(node.name)
 
 
+@st.cache_resource
+def article_versions() -> dict[str, dict]:
+    """Review item 42 (med27-coder, 2026-11-30): a dish's versions in its own Wikipedia article's words
+    (data/knowledge/dish_versions.json, scripts/knowledge/version_sources.py); {} when the file is not there."""
+    path = ROOT / "data" / "knowledge" / "dish_versions.json"
+    return json.loads(path.read_text(encoding="utf-8")).get("dishes", {}) if path.exists() else {}
+
+
+def article_versions_note(qid: str) -> None:
+    """The article's versions section, quoted with its credit, for a dish Wikidata gives no versions."""
+    v = article_versions().get(qid)
+    if v:
+        st.markdown(f"**Versions:** {plain(v['text'])}")
+        st.caption(f"From the \"{plain(v['heading'])}\" section of Wikipedia's article, in its own words: "
+                   f"[{plain(v['credit'])}]({v['url']}), {plain(v['licence'])}.")
+
+
 def dish_family(dish: str, where: object) -> None:
     """The dish's family, its versions and "more like this", only from the graph's edges (Wikidata's "subclass
-    of" via notebook 15): no recommendation is made up, and a dish with no edges shows nothing."""
+    of" via notebook 15): no recommendation is made up, and a dish with no edges shows nothing. With no versions
+    there, the versions section of the dish's own Wikipedia article, quoted (review item 42)."""
     graph, qid = food_graph(), graph_dish(dish, where)
     if graph is None or f"dish:{qid}" not in graph.nodes:
+        if qid:
+            article_versions_note(qid)
         return
     kinds = [*graph.variant_of(qid), *graph.families_of(qid)][:3]
     versions = graph.variants_of(qid)[:8]
@@ -714,6 +734,8 @@ def dish_family(dish: str, where: object) -> None:
     if lines:
         st.markdown("  \n".join(lines))
         st.caption("From Wikidata's \"subclass of\" links (CC0), as Wikidata groups them; nothing here is guessed.")
+    if not versions and not siblings:
+        article_versions_note(qid)
 
 
 def graph_dish(dish: str, where: object) -> str:
