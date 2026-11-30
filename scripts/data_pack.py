@@ -11,7 +11,7 @@ pack holds what the start-up check asks for.
 
 **Licences:** several recipe sources may not be republished (docs/sources.md: Food.com is for research use).
 A pack is for the team's own computers or private storage only, never a public release or a public repository,
-until a person has checked each source's terms (docs/plans/local/HOSTING.md, section 3).
+until a person has checked each source's terms (the team's hosting plan, not yet shared).
 """
 from __future__ import annotations
 
