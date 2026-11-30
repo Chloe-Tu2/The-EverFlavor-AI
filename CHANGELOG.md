@@ -134,6 +134,10 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   numbered review pages of the 72 passed contact sheets (1,147 photos, 12 a page, `numbers.csv` maps a number to
   its dish), and `apply` now reads the finished sheets from `data/reference/contact_sheet_review.csv`, the file the
   release countdown asks for (before, only an older text file, so a finished review would have linked nothing).
+- **The photo `apply` step links photos to recipes** (2026-11-29): each kept photo goes to the photo-less recipes
+  the app links to its dish (the same match as the recipe cards, now `recipe_dish_links.match_recipes`); no
+  recipe's own photo is replaced. `apply` only counts, `apply --write` adds with a dated backup, `apply --preview`
+  sizes the review (all 1,144 passed photos kept: 210 dishes, 483 recipes).
 - **Team review kit** (2026-11-29): `docs/governance/how_to_review.md` lists every review sheet, what to open,
   the answer words and an example row. The dish photo review is one row per numbered photo in
   `data/knowledge/review/dish_photo_numbers.csv`, so teammates can split it and answer by pull request; `apply`

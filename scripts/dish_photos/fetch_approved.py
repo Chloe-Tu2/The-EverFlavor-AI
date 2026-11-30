@@ -8,7 +8,8 @@ Run from the project folder, stage by stage (each is resumable):
     python -I scripts/dish_photos/fetch_approved.py score      # CLIP clip_score, rank_score, nonfood
     python -I scripts/dish_photos/fetch_approved.py sheets     # contact sheets of 16 for the check by eye
     python -I scripts/dish_photos/fetch_approved.py numbered   # numbered review pages of the passed sheets
-    python -I scripts/dish_photos/fetch_approved.py apply      # after the review: the photos people kept
+    python -I scripts/dish_photos/fetch_approved.py apply      # after the review: counts what would be added
+    python -I scripts/dish_photos/fetch_approved.py apply --write   # adds the photos people kept (dated backup)
 
 Staging: data/raw/dish_photos_approved/ (git-ignored): the photos, staging.parquet and sheets/. The check by eye
 goes into data/reference/dish_photo_review.csv (keep = no with a reason), as for every dish photo; `apply` takes
@@ -178,8 +179,15 @@ def checked_sheets() -> set[str]:
     return sheets
 
 
-def stage_apply() -> None:
-    """Add the reviewed photos to dish_photos.parquet: passed the check, not marked "no", on a checked sheet."""
+def stage_apply(write: bool = False, preview: bool = False) -> None:
+    """Add the reviewed photos to dish_photos.parquet: passed the check, not marked "no", and checked by a person.
+
+    Each kept photo goes to the recipes the app links to its dish (recipe_dish_links.match_recipes, the app's own
+    match) that have no photo yet, so no recipe's own photo or earlier dish photo is replaced. Without `--write` it
+    only counts; `--write` keeps a dated copy of the old table first. `--preview` counts as if every photo that
+    passed the CLIP check were kept (to size the review; it never writes)."""
+    if preview and write:
+        raise SystemExit("--preview never writes")
     sheets = checked_sheets()
     index = pd.read_csv(SHEETS / "index.csv")
     checked = set(index[index.sheet.isin(sheets)].dish_qid)
@@ -189,17 +197,46 @@ def stage_apply() -> None:
         n = n[n.reviewer.str.strip() != ""]
         checked |= set(n.dish_qid)
         rejected |= set(n[n["keep"].map(verdict) == "no"].dish_qid)
+    t = pd.read_parquet(TABLE)
+    if preview:
+        checked, rejected = set(t.dish_qid), set()
     if not checked:
         raise SystemExit(f"no photo checked yet ({NUMBERS}, {SIGNED}): nothing is added")
-    t = pd.read_parquet(TABLE)
     keep = t[t.clip_pass & t.dish_qid.isin(checked) & ~t.dish_qid.isin(rejected)]
-    print(f"{len(keep)} photos to add (checked {len(checked)}, rejected by eye {len(rejected & checked)})")
-    # recipes get these photos through the app's dish match; the table links a photo to the dish's recipes
-    raise SystemExit("apply is written for after the review; link recipes and append when the team asks")
+    print(f"{len(keep)} photos kept (checked {len(checked)}, rejected by eye {len(rejected & checked)})")
+    new = recipe_rows(keep)
+    print(f"{new.dish_qid.nunique()} dishes give a photo to {len(new):,} recipes that had none "
+          f"({len(keep) - new.dish_qid.nunique()} kept photos have no photo-less recipe)")
+    if not write:
+        print("counted only; run `apply --write` to add them")
+        return
+    old = pd.read_parquet(PHOTOS)
+    backup = PHOTOS.with_name(f"dish_photos_before_apply_{pd.Timestamp.today():%Y-%m-%d}.parquet")
+    if not backup.exists():
+        old.to_parquet(backup, index=False)
+    ft.save_table(pd.concat([old, new[old.columns]], ignore_index=True), PHOTOS)
+    print(f"added {len(new):,} rows to {PHOTOS} (copy of the old table: {backup.name})")
+
+
+def recipe_rows(keep: pd.DataFrame) -> pd.DataFrame:
+    """One dish_photos row per photo-less recipe the app links to a kept photo's dish."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "knowledge"))
+    from fetch_dish_photos import existing_dish_photos, photoless_recipes
+    from recipe_dish_links import match_recipes
+    links = match_recipes()
+    links = links[links.qid.isin(set(keep.dish_qid))]
+    free = set(photoless_recipes().recipe_id) - set(existing_dish_photos().recipe_id)
+    links = links[links.recipe_id.isin(free)].drop_duplicates("recipe_id")
+    cols = ["dish_qid", "dish_label", "image_file", "thumb_url", "file_page", "license", "author", "credit"]
+    rows = links[["recipe_id", "qid"]].merge(keep[cols], left_on="qid", right_on="dish_qid")
+    return rows[["recipe_id", *cols]].reset_index(drop=True)
 
 
 if __name__ == "__main__":
     stages = {"download": stage_download, "score": stage_score, "sheets": stage_sheets, "numbered": stage_numbered, "apply": stage_apply}
-    if len(sys.argv) != 2 or sys.argv[1] not in stages:
-        raise SystemExit(f"usage: fetch_approved.py {{{'|'.join(stages)}}}")
-    stages[sys.argv[1]]()
+    if len(sys.argv) < 2 or sys.argv[1] not in stages:
+        raise SystemExit(f"usage: fetch_approved.py {{{'|'.join(stages)}}} [--write|--preview for apply]")
+    if sys.argv[1] == "apply":
+        stage_apply(write="--write" in sys.argv, preview="--preview" in sys.argv)
+    else:
+        stages[sys.argv[1]]()
