@@ -1,6 +1,6 @@
 {
  "by": "scripts/knowledge/enrichment_impact.py",
- "generated_at": "2026-11-25",
+ "generated_at": "2026-11-30",
  "baseline": "d14d0fd",
  "coverage": {
   "world culinary coverage (%)": 70.7,

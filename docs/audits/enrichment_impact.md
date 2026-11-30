@@ -1,4 +1,4 @@
-# Enrichment impact (2026-11-25)
+# Enrichment impact (2026-11-30)
 
 Did the fetches improve the atlas? `scripts/knowledge/enrichment_impact.py` compares the knowledge files at `d14d0fd` (before the atlas sprints (v0.7.2, PR 43)) with today's. A dish with a country, a family and a story explains more than five names: the rows below count those, not only dishes. **Audit only.**
 
