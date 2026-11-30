@@ -1485,8 +1485,12 @@ def usda_data() -> tuple[pd.DataFrame, dict] | None:
     saved = DATA / "usda_portions.json"   # the demo data's copy of the household weights (scripts/demo_extras.py)
     if not table.exists():
         return None
-    if any(folder.glob("*sr_legacy*")):
-        return pd.read_csv(table), usda_portions(folder)
+    # The saved copy first: parsing the SR Legacy zip costs about 830 MB of memory for a 1 MB table (hosting
+    # measurement, 2026-11-30); SR Legacy is a frozen 2018 release, so the copy, made once, never goes stale
+    if not saved.exists() and any(folder.glob("*sr_legacy*")):
+        weights = usda_portions(folder)
+        saved.write_text(json.dumps({str(k): v for k, v in weights.items()}), encoding="utf-8")
+        return pd.read_csv(table), weights
     if saved.exists():
         weights = json.loads(saved.read_text(encoding="utf-8"))
         return pd.read_csv(table), {int(fdc): dict(units) for fdc, units in weights.items()}
