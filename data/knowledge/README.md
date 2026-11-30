@@ -95,6 +95,8 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
   `quality/family_recovery_queue.json` and `atlas/regional_source_candidates.json`: the Q2, Q4 and Q1 queues;
   `quality/story_source_candidates.json`: Q2b, other-language history sections (headings only, item 41);
   `quality/version_source_candidates.json`: Walter debt, Variations-type sections of the dish's own article (item 42).
+- `dish_versions.json`: review item 42 applied: 694 dishes' versions in their Wikipedia article's own words, with
+  credit (`scripts/knowledge/version_sources.py`); the dish page and Walter's coverage use it.
 - `review/empty_country_packets.csv`: campaign A's dishes for the six empty UN members whose dishes Wikidata
   knows, with where the atlas has each now; a person writes `verdict` (move, keep or both) and `note`, kept on
   rerun (`scripts/knowledge/empty_country_packets.py`, review item 32).

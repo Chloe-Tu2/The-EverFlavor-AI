@@ -5,12 +5,12 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Generated at
 
 - Date: 2026-11-30
-- Time: 07:57
-- Git commit: 17b12a6+work (compared with 58ba375+work, 2026-11-30)
+- Time: 08:11
+- Git commit: 68211cb+work (compared with 17b12a6+work, 2026-11-30)
 
 ## Current status
 
-- Branch: walter/version-sources
+- Branch: walter/apply-item-42
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
 - Version: 0.8.0
 - Release readiness 0.8: 9 of 9 conditions done
@@ -61,8 +61,8 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 - entries with a story: 2759
 - entries with a Wikidata origin: 4194
-- Walter coverage score: 3.61
-- Change since the last run: no change
+- Walter coverage score: 3.75
+- Change since the last run: Walter coverage score 3.61 -> 3.75
 
 ## Preservation
 
@@ -74,22 +74,24 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 ## Governance
 
-- Review items open: 31
-- Review items added since the last run: 1
-- Review items answered by a person: 11 (items 21, 24, 28, 29, 30, 32, 33, 34, 36, 37, 40)
-- Change since the last run: review items open 30 -> 31
+- Review items open: 30
+- Review items added since the last run: 0
+- Review items answered by a person: 12 (items 21, 24, 28, 29, 30, 32, 33, 34, 36, 37, 40, 42)
+- Change since the last run: review items open 31 -> 30; review items answered 11 -> 12
 
 ## Work completed since the last snapshot
 
-- 46a7ed1 v0.8.0: Atlas Foundations
+- 19e375f Walter debt phase 0: Variations sections could answer 'its versions' for 769 dishes (item 42)
 
 ## What improved
 
-- review items logged: 41 -> 42
+- Walter coverage score: 3.61 -> 3.75
+- review items answered: 11 -> 12
+- review items open: 31 -> 30
 
 ## What regressed
 
-- review items open: 30 -> 31
+- nothing
 
 ## Human review required
 
