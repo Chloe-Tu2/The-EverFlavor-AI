@@ -63,6 +63,7 @@ from dish_info import (  # app/dish_info.py: the dish page's nutrition
     nutrition_facts,
     nutrition_line,
 )
+from fresh_tab import fresh_tab  # app/fresh_tab.py: the Fresh check tab (concept)
 from themes import (  # app/themes.py: each kitchen's page colors
     NIGHT_COLORS,
     THEMES,
@@ -362,6 +363,7 @@ div[data-baseweb="input"] input, textarea, div[data-baseweb="select"] * {{ color
 [data-testid="stTab"][data-key="0"] p::before {{ background-image: url('{art("icon_find")}'); }}
 [data-testid="stTab"][data-key="1"] p::before {{ background-image: url('{art("icon_check")}'); }}
 [data-testid="stTab"][data-key="2"] p::before {{ background-image: url('{art("icon_map")}'); }}
+[data-testid="stTab"][data-key="3"] p::before {{ background-image: url('{art("icon_fresh")}'); }}
 [data-testid="stTab"] p {{ font-size: var(--fs-3); }}
 /* The "I can't eat" tabs (Allergies, Foods I don't eat): plain and small, without the main tabs' icons and card */
 [class*="st-key-food-tabs"] [data-testid="stTabs"], .st-key-dish-tabs [data-testid="stTabs"] {{ background: none; border: none; box-shadow: none; padding: 0; }}
@@ -2001,7 +2003,8 @@ set_profile = [*map(nice, avoid), *map(nice_diet, diets), *(["vegetarian"] if ve
 st.markdown(f'<button class="open-profile" type="button">Your profile: '
             f'{html.escape(", ".join(set_profile)) if set_profile else "nothing set yet"} · edit</button>',
             unsafe_allow_html=True)
-find_tab, check_tab, map_tab = st.tabs(["Find recipes", "Check my recipe", "Map: Houston"])   # icons from the CSS
+find_tab, check_tab, map_tab, fresh_tab_place = st.tabs(["Find recipes", "Check my recipe", "Map: Houston",
+                                                         "Fresh check"])   # icons from the CSS
 
 with find_tab:
     pool: pd.DataFrame = recipes
@@ -2430,6 +2433,10 @@ with st.container(key="walter-corner"), st.popover(f"Ask {WAITER}, your waiter")
 
 # ---------- Footer: disclaimer and contributors ----------
 REPO = "https://github.com/Chloe-Tu2/The-EverFlavor-AI"
+with fresh_tab_place:
+    # Fresh check (concept, 2026-11-29): the answer comes from everflavor.freshness_check; the photo is never saved
+    fresh_tab(chef_says)
+
 CONTRIBUTORS = ["Chloe-Tu2", "Evaabou20", "med27-coder"]   # GitHub accounts of the team (Team EverGlow)
 st.markdown(f"""
 <footer class="site-footer">

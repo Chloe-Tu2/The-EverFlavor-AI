@@ -500,7 +500,20 @@ def no_photo() -> Image.Image:
     return img
 
 
-ICONS = {"bell": icon_bell, "cloche": icon_cloche, "find": icon_find, "check": icon_check, "map": icon_map, "settings": icon_settings, "timer": icon_timer,
+def icon_fresh() -> Image.Image:
+    """Fresh check (concept, 2026-11-29): a red apple with a leaf under a magnifying glass."""
+    img, d = _canvas()
+    d.ellipse([1, 5, 11, 16], fill=RED, outline=INK)                    # apple
+    d.ellipse([3, 7, 5, 9], fill="#F28B7E")                             # its shine
+    d.line([(6, 2), (6, 5)], fill="#5A3A2A")                            # stem
+    d.ellipse([7, 1, 11, 4], fill=GREEN, outline=GREEN_DARK)            # leaf
+    d.ellipse([8, 7, 17, 16], fill="#DCEEF7", outline=INK)              # lens over the apple
+    d.arc([9, 8, 16, 15], 200, 290, fill=PLATE)                         # glint
+    d.line([(15, 15), (19, 19)], fill=STEEL_DARK, width=2)              # handle
+    return img
+
+
+ICONS = {"bell": icon_bell, "cloche": icon_cloche, "find": icon_find, "check": icon_check, "map": icon_map, "fresh": icon_fresh, "settings": icon_settings, "timer": icon_timer,
          "flame": icon_flame, "protein": icon_protein, "safe": icon_safe, "alert": icon_alert, "empty": icon_empty}
 
 
