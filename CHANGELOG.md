@@ -134,6 +134,10 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   numbered review pages of the 72 passed contact sheets (1,147 photos, 12 a page, `numbers.csv` maps a number to
   its dish), and `apply` now reads the finished sheets from `data/reference/contact_sheet_review.csv`, the file the
   release countdown asks for (before, only an older text file, so a finished review would have linked nothing).
+- **Fresh check tab (concept, on a branch for the team)**: take or upload a photo of a fruit, a vegetable or a fish
+  eye and see how fresh it looks, from notebook 05's freshness models (local only). The answer leans to caution
+  (spoiled from a 25% mean probability, "not sure" when the three models disagree), answers only for the items
+  the models learned, always says it only judges looks, and the photo is never saved. New pixel icon.
 - **The photo `apply` step links photos to recipes** (2026-11-29): each kept photo goes to the photo-less recipes
   the app links to its dish (the same match as the recipe cards, now `recipe_dish_links.match_recipes`); no
   recipe's own photo is replaced. `apply` only counts, `apply --write` adds with a dated backup, `apply --preview`
