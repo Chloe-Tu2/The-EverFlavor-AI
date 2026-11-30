@@ -1,22 +1,21 @@
-# Release readiness (2026-11-29)
+# Release readiness (2026-11-30)
 
 Done, waiting on a person, open for Claude, per release gate in the planner. From `scripts/knowledge/atlas_health.py`.
 
 ## 0.8 release countdown
 
-- Readiness: 7 of 9 conditions done
-- Reviews left: 1, about 96 minutes in all (estimates)
-- Blocked only by: human review
+- Readiness: 8 of 9 conditions done
+- Reviews left: 0, about 0 minutes in all (estimates)
+- No review left: run `/release` once CI is green
 
-1. **Dish photos: 1147 of 1147 numbered photos not yet checked**, about 96 minutes. pages in `data/raw/dish_photo_review_sheets/` (`fetch_approved.py numbered`); answers in `data/knowledge/review/dish_photo_numbers.csv`: `keep` no for a wrong photo, and `reviewer` on every row checked (see docs/governance/how_to_review.md)
 
-### 0.8.0: 7 of 9 conditions done
+### 0.8.0: 8 of 9 conditions done
 
 | Area | Condition | Readiness |
 |---|---:|---:|
 | Coverage | Coverage counting rule confirmed (review item 21), then world coverage shown in the app | done |
 | Coverage | README dashboard (with exact counts), metrics and sprint impact reports generated automatically | done |
-| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | waiting on a person |
+| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | done |
 | Images | Cuisine image fallbacks, checked by a person | done |
 | Discovery | Related dishes in Check my recipe | done |
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | done |
