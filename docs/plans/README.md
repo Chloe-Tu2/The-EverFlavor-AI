@@ -30,10 +30,10 @@ How a version moves, as most teams do it:
 | Version | State | Branch |
 |---|---|---|
 | 0.5.1 | **Released** 2026-10-22 (merged into `main`, tag `v0.5.1`) | `release/0.5.1` |
-| 0.7.1 | **Ready to release** 2026-11-17: the 0.5.2 and 0.6.3 work and PRs #10 to #20 are on `main`; version, CHANGELOG, What's new and READMEs updated; the tag waits for med27-coder's go | `release/0.7.1` |
-| 0.7.2 | Next: speed (scene files cached), `st.iframe` for the kitchen, a clearer profile button, UI clean-up, Check my recipe phases 2-3, an "Open in maps" button. Local branch `fix/0.7.2-repairs` (not pushed, 2026-11-17): scene files cached, profile button, Open in maps | |
+| 0.7.1 | **Released** 2026-11-17 (in CHANGELOG; no git tag) | `release/0.7.1` |
+| 0.7.2 | **Released** 2026-11-22 (tag `v0.7.2`) | |
 | After 0.7.2 | **Order of work** (below): foundations first, then discovery | |
-| 0.8.0 | **Planned** (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
+| 0.8.0 | **Released** 2026-11-30 (tag `v0.8.0`). Planned (below; decided by med27-coder, 2026-11-22): sign off the staged photos, cuisine and country image fallbacks, world culinary coverage as the headline metric, the 18 map cuisine tags, related dishes in Check my recipe; the real store locator | |
 | 0.9.0 | **Planned** (below): chat with the chef (moved from 0.8.0 by med27-coder, 2026-11-22), the Africa sprint (38 ready dishes first), Walter's five questions | |
 | 1.0.0 | Final presentation | |
 
@@ -327,13 +327,13 @@ with confidence.
 |---|---|---|---|
 | Coverage | Coverage counting rule confirmed (review item 21), then world coverage shown in the app | person, then Claude | met (2026-11-25): item 21 answered by med27-coder; the landing page shows UN member states with a dish (breadth) and coverage depth |
 | Coverage | README dashboard (with exact counts), metrics and sprint impact reports generated automatically | Claude | met |
-| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | person, then Claude | open |
+| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | person, then Claude | met (2026-11-30): all 1,147 numbered photos reviewed by Eva (1-588) and Chloe (589-1147); 1,087 kept, 60 turned down with a reason; `apply --write` gave 198 dishes a photo for 458 recipes that had none |
 | Images | Cuisine image fallbacks, checked by a person; no broken image path | Claude, then person | met (2026-11-26): all 111 rows reviewed by Eva and med27-coder; 86 kept, each with a free licence and a named author (`data/knowledge/review/cuisine_images.csv`) |
 | Discovery | Related dishes in Check my recipe | Claude | met (branch `release/0.8.0`) |
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | Claude | met: 23 added; the other 88 have no such word yet |
 | Discovery | The store locator works (ZIP search, details, directions) | Claude | met in Python (ZIP, distance, nearest list, card with map link); clustering, "search this area" and "use my location" wait for the MapLibre step |
 | Reviews | Items 24, 28, 29 and 30 (moved dishes, country scores, sprint entries) answered | person | met (2026-11-25): all four answered by med27-coder |
-| Release | CI green; the 0.8 work is merged into `main` as it is verified (2026-11-23, med27-coder: merge as needed); the team tries `main`, approves, then `/release 0.8.0` | person | after the above |
+| Release | CI green; the 0.8 work is merged into `main` as it is verified (2026-11-23, med27-coder: merge as needed); the team tries `main`, approves, then `/release 0.8.0` | person | met (2026-11-30): released on med27-coder's go, CI green |
 
 **0.9.0 beta, Atlas Experience.** Done when a person can explore regions, traditions and food culture, not only
 dishes.
