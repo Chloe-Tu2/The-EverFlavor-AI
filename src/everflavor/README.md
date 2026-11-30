@@ -39,6 +39,7 @@ add `src/` to the path for you.
 | | `stores.py` | Stores and products, where to buy (notebook 03): OpenStreetMap places in an area's box or circle (`count_places` first), with address, phone and the shop's own kind |
 | | `seasons.py` | Meat supply season and pasture season (notebook 08) |
 | | `freshness.py` | Freshness photos: labels, duplicates, split, training (notebook 05); for long Colab runs: cached duplicate check (`image_hashes`), resumable training (`train_all_groups`), a results zip (`pack_results`); the epoch to keep (`pick_best_epoch`) and what the computer can handle (`system_check`, `system_verdict`); the final test on the test split with the spoiled threshold (`final_test`, `choose_spoiled_threshold`) |
+| | `freshness_check.py` | The Fresh check tab (concept, 2026-11-29): one photo, first checked by CLIP to show that food, then scored by the three local freshness models; a cautious answer (spoiled from a 25% mean, "not sure" when the models disagree), only for the items they learned; the photo is never saved |
 | **Agents and app** | `recommend.py` | Baseline recommender and its safety filter |
 | | `llm.py` | Local models through Ollama (VS Code / Antigravity only): model choice (`llama3.2` first), the answer guard, prompt-injection defenses (`clean_text`, `tool_message`), `ask_agent` |
 | | `crew.py` | Meal planner: a CrewAI Chef writes, the code checks, retries and falls back (VS Code / Antigravity); picks `granite4.1:3b` by itself (`CREW_MODELS`, faster in CrewAI) |

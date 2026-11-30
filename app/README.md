@@ -24,6 +24,7 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 | `static/` | Files Streamlit serves at `app/static/`; the app copies the kitchen scenes into `static/scenes/` (not committed) so the browser fetches each kitchen once |
 | [chef_lines.py](chef_lines.py) | What the chefs say: greetings, small talk and quotes, each with its source |
 | [dish_info.py](dish_info.py) | The dish page's nutrition facts, as the data has them |
+| [fresh_tab.py](fresh_tab.py) | The Fresh check tab (concept): upload or take a photo, show the answer of `everflavor.freshness_check`; test it on the team's phone photos first with `scripts/freshness_phone_test.py` |
 | [themes.py](themes.py) | Each kitchen's page colours (checked for contrast by `tests/test_app_contrast.py`) |
 | [updates.py](updates.py) | The What's new notes and which of the team's banners they show (`design/pixel-art/assets/banner_*.png`) |
 

@@ -14,6 +14,14 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ## [Unreleased]
 
+### Added
+
+- **Fresh check tab (concept, on a branch for the team)**: take or upload a photo of a fruit, a vegetable or a fish
+  eye and see how fresh it looks, from notebook 05's freshness models (local only). CLIP first checks that the
+  photo shows that food; the answer leans to caution (spoiled from a 25% mean probability, "not sure" when the
+  three models disagree), answers only for the items the models learned, always says it only judges looks, and the
+  photo is never saved. `scripts/freshness_phone_test.py` tests it on the team's own phone photos. New pixel icon.
+
 ## [0.8.0] - 2026-11-30
 
 **Atlas Foundations.** A person can now browse countries, dishes, maps, photos and related foods with confidence:
