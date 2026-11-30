@@ -33,3 +33,9 @@ def test_an_item_the_models_never_learned_gets_no_score() -> None:
 def test_no_models_installed_means_none_listed(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr(fc, "MODEL_DIR", tmp_path / "missing")
     assert fc.models_for("produce") == []
+
+
+def test_a_photo_that_does_not_show_the_food_gets_no_score(monkeypatch) -> None:
+    monkeypatch.setattr(fc, "subject_check", lambda image, group: False)
+    monkeypatch.setattr(fc, "score", lambda image, group: (_ for _ in ()).throw(AssertionError("scored")))
+    assert fc.check_photo(object(), "produce", "apple")["state"] == "not checked"

@@ -50,6 +50,8 @@ def fresh_tab(chef_says: Callable[..., None]) -> None:
             result = fc.check_photo(image, group, item)
         chef_says(st, STATE_MOOD[result["state"]], result["text"], icon=STATE_ICON[result["state"]])
         st.caption(result["note"])
+        if result.get("subject_checked") is False and "probabilities" in result:
+            st.caption("The photo check (CLIP) is not installed here, so nobody checked that the photo shows this food.")
         if "probabilities" in result:
             with st.expander("How sure the models are"):
                 p = result["probabilities"]
