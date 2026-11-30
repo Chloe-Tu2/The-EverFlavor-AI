@@ -16,6 +16,21 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Fresh check tab (concept, on a branch for the team)**: take or upload a photo of a fruit, a vegetable or a fish
+  eye and see how fresh it looks, from notebook 05's freshness models (local only). CLIP first checks that the
+  photo shows that food; the answer leans to caution (spoiled from a 25% mean probability, "not sure" when the
+  three models disagree), answers only for the items the models learned, always says it only judges looks, and the
+  photo is never saved. `scripts/freshness_phone_test.py` tests it on the team's own phone photos. New pixel icon.
+
+## [0.8.0] - 2026-11-30
+
+**Atlas Foundations.** A person can now browse countries, dishes, maps, photos and related foods with confidence:
+163 of 193 UN member states have a dish and world culinary coverage is 70.7% (all three 1.0 coverage targets
+met); 86 cuisine photos and 1,087 dish photos were checked by the team (Eva, Chloe and med27-coder); related
+dishes in Check my recipe; a first store locator; and the review, governance and hosting groundwork behind them.
+
+### Added
+
 - **The atlas sprint** (decided by med27-coder, 2026-11-22; Africa first): 169 dishes and 75 foods from the Wikipedia
   cuisine pages of 74 more countries (Africa, the Pacific Islands, the Caribbean, Central America, Central Asia),
   with Wikidata facts; 90 countries now have a dish (53 before). The place tree gains 59 countries and four
@@ -134,10 +149,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   numbered review pages of the 72 passed contact sheets (1,147 photos, 12 a page, `numbers.csv` maps a number to
   its dish), and `apply` now reads the finished sheets from `data/reference/contact_sheet_review.csv`, the file the
   release countdown asks for (before, only an older text file, so a finished review would have linked nothing).
-- **Fresh check tab (concept, on a branch for the team)**: take or upload a photo of a fruit, a vegetable or a fish
-  eye and see how fresh it looks, from notebook 05's freshness models (local only). The answer leans to caution
-  (spoiled from a 25% mean probability, "not sure" when the three models disagree), answers only for the items
-  the models learned, always says it only judges looks, and the photo is never saved. New pixel icon.
+- **Start-up data check and data packs** (hosting plan, 2026-11-30): `everflavor.data_check` says whether the app
+  runs on the full data, the demo data or none, and names every missing file with what it adds and how to make it
+  (Settings > Data on this computer). `scripts/data_pack.py` builds a zip of the app's data with a SHA-256 manifest,
+  verifies it and unpacks it, for the team's own computers only (several sources may not be republished).
+- **README:** a "Where we are" section (versions, what is done since 0.7.2, what comes next), which data the app
+  runs on, and current numbers.
 - **The photo `apply` step links photos to recipes** (2026-11-29): each kept photo goes to the photo-less recipes
   the app links to its dish (the same match as the recipe cards, now `recipe_dish_links.match_recipes`); no
   recipe's own photo is replaced. `apply` only counts, `apply --write` adds with a dated backup, `apply --preview`
@@ -147,6 +164,9 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   `data/knowledge/review/dish_photo_numbers.csv`, so teammates can split it and answer by pull request; `apply`
   and the release countdown read it. Every script reads answers through `everflavor.review_words` (yes/keep/add,
   no/drop/skip, fix), so a reviewer's word is never missed again. Ruff 0.17.6 (lock refreshed).
+- **Dish photos reviewed and linked** (Eva and Chloe, 2026-11-30): all 1,147 staged photos checked (Eva 1-588,
+  Chloe 589-1147); 1,087 kept and 60 turned down with a reason (packaged products, raw ingredients, other dishes).
+  198 dishes now give a free, credited photo to 458 recipes that had none.
 - **Cuisine photos reviewed** (Eva and med27-coder, 2026-11-26): all 111 cuisine image rows have a verdict; 86 are kept,
   each with a free licence and a named author, and shown as "a photo of X cuisine, not this dish". The script
   now accepts `yes` (the word the release countdown asked for) as well as `keep`.
@@ -158,6 +178,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 - World culinary coverage: a country with no culinary regions in the place tree has no level 2, and its
   regional-styles check does not apply (instead of counting as met).
+
+### Fixed
+
+- **Check my recipe uses half the memory** (hosting measurement, 2026-11-30): the household weights are read
+  from their saved 1 MB copy (`data/processed/usda_portions.json`, made once from the USDA SR Legacy zip) instead of
+  parsing the zip on every start. Peak memory falls from about 2.1 GB to 1.1 GB, and the first check from 5 s to 1 s.
 
 ## [0.7.2] - 2026-11-22
 
@@ -375,6 +401,7 @@ The first numbered release (beta). It sums up the work since the project started
 - Chosen allergy and diet tags, and the recipe cards, were not styled in Streamlit 1.65.
 - Recipe cards without a photo showed an empty space (for example Poblano Posole); they now show a covered dish.
 
+[0.8.0]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.8.0
 [0.7.2]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.7.2
 [0.7.1]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.7.1
 [0.5.1]: https://github.com/Chloe-Tu2/The-EverFlavor-AI/releases/tag/v0.5.1

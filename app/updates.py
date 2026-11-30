@@ -8,6 +8,13 @@ design/pixel-art/assets/banner_<name>.png, made by design/pixel-art/pixel_banner
 """
 
 UPDATES = [
+    {"version": "0.8.0", "date": "2026-11-30", "notes": [
+        ("New: the world atlas grew to dishes from 163 of the 193 UN countries; the welcome page shows how many "
+         "countries are covered, and how deeply."),
+        ("New: more photos. A recipe without its own photo can show a free photo of the dish or of its country's "
+         "cuisine, checked by our team and credited to the photographer."),
+        ("New: Check my recipe suggests related dishes, and the map finds shops near a Houston ZIP code."),
+    ]},
     {"version": "0.7.2", "date": "2026-11-22", "notes": [
         "New: each dish page shows its dish family, its versions and more dishes like it.",
         ("New: an Open in maps button on every place card. Kitchens change faster, and the profile button is easier "

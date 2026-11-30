@@ -75,6 +75,7 @@ from everflavor import __version__, saved_recipes, waiter
 from everflavor.calories import nutrition_estimate, usda_portions
 from everflavor.confidence import CONFIDENCE, Confidence, ProfileResponse
 from everflavor.cuisine import ORIGIN_LABELS
+from everflavor.data_check import data_status
 from everflavor.diets import DIET_PROFILES
 from everflavor.dish_names import clean_title
 from everflavor.dish_steps import cookware, methods_of, split_minutes, step_breakdown
@@ -126,12 +127,12 @@ from everflavor.safety import UserProfile
 from everflavor.stores import COUNTRY_CUISINES
 from everflavor.taxonomy import load_taxonomy
 
-DATA = ROOT / "data" / "processed"
 ART = ROOT / "design" / "pixel-art" / "assets"   # drawn by design/pixel-art/make_pixel_art.py
 
-# Use the lightweight demo dataset when full data is unavailable.
-if not (DATA / "recipes_test.parquet").exists():
-    DATA = ROOT / "data" / "demo"
+# Notebook 01's full data, else the small demo data in git (the live site); everflavor.data_check says which, and
+# names every missing file with what it adds (shown in Settings > Data on this computer)
+DATA_STATUS = data_status(ROOT / "data" / "processed", ROOT / "data" / "demo")
+DATA = DATA_STATUS["folder"] or ROOT / "data" / "processed"
 
 # The chef in kitchens without their own: the classic white-hat chef from the team's references
 # (design/pixel-art/make_chefs.py)
@@ -1487,8 +1488,12 @@ def usda_data() -> tuple[pd.DataFrame, dict] | None:
     saved = DATA / "usda_portions.json"   # the demo data's copy of the household weights (scripts/demo_extras.py)
     if not table.exists():
         return None
-    if any(folder.glob("*sr_legacy*")):
-        return pd.read_csv(table), usda_portions(folder)
+    # The saved copy first: parsing the SR Legacy zip costs about 830 MB of memory for a 1 MB table (hosting
+    # measurement, 2026-11-30); SR Legacy is a frozen 2018 release, so the copy, made once, never goes stale
+    if not saved.exists() and any(folder.glob("*sr_legacy*")):
+        weights = usda_portions(folder)
+        saved.write_text(json.dumps({str(k): v for k, v in weights.items()}), encoding="utf-8")
+        return pd.read_csv(table), weights
     if saved.exists():
         weights = json.loads(saved.read_text(encoding="utf-8"))
         return pd.read_csv(table), {int(fdc): dict(units) for fdc, units in weights.items()}
@@ -1873,6 +1878,14 @@ with settings_spot.container(key="settings"), st.popover("Settings"):
     bug_col, idea_col = st.columns(2)
     bug_col.link_button("Report a bug", FEEDBACK["bug"], width="stretch")
     idea_col.link_button("Suggest a feature", FEEDBACK["idea"], width="stretch")
+    with st.expander("Data on this computer"):
+        edition = {"full": "the full recipe data (notebook 01)",
+                   "demo": "the small demo data (3,000 recipes, as on the live site)"}.get(DATA_STATUS["edition"], "none")
+        st.caption(f"Running on {edition}.")
+        for name, adds, how in DATA_STATUS["missing"]:
+            st.caption(f"Missing `{name}`: no {adds} ({how}).")
+        if not DATA_STATUS["missing"]:
+            st.caption("Every optional file is here.")
 # Read the browser's saved recipes once, then keep the page's list there (or forget it when remembering is off)
 if not st.session_state.get("store_loaded"):
     browser_store("read")
@@ -1889,8 +1902,9 @@ st.markdown('<div class="kitchen-view"></div>', unsafe_allow_html=True)   # leav
 # and at the bottom of the sidebar on wider screens (added after the profile, below)
 chef = [st.container(key="chef-main").empty()]
 
-if not (DATA / "recipes_test.parquet").exists():
-    chef_says(chef, "thinking", "My pantry is empty! Run notebook 01 first to build the recipe data.")
+if DATA_STATUS["edition"] == "none":
+    chef_says(chef, "thinking", "My pantry is empty! Run notebook 01 to build the recipe data, or get the demo data "
+                                "(data/demo/ in the project) or a data pack (scripts/data_pack.py).")
     st.stop()
 
 recipes = load_recipes()

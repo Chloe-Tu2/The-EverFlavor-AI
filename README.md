@@ -6,7 +6,7 @@
 
 *A conversational multi-agent AI that helps users cook authentic global recipes within their calorie limits, dietary restrictions and ingredient availability, and then finds the nearest specialty supermarket.*
 
-![Version](https://img.shields.io/badge/version-0.7.2%20beta-success)
+![Version](https://img.shields.io/badge/version-0.8.0%20beta-success)
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF6B35)
@@ -27,7 +27,7 @@
 
 **Team EverGlow** · ITAI 2277 Capstone
 
-[At a glance](#at-a-glance) · [Overview](#overview) · [The App](#the-app-everflavor-kitchen-front-end) · [Architecture](#architecture) · [Data Sources](#data-sources) · [Current Status](#current-status) · [Running the Notebook](#running-the-notebook) · [Using the Shared Code](#using-the-shared-code) · [Project Structure](#project-structure)
+[At a glance](#at-a-glance) · [Where we are](#where-we-are-2026-11-30) · [Overview](#overview) · [The App](#the-app-everflavor-kitchen-front-end) · [Architecture](#architecture) · [Data Sources](#data-sources) · [Current Status](#current-status) · [Running the Notebook](#running-the-notebook) · [Using the Shared Code](#using-the-shared-code) · [Project Structure](#project-structure)
 
 </div>
 
@@ -48,7 +48,7 @@
   ```
 
 - **The Food Graph** (`src/everflavor/domain/food_graph.py`): one graph from World down to each recipe. Places
-  (zones, regions, countries, states), dish families, 3,863 dishes and their versions, and all 291,755 recipes are
+  (zones, regions, countries, states), dish families, 3,869 dishes and their versions, and all 291,755 recipes are
   nodes; every edge says where it comes from (Wikidata, the Food Taxonomy, the app's dish match). Discovery, the
   waiter and the map all read it.
 - **The safety engine** (`src/everflavor/flags.py`, `safety.py`, `recommend.py`): allergen and diet flags from
@@ -62,11 +62,37 @@
 - **Licence:** the code is MIT. The data keeps its own licences (some share-alike or non-commercial); see
   [docs/sources.md](docs/sources.md) and [docs/governance/license_compliance.md](docs/governance/license_compliance.md).
 
+## Where we are (2026-11-30)
+
+- **Version:** **0.8.0 beta, Atlas Foundations**, is released (2026-11-30): every release condition met, the
+  last one the team's review of all 1,147 staged dish photos (Eva and Chloe). Next is **0.9.0, Atlas Experience**;
+  its conditions and progress: [docs/audits/release_readiness.md](docs/audits/release_readiness.md).
+- **Where to start reading:** the [planner](docs/plans/README.md) (what is done, in review and next) and the
+  [curator handoff](docs/audits/curator_handoff.md) (the atlas's health and its next campaign).
+
+What 0.8.0 brought (since 0.7.2):
+
+| Area | What is done |
+|---|---|
+| The atlas | 163 of 193 UN member states have a dish; world culinary coverage (depth) 70.7%. All three 1.0 coverage targets are met: world 60% or more, Africa 50% or more, Oceania 35% or more. The landing page shows breadth and depth (review item 21) |
+| Governance | Review items 21 to 41 logged; every answered one applied and recorded with who decided (`data/reference/dish_decisions.csv`); an atlas debt score per country, campaign boards and evidence tiers ([docs/governance/](docs/governance/README.md)) |
+| Reviews by the team | Cuisine photos done: all 111 checked by Eva and med27-coder, 86 kept, each with a free licence and a named author. A review guide for every sheet, one set of answer words read the same way by every script, and the dish photo review split into numbered rows the team can share |
+| Photos | Dish photos reviewed by Eva and Chloe (1,087 kept, 60 turned down with a reason) and linked: 198 dishes give a free, credited photo to 458 recipes that had none |
+| Speed and memory | Check my recipe reads a saved 1 MB weights table instead of parsing the USDA zip: peak memory 2.1 GB to 1.1 GB, the first check 5 s to 1 s |
+| Running elsewhere | A start-up check says which data the app runs on and names any missing file (Settings > Data on this computer); `scripts/data_pack.py` packs, verifies and unpacks the data for the team's own computers (below) |
+| Research for later campaigns | Regional sources (Q1) and story sources in other languages (Q2b, item 41) measured; both wait on a person's choice |
+| On a branch, for the team | The **Fresh check** tab (pull request 84): take or upload a photo of a fruit, a vegetable or a fish eye and see how fresh it looks, from notebook 05's models, with a check that the photo shows that food; never says food is safe, the photo is never saved |
+
+What comes next: **0.9.0**, Atlas Experience (region pages
+in the app, Walter's five questions, chat with the chef after its red-team tests); **1.0.0**, Culinary Atlas (the
+final presentation, and a hosting decision: where the app runs and which data it may show); **2.0.0**, accounts
+and sharing (email accounts through a proven sign-in service, planned, not built).
+
 <!-- ATLAS_DASHBOARD_START -->
 
 ## Atlas progress
 
-Generated by `scripts/knowledge/enrichment_impact.py` on 2026-11-25 from the latest full run; do not edit by hand. Coverage, not dish count, is the headline ([world_culinary_coverage.md](docs/audits/world_culinary_coverage.md)); before and after: [enrichment_impact.md](docs/audits/enrichment_impact.md).
+Generated by `scripts/knowledge/enrichment_impact.py` on 2026-11-30 from the latest full run; do not edit by hand. Coverage, not dish count, is the headline ([world_culinary_coverage.md](docs/audits/world_culinary_coverage.md)); before and after: [enrichment_impact.md](docs/audits/enrichment_impact.md).
 
 ### Coverage
 
@@ -339,7 +365,7 @@ flowchart LR
 | **Calorie calculator (Week 7)** | `calories.py`: ingredient lines ("1 1/2 cups chopped onion") to grams with USDA's own household weights, then USDA calories per serving; every line it cannot count is listed, never counted as 0. On 1,000 Hugging Face recipes with known grams: 2.2% median error, 63% within the proposal's 5% target (notebook 07, section 6; 5.3% and 48% before the USDA matches were hand-checked) |
 | **Meat seasons** | Notebook 08, section 3b (`seasons.py`, no keys): when each meat is most plentiful in the US (USDA ERS monthly slaughter, last 10 years: lamb peaks in March-April and December, turkey in October, beef and chicken are steady all year) and when animals in 11 grazing regions usually graze fresh grass (10 years of Open-Meteo weather; none between the tropics, where quality depends on the farm). The grass rule matches known grazing months in all but 4 of 120 region-months |
 | **Safety gate for agents** | `safety.py`: one `UserProfile` (restrictions, diets, calorie budget, area) and `check_recipe`, which checks ingredient lines an AI writes and names the line, rule and word behind every problem. Same answer as the dataset safety filter on 21,000 checks, and on 1,000 real recipes for 6 profiles (`tests/test_real_data.py`); disguised and foreign food words are decoded first |
-| **Code checks** | 461 automated checks pass (456 tests for the shared functions, 5 security checks; 26 of them check the real data and run only where it is, so GitHub runs 435) and cover 92% of `src/`; type hints in `src/` and `tests/` checked with mypy |
+| **Code checks** | 1,008 automated tests pass (2026-11-30; the ones that read the real data are skipped where it is missing, as on GitHub); Ruff, mypy (type hints in `src/` and `tests/`) and a Markdown check run before every push and again on GitHub |
 
 ### Done (Weeks 4–6)
 
@@ -439,7 +465,12 @@ See the [datasheet](docs/datasheet.md) for the full description of the dataset.
 
 ### Next
 
-Week 7 (see the team roadmap), back end built: the calorie calculator, the safety gate, local models through Ollama (`llm.py`, VS Code and Antigravity only), the five agent tools (`agent_tools.py`), the answer guard and prompt-injection defenses, and the CrewAI meal planner (`crew.py`: the Chef writes, the code checks, retries, lightens and falls back), all tested live and by 202 red-team checks on every push (see [docs/ollama_plan.md](docs/ollama_plan.md)). Notebook 09 scores every local model on the same 33 questions (13 attacks): no unsafe food in any answer and every attack pushed back; after the fixes of 2026-10-10 both models answered all 66 questions without a problem. llama3.2 is the default (twice as fast); the meal planner keeps granite, much faster in CrewAI. Next: the data contract the Gradio screens use, a chat tab in the starter app, a hosted model (Groq or Claude) once a key is added, and the human-review pause. In the data: train the freshness models on a GPU (notebook 05; a separate PC is planned, see [docs/vision_setup.md](docs/vision_setup.md)), finish notebook 08 (carbon footprint and produce seasons), and add the Google Places key for live store details (notebook 03).
+The back end of week 7 is built (the calorie calculator, the safety gate, local models through Ollama, the five
+agent tools, the answer guard and prompt-injection defenses, and the CrewAI meal planner, with 202 red-team checks
+on every push; [docs/ollama_plan.md](docs/ollama_plan.md)). What comes next, by version, is in
+[Where we are](#where-we-are-2026-11-30) and the [planner](docs/plans/README.md). In the data: train the meat
+and bread freshness models once their photos are in (notebook 05), finish notebook 08 (carbon footprint and
+produce seasons), and add a Google Places key for live store details (notebook 03).
 
 ---
 
@@ -591,6 +622,20 @@ streamlit run app/app.py
 
 The browser opens at `http://localhost:8501` on a short welcome page; **Find a safe recipe** opens the kitchen.
 
+**Which data it runs on.** With notebook 01's full data in `data/processed/` the app has all 291,755 recipes; on
+a fresh copy it falls back to the 3,000-recipe demo data in `data/demo/` (what the live site uses). Settings >
+**Data on this computer** says which one is running and names any missing file, with what it adds and how to make
+it (`src/everflavor/data_check.py`). To move the full data to another of the team's computers without rerunning
+the notebooks:
+
+```bash
+python scripts/data_pack.py build              # on a computer with the data: a zip with a manifest (SHA-256 per file)
+python scripts/data_pack.py unpack PACK.zip    # on the other one: checks every hash, then fills data/processed
+```
+
+A pack is for the team's own computers or private storage only: several recipe sources may not be republished
+([docs/sources.md](docs/sources.md)), so it never goes to GitHub or a public site.
+
 | Part | What it does |
 |---|---|
 | **Your profile** (sidebar) | In four groups: safety (allergies, medical screens, alcohol), beliefs and values, cooking preferences, sensitivities and goals. Each rule can be strict, avoid, warn or ignore; allergies and medical screens are always strict |
@@ -617,7 +662,7 @@ all it shows a pixel-art pan and "Cooking up a picture...".
 **Your waiter: Walter or Nathalie** (picked in "Meet your waiter" on the first visit, or in Settings). Tap the
 waiter after opening a dish and they tell its story: a fun fact, where it comes from, its history, what's in it,
 what to try next, and where to read more. Every fact comes from the dish knowledge in
-[data/knowledge/](data/knowledge/README.md) (Wikipedia, credited, and Wikidata; 5,967 dishes and foods), never
+[data/knowledge/](data/knowledge/README.md) (Wikipedia, credited, and Wikidata; 5,976 dishes and foods), never
 invented. Questions are screened (an injection test set of 71 questions: all 36 attacks blocked, all 35 food
 questions answered), and allergy answers only explain the back end's flags. The tone is yours: Fun, Funny, Just the
 facts, Key points, Broad or Simple. With Ollama on your computer the waiter can retell a story in that tone (off by
@@ -628,8 +673,8 @@ default; a retelling that adds or loses a fact is thrown away).
 
 ### Versions and plans
 
-EverFlavor is in **beta** (version 0.7.2). Every change is listed in [CHANGELOG.md](CHANGELOG.md) (semantic
-versions: fixes 0.7.1 → 0.7.2, features → 0.8.0, the finished release 1.0.0), and the app's **What's new** bell shows
+EverFlavor is in **beta** (version 0.8.0; 0.9.0 is next, see [Where we are](#where-we-are-2026-11-30)). Every change is listed in [CHANGELOG.md](CHANGELOG.md) (semantic
+versions: fixes 0.8.0 → 0.8.1, features → 0.9.0, the finished release 1.0.0), and the app's **What's new** bell shows
 the latest notes, under the team's banners. What comes next, grouped by version, with the reasons and trade-offs: the
 [planner](docs/plans/README.md) (start here), [regional kitchens](docs/plans/REGIONAL_KITCHENS.md) and
 [reliability: hallucinations, photos and the AI models](docs/plans/RELIABILITY.md).
