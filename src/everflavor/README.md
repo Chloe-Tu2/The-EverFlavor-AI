@@ -19,6 +19,7 @@ add `src/` to the path for you.
 | | `pipeline.py` | Cleaning, combining, splitting, validation (`run_pipeline`); `refresh_flags` works the flags out again after a rule change |
 | | `ingredients.py` | Cleaning and normalizing ingredient names |
 | | `cuisine.py` | Cuisine families, country and region of origin |
+| | `data_check.py` | Which data the app runs on (full, demo or none) and every missing file with what it adds and how to make it; the file list of a data pack (`scripts/data_pack.py`) |
 | | `parsing.py` | Lists and labels stored as text |
 | | `places.py` | The Food Discovery Map's claims: each diet tag at an evidence level (verified needs a checked record with a link; likely from OpenStreetMap tags or the business's name; unknown otherwise), cuisine indicators with their source; never authenticity, freshness or "best". The recipe -> ingredient -> store link: `specialty_in` (the "Look for" list) and `find_stores_for` (stores whose own cuisine or name says they likely carry that food, each with its reason); `map_places`, the Map tab's rows with their words; `map_url`, the place's pin on OpenStreetMap ("Open in maps") |
 | | `preferences.py` | Foods a person doesn't eat (not allergies): matched by name only, never a safety check; the "Foods I don't eat" choices |
