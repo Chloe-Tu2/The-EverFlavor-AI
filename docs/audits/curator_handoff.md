@@ -1,19 +1,19 @@
-# Curator handoff (2026-11-29)
+# Curator handoff (2026-11-30)
 
 Read this first in a new session, then [atlas_health.md](atlas_health.md), [review_impact.md](review_impact.md) and [release_readiness.md](release_readiness.md). From `scripts/knowledge/atlas_health.py`; the history is in `data/knowledge/atlas/atlas_health_history.jsonl`. **Audit only.**
 
 ## Generated at
 
-- Date: 2026-11-29
-- Time: 20:54
-- Git commit: 61be0c3+work (compared with d0a9a97+work, 2026-11-27)
+- Date: 2026-11-30
+- Time: 07:02
+- Git commit: 38ce9bc+work (compared with 61be0c3+work, 2026-11-29)
 
 ## Current status
 
-- Branch: review/team-review-kit
+- Branch: review/dish-photos-done
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
 - Version: 0.7.2
-- Release readiness 0.8: 7 of 9 conditions done
+- Release readiness 0.8: 8 of 9 conditions done
 - Release readiness 0.9: 2 of 10 conditions done
 - Release readiness 1.0: 3 of 3 coverage targets met; the rest wait on reviews
 
@@ -81,11 +81,10 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 ## Work completed since the last snapshot
 
-- 33c8745 Numbered dish photo review pages; apply reads contact_sheet_review.csv
-- 7fd9f0e Cuisine photo review finished: 86 kept, shown with credit; 0.8 is 7 of 9
-- 222c0f8 Bump actions/dependency-review-action from 5.0.0 to 5.0.1
-- 3843d74 Bump astral-sh/setup-uv from 10.3.3 to 10.4.0
-- ec58f91 Bump the codeql group with 2 updates
+- 0e68482 Start-up data check, data packs, and a README that says where we are
+- cc7189a Check my recipe reads the saved household weights: peak memory 2.1 GB to 1.1 GB
+- 230b352 Photo apply links kept photos to recipes; the last engineering step for 0.8
+- ff48acb Team review kit: how-to guide, per-number photo sheet, one set of answer words
 
 ## What improved
 
@@ -109,7 +108,6 @@ Estimated time for these five: about 210 minutes.
 
 ## Blocked work (waiting on a person)
 
-- 0.8: Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich
 - 0.9: Region pages shown in the app
 - 0.9: Indigenous tags reviewed by the rubric (item 26) before the app shows any
 - 0.9: At least 100 reviewed dish facts (`data/knowledge/review/focus_review.csv`)
