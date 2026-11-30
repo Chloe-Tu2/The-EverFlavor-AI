@@ -4,12 +4,12 @@ Done, waiting on a person, open for Claude, per release gate in the planner. Fro
 
 ## 0.8 release countdown
 
-- Readiness: 8 of 9 conditions done
+- Readiness: 9 of 9 conditions done
 - Reviews left: 0, about 0 minutes in all (estimates)
 - No review left: run `/release` once CI is green
 
 
-### 0.8.0: 8 of 9 conditions done
+### 0.8.0: 9 of 9 conditions done
 
 | Area | Condition | Readiness |
 |---|---:|---:|
@@ -21,7 +21,7 @@ Done, waiting on a person, open for Claude, per release gate in the planner. Fro
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | done |
 | Discovery | The store locator works (ZIP search, details, directions) | done |
 | Reviews | Items 24, 28, 29 and 30 (moved dishes, country scores, sprint entries) answered | done |
-| Release | CI green | last step |
+| Release | CI green | done |
 
 ### 0.9.0: 2 of 10 conditions done
 

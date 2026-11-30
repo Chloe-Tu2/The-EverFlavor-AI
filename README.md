@@ -6,7 +6,7 @@
 
 *A conversational multi-agent AI that helps users cook authentic global recipes within their calorie limits, dietary restrictions and ingredient availability, and then finds the nearest specialty supermarket.*
 
-![Version](https://img.shields.io/badge/version-0.7.2%20beta-success)
+![Version](https://img.shields.io/badge/version-0.8.0%20beta-success)
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-FF6B35)
@@ -64,13 +64,13 @@
 
 ## Where we are (2026-11-30)
 
-- **Version:** 0.7.2 beta is released (2026-11-22). **0.8.0, Atlas Foundations**, has 8 of its 9 release
-  conditions met, and the last review is done: Eva and Chloe checked all 1,147 staged dish photos (2026-11-30).
-  What is left is the team trying `main` and the release itself. The live countdown: [docs/audits/release_readiness.md](docs/audits/release_readiness.md).
+- **Version:** **0.8.0 beta, Atlas Foundations**, is released (2026-11-30): every release condition met, the
+  last one the team's review of all 1,147 staged dish photos (Eva and Chloe). Next is **0.9.0, Atlas Experience**;
+  its conditions and progress: [docs/audits/release_readiness.md](docs/audits/release_readiness.md).
 - **Where to start reading:** the [planner](docs/plans/README.md) (what is done, in review and next) and the
   [curator handoff](docs/audits/curator_handoff.md) (the atlas's health and its next campaign).
 
-What we have since 0.7.2:
+What 0.8.0 brought (since 0.7.2):
 
 | Area | What is done |
 |---|---|
@@ -83,7 +83,7 @@ What we have since 0.7.2:
 | Research for later campaigns | Regional sources (Q1) and story sources in other languages (Q2b, item 41) measured; both wait on a person's choice |
 | On a branch, for the team | The **Fresh check** tab (pull request 84): take or upload a photo of a fruit, a vegetable or a fish eye and see how fresh it looks, from notebook 05's models, with a check that the photo shows that food; never says food is safe, the photo is never saved |
 
-What comes next: **0.8.0** (the team's go, then the release); **0.9.0**, Atlas Experience (region pages
+What comes next: **0.9.0**, Atlas Experience (region pages
 in the app, Walter's five questions, chat with the chef after its red-team tests); **1.0.0**, Culinary Atlas (the
 final presentation, and a hosting decision: where the app runs and which data it may show); **2.0.0**, accounts
 and sharing (email accounts through a proven sign-in service, planned, not built).
@@ -673,8 +673,8 @@ default; a retelling that adds or loses a fact is thrown away).
 
 ### Versions and plans
 
-EverFlavor is in **beta** (version 0.7.2; 0.8.0 is next, see [Where we are](#where-we-are-2026-11-30)). Every change is listed in [CHANGELOG.md](CHANGELOG.md) (semantic
-versions: fixes 0.7.1 → 0.7.2, features → 0.8.0, the finished release 1.0.0), and the app's **What's new** bell shows
+EverFlavor is in **beta** (version 0.8.0; 0.9.0 is next, see [Where we are](#where-we-are-2026-11-30)). Every change is listed in [CHANGELOG.md](CHANGELOG.md) (semantic
+versions: fixes 0.8.0 → 0.8.1, features → 0.9.0, the finished release 1.0.0), and the app's **What's new** bell shows
 the latest notes, under the team's banners. What comes next, grouped by version, with the reasons and trade-offs: the
 [planner](docs/plans/README.md) (start here), [regional kitchens](docs/plans/REGIONAL_KITCHENS.md) and
 [reliability: hallucinations, photos and the AI models](docs/plans/RELIABILITY.md).

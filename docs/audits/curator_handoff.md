@@ -5,15 +5,15 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Generated at
 
 - Date: 2026-11-30
-- Time: 07:02
-- Git commit: 38ce9bc+work (compared with 61be0c3+work, 2026-11-29)
+- Time: 07:14
+- Git commit: 58ba375+work (compared with 38ce9bc+work, 2026-11-30)
 
 ## Current status
 
-- Branch: review/dish-photos-done
+- Branch: release/0.8.0
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
-- Version: 0.7.2
-- Release readiness 0.8: 8 of 9 conditions done
+- Version: 0.8.0
+- Release readiness 0.8: 9 of 9 conditions done
 - Release readiness 0.9: 2 of 10 conditions done
 - Release readiness 1.0: 3 of 3 coverage targets met; the rest wait on reviews
 
@@ -81,10 +81,7 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 ## Work completed since the last snapshot
 
-- 0e68482 Start-up data check, data packs, and a README that says where we are
-- cc7189a Check my recipe reads the saved household weights: peak memory 2.1 GB to 1.1 GB
-- 230b352 Photo apply links kept photos to recipes; the last engineering step for 0.8
-- ff48acb Team review kit: how-to guide, per-number photo sheet, one set of answer words
+- 9789161 Dish photo review by Eva and Chloe recorded and linked; 0.8 is 8 of 9
 
 ## What improved
 
