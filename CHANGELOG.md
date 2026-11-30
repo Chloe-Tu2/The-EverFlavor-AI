@@ -134,6 +134,11 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   numbered review pages of the 72 passed contact sheets (1,147 photos, 12 a page, `numbers.csv` maps a number to
   its dish), and `apply` now reads the finished sheets from `data/reference/contact_sheet_review.csv`, the file the
   release countdown asks for (before, only an older text file, so a finished review would have linked nothing).
+- **Team review kit** (2026-11-29): `docs/governance/how_to_review.md` lists every review sheet, what to open,
+  the answer words and an example row. The dish photo review is one row per numbered photo in
+  `data/knowledge/review/dish_photo_numbers.csv`, so teammates can split it and answer by pull request; `apply`
+  and the release countdown read it. Every script reads answers through `everflavor.review_words` (yes/keep/add,
+  no/drop/skip, fix), so a reviewer's word is never missed again. Ruff 0.17.6 (lock refreshed).
 - **Cuisine photos reviewed** (Eva and med27-coder, 2026-11-26): all 111 cuisine image rows have a verdict; 86 are kept,
   each with a free licence and a named author, and shown as "a photo of X cuisine, not this dish". The script
   now accepts `yes` (the word the release countdown asked for) as well as `keep`.
