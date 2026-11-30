@@ -7,12 +7,13 @@ Run from the project folder, stage by stage (each is resumable):
     python -I scripts/dish_photos/fetch_approved.py download   # 480 px thumbnails, 1 s apart
     python -I scripts/dish_photos/fetch_approved.py score      # CLIP clip_score, rank_score, nonfood
     python -I scripts/dish_photos/fetch_approved.py sheets     # contact sheets of 16 for the check by eye
+    python -I scripts/dish_photos/fetch_approved.py numbered   # numbered review pages of the passed sheets
     python -I scripts/dish_photos/fetch_approved.py apply      # after the review: the photos people kept
 
 Staging: data/raw/dish_photos_approved/ (git-ignored): the photos, staging.parquet and sheets/. The check by eye
 goes into data/reference/dish_photo_review.csv (keep = no with a reason), as for every dish photo; `apply` takes
-a photo only when it passed the CLIP check, was not marked "no", and its dish's sheet is listed in
-data/reference/approved_photo_sheets_checked.txt (one sheet name per line, with who checked it).
+a photo only when it passed the CLIP check, was not marked "no", and its dish's sheet is listed with a reviewer in
+data/reference/contact_sheet_review.csv (or the older approved_photo_sheets_checked.txt).
 """
 from __future__ import annotations
 
@@ -34,7 +35,9 @@ STAGE = Path("data/raw/dish_photos_approved")
 TABLE = STAGE / "staging.parquet"
 SHEETS = STAGE / "sheets"
 REVIEW = Path("data/reference/dish_photo_review.csv")
-CHECKED = Path("data/reference/approved_photo_sheets_checked.txt")
+CHECKED = Path("data/reference/approved_photo_sheets_checked.txt")   # older sign-off list, still read
+SIGNED = Path("data/reference/contact_sheet_review.csv")            # sheet, reviewer, date, note
+PASSED_SHEETS = [f"sheet_{n:03d}.jpg" for n in range(37, 109)]      # the sheets the photo check passed
 PHOTOS = Path("data/processed/dish_photos.parquet")
 PER_SHEET = 16
 
@@ -115,11 +118,57 @@ def stage_sheets() -> None:
     print(len(index), "photos on", n + 1 if index else 0, "sheets in", SHEETS)
 
 
+def stage_numbered() -> None:
+    """Review sheets a person can answer in a few words (2026-11-29): the photos of the passed sheets (37-108), 12
+    per page, each with a big running number, its dish and its old sheet; numbers.csv maps a number to its dish.
+    A person writes the numbers of wrong photos; they go into dish_photo_review.csv (keep = no)."""
+    from PIL import Image, ImageDraw, ImageFont
+    out = STAGE.parent / "dish_photo_review_sheets"
+    out.mkdir(exist_ok=True)
+    rows = pd.read_csv(SHEETS / "index.csv")
+    rows = rows[rows.sheet.isin(PASSED_SHEETS)].reset_index(drop=True)
+    try:
+        font, big = ImageFont.truetype("arial.ttf", 15), ImageFont.truetype("arialbd.ttf", 22)
+    except OSError:   # no Arial (Colab, Linux): the built-in font
+        font = big = ImageFont.load_default()
+    rows["number"] = rows.index + 1
+    for start in range(0, len(rows), 12):
+        part = rows.iloc[start:start + 12]
+        page = Image.new("RGB", (4 * 330, 3 * 310), "white")
+        draw = ImageDraw.Draw(page)
+        for k, r in enumerate(part.itertuples()):
+            x, y = (k % 4) * 330, (k // 4) * 310
+            try:
+                with Image.open(STAGE / f"{r.dish_qid}.jpg") as im:
+                    im.thumbnail((320, 240))
+                    page.paste(im.convert("RGB"), (x + (330 - im.width) // 2, y + 5))
+            except OSError:
+                draw.text((x + 10, y + 100), "cannot open", fill="red")
+            draw.text((x + 5, y + 252), f"#{r.number}", fill="black", font=big)
+            draw.text((x + 70, y + 256), str(r.dish_label)[:34], fill="black", font=font)
+            draw.text((x + 70, y + 278), f"{r.dish_qid}  (old {r.sheet[6:9]})", fill="gray", font=font)
+        page.save(out / f"photos_{start // 12 + 1:03d}_numbers_{start + 1}-{start + len(part)}.jpg", quality=85)
+    rows[["number", "dish_qid", "dish_label", "sheet"]].to_csv(out / "numbers.csv", index=False)
+    print(len(rows), "photos on", -(-len(rows) // 12), "pages in", out)
+
+
+def checked_sheets() -> set[str]:
+    """The sheets a person has finished: contact_sheet_review.csv (with a reviewer; what the release countdown asks
+    for) and the older approved_photo_sheets_checked.txt, if any."""
+    sheets: set[str] = set()
+    if SIGNED.exists():
+        signed = pd.read_csv(SIGNED, dtype=str).fillna("")
+        sheets |= set(signed[signed.reviewer.str.strip() != ""].sheet.str.strip())
+    if CHECKED.exists():
+        sheets |= {line.split()[0] for line in CHECKED.read_text(encoding="utf-8").splitlines() if line.strip()}
+    return sheets
+
+
 def stage_apply() -> None:
     """Add the reviewed photos to dish_photos.parquet: passed the check, not marked "no", on a checked sheet."""
-    if not CHECKED.exists():
-        raise SystemExit(f"{CHECKED} not found: no sheet has been checked by a person yet, so nothing is added")
-    sheets = {line.split()[0] for line in CHECKED.read_text(encoding="utf-8").splitlines() if line.strip()}
+    sheets = checked_sheets()
+    if not sheets:
+        raise SystemExit(f"no sheet in {SIGNED} yet: no sheet has been checked by a person, so nothing is added")
     index = pd.read_csv(SHEETS / "index.csv")
     checked = set(index[index.sheet.isin(sheets)].dish_qid)
     rejected = set(pd.read_csv(REVIEW).query("keep == 'no'").dish_qid)
@@ -131,7 +180,7 @@ def stage_apply() -> None:
 
 
 if __name__ == "__main__":
-    stages = {"download": stage_download, "score": stage_score, "sheets": stage_sheets, "apply": stage_apply}
+    stages = {"download": stage_download, "score": stage_score, "sheets": stage_sheets, "numbered": stage_numbered, "apply": stage_apply}
     if len(sys.argv) != 2 or sys.argv[1] not in stages:
         raise SystemExit(f"usage: fetch_approved.py {{{'|'.join(stages)}}}")
     stages[sys.argv[1]]()
