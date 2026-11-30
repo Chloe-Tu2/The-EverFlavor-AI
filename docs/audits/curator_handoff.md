@@ -1,16 +1,16 @@
-# Curator handoff (2026-11-27)
+# Curator handoff (2026-11-29)
 
 Read this first in a new session, then [atlas_health.md](atlas_health.md), [review_impact.md](review_impact.md) and [release_readiness.md](release_readiness.md). From `scripts/knowledge/atlas_health.py`; the history is in `data/knowledge/atlas/atlas_health_history.jsonl`. **Audit only.**
 
 ## Generated at
 
-- Date: 2026-11-27
-- Time: 19:56
-- Git commit: d0a9a97+work (compared with ae82cc7+work, 2026-11-25)
+- Date: 2026-11-29
+- Time: 20:54
+- Git commit: 61be0c3+work (compared with d0a9a97+work, 2026-11-27)
 
 ## Current status
 
-- Branch: review/cuisine-images-done
+- Branch: review/team-review-kit
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
 - Version: 0.7.2
 - Release readiness 0.8: 7 of 9 conditions done
@@ -75,24 +75,25 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Governance
 
 - Review items open: 30
-- Review items added since the last run: 1
+- Review items added since the last run: 0
 - Review items answered by a person: 11 (items 21, 24, 28, 29, 30, 32, 33, 34, 36, 37, 40)
-- Change since the last run: review items open 29 -> 30
+- Change since the last run: no change
 
 ## Work completed since the last snapshot
 
-- 6c55571 Record Eva's cuisine photo review
-- 284ea49 Q2b: measure other-language Wikipedias as a story source; review item 41
-- 06b8132 Q1: measure the countries' own cuisine pages as a second regional source
-- a8c8337 Hagelslag listed under the Netherlands; a release countdown; Oceania complete
+- 33c8745 Numbered dish photo review pages; apply reads contact_sheet_review.csv
+- 7fd9f0e Cuisine photo review finished: 86 kept, shown with credit; 0.8 is 7 of 9
+- 222c0f8 Bump actions/dependency-review-action from 5.0.0 to 5.0.1
+- 3843d74 Bump astral-sh/setup-uv from 10.3.3 to 10.4.0
+- ec58f91 Bump the codeql group with 2 updates
 
 ## What improved
 
-- review items logged: 40 -> 41
+- nothing measured changed
 
 ## What regressed
 
-- review items open: 29 -> 30
+- nothing
 
 ## Human review required
 

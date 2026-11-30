@@ -125,27 +125,30 @@ def sheet_counts(name: str) -> tuple[int, int]:
 
 
 # the passed contact sheets of the approved photos (docs/audits/approved_photos_check.md: failed ones first)
-PASSED_SHEETS = [f"sheet_{n:03d}.jpg" for n in range(37, 109)]
 
 
 def countdown(done_of: dict[str, str]) -> list[str]:
     """The next release's countdown (med27-coder, 2026-11-25): the reviews left, where they are, and a rough time.
-    The times are estimates (about 20 seconds a cuisine image, 75 seconds a contact sheet), not measurements."""
+    The times are estimates (about 20 seconds a cuisine image, 5 seconds a dish photo), not measurements."""
     images = KNOW / "review" / "cuisine_images.csv"
     rows = list(csv.DictReader(images.open(encoding="utf-8", newline=""))) if images.exists() else []
     open_images = [r for r in rows if not r.get("verdict", "").strip()]
     risk = Counter(r.get("risk", "") for r in open_images)
     seen = ROOT / "data" / "reference" / "contact_sheet_review.csv"
-    done = {r["sheet"] for r in csv.DictReader(seen.open(encoding="utf-8", newline=""))} if seen.exists() else set()
-    sheets = [s for s in PASSED_SHEETS if s not in done]
+    done = {r["sheet"] for r in csv.DictReader(seen.open(encoding="utf-8", newline="")) if r.get("reviewer", "").strip()} \
+        if seen.exists() else set()
+    # the numbered photo sheet (2026-11-29): a photo is done when its row has a reviewer or its old sheet is signed
+    numbers = KNOW / "review" / "dish_photo_numbers.csv"
+    photos = list(csv.DictReader(numbers.open(encoding="utf-8", newline=""))) if numbers.exists() else []
+    open_photos = [r for r in photos if not r.get("reviewer", "").strip() and r.get("old_sheet") not in done]
     left = [((f"Cuisine images: {len(open_images)} of {len(rows)} rows without a verdict "
              f"({risk['likely wrong']} likely wrong first, then {risk['needs a look']} to look at, "
              f"{risk['probably right']} probably right)"), ("`data/knowledge/review/cuisine_images.csv`: `verdict` yes or "
              "no, and `reviewer`"), round(len(open_images) * 20 / 60)),
-            (f"Contact sheets: {len(sheets)} of {len(PASSED_SHEETS)} passed sheets not yet read",
-             ("`data/raw/dish_photos_approved/sheets/` (local); a wrong photo goes in "
-             "`data/reference/dish_photo_review.csv`, a finished sheet in `data/reference/contact_sheet_review.csv`"),
-             round(len(sheets) * 75 / 60))]
+            (f"Dish photos: {len(open_photos)} of {len(photos)} numbered photos not yet checked",
+             ("pages in `data/raw/dish_photo_review_sheets/` (`fetch_approved.py numbered`); answers in "
+              "`data/knowledge/review/dish_photo_numbers.csv`: `keep` no for a wrong photo, and `reviewer` on every "
+              "row checked (see docs/governance/how_to_review.md)"), round(len(open_photos) * 5 / 60))]
     left = [x for x in left if x[2]]
     version = next(iter(done_of), "")
     out = [f"## {version} release countdown", "",
