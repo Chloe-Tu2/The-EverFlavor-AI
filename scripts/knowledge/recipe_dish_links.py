@@ -56,25 +56,33 @@ def fast_find(know: Knowledge, longest: int, dish_name: str, country: str | None
     return (entry, "inside") if entry else (None, "none")
 
 
-def main() -> None:
-    know = Knowledge.load(ROOT / "data" / "knowledge" / "dishes.jsonl")
+def _country(c: object) -> str | None:
+    return c if isinstance(c, str) and c != "Unknown" else None
+
+
+def match_recipes(know: Knowledge | None = None, check: int = 3000) -> pd.DataFrame:
+    """Every recipe with the dish the app links it to: recipe_id, source, dish_name, origin_country, qid ("" when
+    none) and match. Also used by the photo `apply` stage (scripts/dish_photos/fetch_approved.py), so a photo goes to
+    exactly the recipes whose cards show that dish. First checks the fast match against Knowledge.find."""
+    know = know or Knowledge.load(ROOT / "data" / "knowledge" / "dishes.jsonl")
     longest = max(len(k.split()) for k in know.by_name)
     cols = ["recipe_id", "source", "dish_name", "origin_country"]
     df = pd.concat([pd.read_parquet(ROOT / "data" / "processed" / f"recipes_{s}.parquet", columns=cols) for s in SPLITS],
                    ignore_index=True)
-
-    def country(c: object) -> str | None:
-        return c if isinstance(c, str) and c != "Unknown" else None
-
-    for i in random.Random(0).sample(range(len(df)), 3000):
-        a = know.find(df.dish_name[i], country(df.origin_country[i]))
-        b, _ = fast_find(know, longest, df.dish_name[i], country(df.origin_country[i]))
+    for i in random.Random(0).sample(range(len(df)), min(check, len(df))):
+        a = know.find(df.dish_name[i], _country(df.origin_country[i]))
+        b, _ = fast_find(know, longest, df.dish_name[i], _country(df.origin_country[i]))
         if (a or {}).get("qid") != (b or {}).get("qid"):
             raise SystemExit(f"the fast match differs from Knowledge.find on {df.dish_name[i]!r}")
-
-    found = [fast_find(know, longest, str(n), country(c)) for n, c in zip(df.dish_name, df.origin_country)]
+    found = [fast_find(know, longest, str(n), _country(c)) for n, c in zip(df.dish_name, df.origin_country)]
     df["qid"] = [str(e.get("qid") or "") if e else "" for e, _ in found]
     df["match"] = [how for _, how in found]
+    return df
+
+
+def main() -> None:
+    know = Knowledge.load(ROOT / "data" / "knowledge" / "dishes.jsonl")
+    df = match_recipes(know)
     entries = {str(d.get("qid")): d for d in know.dishes if d.get("qid")}
     linked = df[df.qid != ""]
     dishes = {}
