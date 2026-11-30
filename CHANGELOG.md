@@ -18,7 +18,10 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 - **Walter debt, phase 0** (2026-11-30): `scripts/knowledge/version_sources.py` measures how many dishes
   without a version have a Variations-type section in their own Wikipedia article (769 of 3,619, from the cached
-  articles); whether it may answer Walter's "its versions" is review item 42. Audit only.
+  articles). **Applied** (review item 42, med27-coder, 2026-11-30): 694 dishes get a versions answer in the
+  article's own words with credit (`data/knowledge/dish_versions.json`; Similar and Related dishes sections left
+  out), shown on the dish page when Wikidata gives none. Walter's "its versions" rises from 250 to 944 dishes, and
+  dishes that answer all five questions from 149 to 650.
 
 ## [0.8.0] - 2026-11-30
 

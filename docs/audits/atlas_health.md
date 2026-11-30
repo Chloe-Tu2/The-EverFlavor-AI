@@ -17,7 +17,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 - **Representation:** dish families and categories 711; countries with three dishes or more 130; countries with a story 145; Indigenous traditions tracked 6
 - **Enrichment:** entries with a story (History or Origin sentences) 2,759; entries with a Wikidata origin 4,194; entries linked to a family 3,780; entries with a culinary region 644; rich dishes 532; fair dishes 1,490; thin dishes 1,847
 - **Preservation:** entries with an Indigenous tradition 29; Indigenous traditions tracked 6
-- **Governance:** 42 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 11 answered by a person; none closed by Claude.
+- **Governance:** 42 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 12 answered by a person; none closed by Claude.
 
 ## Atlas debt
 
@@ -108,10 +108,10 @@ The average of Walter's five questions their dishes answer (0 to 5); enrichment 
 | New Caledonia | 1 | 3.00 |
 | Rwanda | 1 | 3.00 |
 | Samoa | 1 | 3.00 |
-| Seychelles | 3 | 3.00 |
-| South Sudan | 2 | 3.00 |
 | The Gambia | 1 | 3.00 |
 | Zambia | 1 | 3.00 |
+| Slovakia | 11 | 3.09 |
+| Botswana | 5 | 3.20 |
 
 ## Release readiness
 
