@@ -64,10 +64,9 @@
 
 ## Where we are (2026-11-30)
 
-- **Version:** 0.7.2 beta is released (2026-11-22). **0.8.0, Atlas Foundations**, has 7 of its 9 release
-  conditions met. The last one is a person's review of the staged dish photos (1,147 numbered photos; how:
-  [docs/governance/how_to_review.md](docs/governance/how_to_review.md)); then the photos are linked and 0.8.0 is
-  released. The live countdown: [docs/audits/release_readiness.md](docs/audits/release_readiness.md).
+- **Version:** 0.7.2 beta is released (2026-11-22). **0.8.0, Atlas Foundations**, has 8 of its 9 release
+  conditions met, and the last review is done: Eva and Chloe checked all 1,147 staged dish photos (2026-11-30).
+  What is left is the team trying `main` and the release itself. The live countdown: [docs/audits/release_readiness.md](docs/audits/release_readiness.md).
 - **Where to start reading:** the [planner](docs/plans/README.md) (what is done, in review and next) and the
   [curator handoff](docs/audits/curator_handoff.md) (the atlas's health and its next campaign).
 
@@ -78,13 +77,13 @@ What we have since 0.7.2:
 | The atlas | 163 of 193 UN member states have a dish; world culinary coverage (depth) 70.7%. All three 1.0 coverage targets are met: world 60% or more, Africa 50% or more, Oceania 35% or more. The landing page shows breadth and depth (review item 21) |
 | Governance | Review items 21 to 41 logged; every answered one applied and recorded with who decided (`data/reference/dish_decisions.csv`); an atlas debt score per country, campaign boards and evidence tiers ([docs/governance/](docs/governance/README.md)) |
 | Reviews by the team | Cuisine photos done: all 111 checked by Eva and med27-coder, 86 kept, each with a free licence and a named author. A review guide for every sheet, one set of answer words read the same way by every script, and the dish photo review split into numbered rows the team can share |
-| Photos | The photo `apply` step links each kept dish photo to the recipes that have none (up to 210 dishes and 483 recipes once the review is done) |
+| Photos | Dish photos reviewed by Eva and Chloe (1,087 kept, 60 turned down with a reason) and linked: 198 dishes give a free, credited photo to 458 recipes that had none |
 | Speed and memory | Check my recipe reads a saved 1 MB weights table instead of parsing the USDA zip: peak memory 2.1 GB to 1.1 GB, the first check 5 s to 1 s |
 | Running elsewhere | A start-up check says which data the app runs on and names any missing file (Settings > Data on this computer); `scripts/data_pack.py` packs, verifies and unpacks the data for the team's own computers (below) |
 | Research for later campaigns | Regional sources (Q1) and story sources in other languages (Q2b, item 41) measured; both wait on a person's choice |
 | On a branch, for the team | The **Fresh check** tab (pull request 84): take or upload a photo of a fruit, a vegetable or a fish eye and see how fresh it looks, from notebook 05's models, with a check that the photo shows that food; never says food is safe, the photo is never saved |
 
-What comes next: **0.8.0** (the dish photo review, then the release); **0.9.0**, Atlas Experience (region pages
+What comes next: **0.8.0** (the team's go, then the release); **0.9.0**, Atlas Experience (region pages
 in the app, Walter's five questions, chat with the chef after its red-team tests); **1.0.0**, Culinary Atlas (the
 final presentation, and a hosting decision: where the app runs and which data it may show); **2.0.0**, accounts
 and sharing (email accounts through a proven sign-in service, planned, not built).

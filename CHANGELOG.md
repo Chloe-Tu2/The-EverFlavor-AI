@@ -149,6 +149,9 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   `data/knowledge/review/dish_photo_numbers.csv`, so teammates can split it and answer by pull request; `apply`
   and the release countdown read it. Every script reads answers through `everflavor.review_words` (yes/keep/add,
   no/drop/skip, fix), so a reviewer's word is never missed again. Ruff 0.17.6 (lock refreshed).
+- **Dish photos reviewed and linked** (Eva and Chloe, 2026-11-30): all 1,147 staged photos checked (Eva 1-588,
+  Chloe 589-1147); 1,087 kept and 60 turned down with a reason (packaged products, raw ingredients, other dishes).
+  198 dishes now give a free, credited photo to 458 recipes that had none.
 - **Cuisine photos reviewed** (Eva and med27-coder, 2026-11-26): all 111 cuisine image rows have a verdict; 86 are kept,
   each with a free licence and a named author, and shown as "a photo of X cuisine, not this dish". The script
   now accepts `yes` (the word the release countdown asked for) as well as `keep`.

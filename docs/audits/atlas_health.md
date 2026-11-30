@@ -1,6 +1,6 @@
-# Atlas health (2026-11-29)
+# Atlas health (2026-11-30)
 
-The five measures, the atlas debt and release readiness, from `scripts/knowledge/atlas_health.py` (metrics built 2026-11-25). **Audit only.** Start a session with [curator_handoff.md](curator_handoff.md); what to review first: [review_impact.md](review_impact.md).
+The five measures, the atlas debt and release readiness, from `scripts/knowledge/atlas_health.py` (metrics built 2026-11-30). **Audit only.** Start a session with [curator_handoff.md](curator_handoff.md); what to review first: [review_impact.md](review_impact.md).
 
 ## Headline
 
@@ -115,13 +115,13 @@ The average of Walter's five questions their dishes answer (0 to 5); enrichment 
 
 ## Release readiness
 
-### 0.8.0: 7 of 9 conditions done
+### 0.8.0: 8 of 9 conditions done
 
 | Area | Condition | Readiness |
 |---|---:|---:|
 | Coverage | Coverage counting rule confirmed (review item 21), then world coverage shown in the app | done |
 | Coverage | README dashboard (with exact counts), metrics and sprint impact reports generated automatically | done |
-| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | waiting on a person |
+| Images | Staged photos signed off (the 72 passed contact sheets), then linked: about 203 dishes become rich | done |
 | Images | Cuisine image fallbacks, checked by a person | done |
 | Discovery | Related dishes in Check my recipe | done |
 | Discovery | Map cuisine tags for every country OpenStreetMap has a word for (50+ uses) | done |
