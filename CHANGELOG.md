@@ -22,6 +22,9 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   article's own words with credit (`data/knowledge/dish_versions.json`; Similar and Related dishes sections left
   out), shown on the dish page when Wikidata gives none. Walter's "its versions" rises from 250 to 944 dishes, and
   dishes that answer all five questions from 149 to 650.
+- **Q4 family recovery, a structural gap** (2026-11-30): `family_recovery.py` also measures dishes that Wikidata
+  calls an *instance of* a known family rather than a subclass: 231 dishes in no family today, in 84 countries
+  (Costa Rica, Panama and Tanzania would get their first family). Review item 43 asks whether to read it. Audit only.
 
 ## [0.8.0] - 2026-11-30
 
