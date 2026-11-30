@@ -112,3 +112,14 @@ def test_walter_five_questions_use_sourced_fields_only() -> None:
     got = wg.answers(dish, {"Q1": {"variants": ["Q2"]}}, {"Q1": {"next": [{"qid": "Q3"}]}})
     assert all(got.values())
     assert not any(wg.answers({"qid": "Q9"}, {}, {}).values())
+
+
+def test_article_versions_count_and_similar_dishes_do_not() -> None:
+    """Review item 42: a Variations section answers "its versions"; a Similar dishes section does not."""
+    import version_sources as vs
+    import walter_gaps as wg
+    assert vs.accepted("Regional variations") and vs.accepted("Varieties")
+    assert not vs.accepted("Similar dishes") and not vs.accepted("Related dishes") and not vs.accepted("History")
+    dish = {"qid": "Q9", "summary": "x", "country": "", "origin": [], "kind": "dish"}
+    assert not wg.answers(dish, {}, {})["its versions"]
+    assert wg.answers(dish, {}, {}, {"Q9": {"text": "..."}})["its versions"]

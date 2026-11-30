@@ -4,6 +4,8 @@ Walter answers "its versions" for only 250 of 3,869 dishes (Wikidata subclass li
 
 Of the 3,619 dishes without a version, 3,619 have a cached whole article; **769** of those have a section that looks like it lists versions, in 89 countries.
 
+**Applied (item 42, med27-coder, 2026-11-30):** 694 dishes get a versions answer from their article (Similar and Related dishes sections left out), in `data/knowledge/dish_versions.json`.
+
 ## The commonest section headings
 
 | Heading | Articles |
@@ -28,7 +30,7 @@ Of the 3,619 dishes without a version, 3,619 have a cached whole article; **769*
 
 | Dish | Country | Section | First sentence |
 |---|---:|---:|---:|
-| 'Ota 'ika | Tonga | Similar dishes | Similar dishes are kinilaw and ata-ata of the Philippines, and  kelaguen of the Marianas Islands. |
+| 'Ota 'ika | Tonga | Similar dishes | Similar dishes are kinilaw and ata-ata of the Philippines, and kelaguen of the Marianas Islands. |
 | Acar | Indonesia | Regional cuisines | In Indonesia, acar is commonly made from small chunks of cucumber, carrot, shallot, bird's eye chili and occasionally pineapple, and marinated in a sweet and sour solution of sugar and vinegar. |
 | Acquacotta | Italy | Variations | Acquacotta con funghi is an acquacotta soup variation that uses porcini mushrooms as a primary ingredient. |
 | Adana kebabı | Turkey | Variations | Many variations of the kıyma kebabı, all based on hand-chopped lamb meat and tail fat, are found around the Cilician and Mesopotamian parts of the former Ottoman Empire. |
