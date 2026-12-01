@@ -1,7 +1,10 @@
 # Chat With the Chef: Plan
 
 A plan for a "chat with the chef" bubble in the EverFlavor Kitchen app, like the chat widgets on many websites.
-Nothing is built yet. Part of the [planner](README.md). Written 2026-10-26 (Claude, with med27-coder); the
+Part of the [planner](README.md). **Step 1 is built** (2026-11-30): `src/everflavor/chat.py` with
+`tests/test_chat.py` (the section 6 red-team cases, a fake model that gives in to every attack). Answers to the
+open questions in section 8 used for now: free text in rules mode (question 2), 6 earlier turns (question 3),
+English only (question 4). The bubble (step 2) is next. Written 2026-10-26 (Claude, with med27-coder); the
 Streamlit, Ollama and accessibility facts were read on that day.
 
 ## In short

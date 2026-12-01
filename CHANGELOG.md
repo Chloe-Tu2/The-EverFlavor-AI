@@ -16,6 +16,14 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Chat with the chef, the back end** (0.9, [CHEF_CHAT.md](docs/plans/CHEF_CHAT.md) step 1, 2026-11-30):
+  `src/everflavor/chat.py`. One entry point, `chat()`, answers with the project's own tools: a pasted recipe always
+  goes through the safety gate in code; with a local model other questions go to `ask_agent`, without one a rules
+  router answers recipe ideas, checks, swaps, calories and stores. Every answer is guarded; "halal" and "kosher"
+  alone become "-friendly"; medical questions get a fixed line; a message cannot change the profile; recipe cards
+  come from tool rows checked again by the gate; only the chef's own replies count as history. 14 tests in
+  `tests/test_chat.py`, the plan's red-team cases among them. No page yet: the bubble is step 2.
+
 - **Walter debt, phase 0** (2026-11-30): `scripts/knowledge/version_sources.py` measures how many dishes
   without a version have a Variations-type section in their own Wikipedia article (769 of 3,619, from the cached
   articles). **Applied** (review item 42, med27-coder, 2026-11-30): 694 dishes get a versions answer in the
