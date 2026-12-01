@@ -25,22 +25,22 @@
  "representative_dishes": [
   "Matzah",
   "Shakshouka",
+  "Fatayer",
+  "Qatayef",
   "Börek",
   "Pastilla",
   "Tagine",
-  "Qrashel",
-  "Fatayer",
-  "Qatayef"
+  "Harira"
  ],
  "dish_families": [
   "flatbread",
-  "salad",
   "pastry",
-  "hot sauce",
   "pancake",
+  "salad",
+  "cheese",
+  "hot sauce",
   "bread",
-  "bread roll",
-  "pie"
+  "egg dish"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -67,6 +67,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

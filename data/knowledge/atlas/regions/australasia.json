@@ -27,9 +27,9 @@
  "dish_families": [
   "biscuit",
   "bread",
+  "confectionery",
   "sandwich",
   "pastry",
-  "confectionery",
   "coffee drink",
   "potato dish",
   "open sandwich"
@@ -67,6 +67,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

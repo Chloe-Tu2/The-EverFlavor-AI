@@ -1,4 +1,4 @@
-# Coverage: Africa (2026-11-25)
+# Coverage: Africa (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -8,9 +8,9 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Cameroon | low | 8 | 0 | 1 | 1 | 0 | 0 | 100% |
+| Cameroon | low | 8 | 0 | 2 | 2 | 0 | 0 | 100% |
 | Angola | low | 3 | 0 | 0 | 0 | 10 | 0 | 100% |
-| Chad | low | 3 | 1 | 1 | 1 | 0 | 0 | 100% |
+| Chad | low | 3 | 1 | 2 | 2 | 0 | 0 | 100% |
 | Central African Republic | low | 2 | 0 | 0 | 0 | 0 | 0 | 100% |
 | Democratic Republic of the Congo | low | 2 | 0 | 0 | 0 | 0 | 0 | 100% |
 | Congo | low | 1 | 0 | 0 | 0 | 7 | 0 | 100% |
@@ -26,11 +26,11 @@ Back to [world coverage](coverage_world.md).
 | Kenya | low | 5 | 3 | 2 | 2 | 4 | 1 | 83% |
 | Somalia | low | 4 | 1 | 3 | 3 | 9 | 0 | 100% |
 | Eritrea | low | 4 | 0 | 2 | 2 | 0 | 0 | 100% |
-| Madagascar | low | 4 | 1 | 2 | 2 | 0 | 0 | 100% |
+| Madagascar | low | 4 | 1 | 3 | 3 | 0 | 0 | 100% |
 | Uganda | low | 4 | 1 | 1 | 1 | 0 | 3 | 57% |
 | Mauritius | low | 3 | 2 | 2 | 2 | 0 | 0 | 100% |
 | Seychelles | low | 3 | 1 | 0 | 0 | 0 | 0 | 100% |
-| Tanzania | low | 3 | 1 | 0 | 0 | 0 | 1 | 75% |
+| Tanzania | low | 3 | 1 | 1 | 1 | 0 | 1 | 75% |
 | South Sudan | low | 2 | 0 | 2 | 2 | 0 | 0 | 100% |
 | Malawi | low | 1 | 0 | 0 | 0 | 0 | 0 | 100% |
 | Mozambique | low | 1 | 0 | 1 | 1 | 0 | 0 | 100% |
@@ -45,7 +45,7 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| South Africa | medium | 28 | 12 | 14 | 16 | 606 | 1 | 97% |
+| South Africa | medium | 28 | 12 | 17 | 20 | 606 | 1 | 97% |
 | Botswana | low | 5 | 1 | 1 | 2 | 6 | 0 | 100% |
 | Namibia | recipes only | 0 | 0 | 0 | 0 | 4 | 0 |  |
 | Eswatini | absent | 0 | 0 | 0 | 0 | 0 | 0 |  |
@@ -55,12 +55,12 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Nigeria | high | 53 | 7 | 9 | 21 | 32 | 8 | 87% |
-| Senegal | low | 10 | 2 | 5 | 5 | 0 | 0 | 100% |
-| Ghana | low | 9 | 4 | 4 | 4 | 0 | 1 | 90% |
+| Nigeria | high | 53 | 7 | 10 | 29 | 32 | 8 | 87% |
+| Senegal | low | 10 | 2 | 6 | 6 | 0 | 0 | 100% |
+| Ghana | low | 9 | 4 | 5 | 6 | 0 | 1 | 90% |
 | Benin | low | 4 | 1 | 1 | 2 | 0 | 0 | 100% |
 | Togo | low | 3 | 1 | 1 | 2 | 0 | 0 | 100% |
-| Mali | low | 2 | 0 | 1 | 1 | 0 | 0 | 100% |
+| Mali | low | 2 | 0 | 1 | 2 | 0 | 0 | 100% |
 | Niger | low | 2 | 0 | 0 | 0 | 0 | 0 | 100% |
 | Cape Verde | low | 1 | 0 | 1 | 1 | 0 | 0 | 100% |
 | Ivory Coast | low | 1 | 0 | 0 | 0 | 0 | 0 | 100% |

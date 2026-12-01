@@ -1,16 +1,16 @@
-# World culinary coverage (2026-11-25)
+# World culinary coverage (2026-11-30)
 
 How well each food tradition is represented, the headline metric from 2026-11-22 (decided by med27-coder): dish and recipe counts are secondary. Built by `scripts/knowledge/culinary_coverage.py`; per country: `data/knowledge/atlas/culinary_coverage.json`. **Audit only.**
 
 **Level 1**, five checks: three representative dishes; a dish family; a cuisine description; a food history; regional styles (where it has culinary regions). **Level 2:** the share of its culinary regions that hold a dish. **Level 3:** the share of its dish families' known members we have. **Coverage** = 60 x level-1 checks met / 5 + 20 x level 2 + 20 x level 3 (a country with no culinary regions in the place tree: the other levels out of 80, scaled to 100), averaged over the counted countries (CLDR, 100,000 people or more: a proposed rule).
 
-**World culinary coverage: 70.7%.** 117 of 200 counted countries meet level 1; 165 have at least one dish.
+**World culinary coverage: 70.7%.** 118 of 200 counted countries meet level 1; 165 have at least one dish.
 
 ## By continent
 
 | Continent | Counted countries | With a dish | Level 1 met | Coverage |
 |---|---:|---:|---:|---:|
-| Africa | 57 | 40 | 18 | 54.5% |
+| Africa | 57 | 40 | 19 | 54.8% |
 | Americas | 39 | 35 | 22 | 73.4% |
 | Asia | 51 | 45 | 39 | 81.2% |
 | Europe | 41 | 39 | 35 | 87.8% |
@@ -26,7 +26,7 @@ How well each food tradition is represented, the headline metric from 2026-11-22
 | Africa / Middle Africa | 9 | 6 | 1 | 45.8% |
 | Oceania / Micronesian Region | 2 | 1 | 1 | 47.5% |
 | Africa / Western Africa | 16 | 12 | 4 | 52.4% |
-| Africa / Eastern Africa | 20 | 14 | 5 | 53.0% |
+| Africa / Eastern Africa | 20 | 14 | 6 | 53.9% |
 | Americas / Caribbean | 16 | 13 | 6 | 57.8% |
 | Asia / Eastern Asia | 8 | 6 | 6 | 70.5% |
 | Asia / Western Asia | 18 | 15 | 11 | 75.3% |
@@ -48,7 +48,7 @@ How well each food tradition is represented, the headline metric from 2026-11-22
 | Missing | Countries |
 |---|---:|
 | three representative dishes | 35 |
-| a dish family | 27 |
+| a dish family | 26 |
 | a food history | 23 |
 | a cuisine description | 18 |
 
@@ -73,13 +73,13 @@ How well each food tradition is represented, the headline metric from 2026-11-22
 | Tunisia | Northern Africa | 8 | 7 | 97.2 | none |
 | Nigeria | Western Africa | 53 | 32 | 96.7 | none |
 | Kenya | Eastern Africa | 5 | 4 | 95.8 | none |
+| Tanzania | Eastern Africa | 3 | 0 | 93.8 | none |
 | Uganda | Eastern Africa | 4 | 0 | 89.3 | none |
 | Angola | Middle Africa | 3 | 10 | 81.2 | a dish family |
 | Cape Verde | Western Africa | 1 | 0 | 81.2 | three representative dishes |
 | Chad | Middle Africa | 3 | 0 | 81.2 | a food history |
 | Eritrea | Eastern Africa | 4 | 0 | 81.2 | a cuisine description |
 | Somalia | Eastern Africa | 4 | 9 | 81.2 | a food history |
-| Tanzania | Eastern Africa | 3 | 0 | 75.0 | a dish family |
 | Central African Republic | Middle Africa | 2 | 0 | 62.5 | three representative dishes; a dish family |
 | Mali | Western Africa | 2 | 0 | 62.5 | three representative dishes; a cuisine description |
 | Mozambique | Eastern Africa | 1 | 0 | 62.5 | three representative dishes; a food history |

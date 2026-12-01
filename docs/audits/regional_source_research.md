@@ -1,4 +1,4 @@
-# Regional source research (Q1 phase 0, 2026-11-26)
+# Regional source research (Q1 phase 0, 2026-11-30)
 
 116 countries with a dish have no regional data. The goal of phase 0 is a trustworthy source, not data. From `scripts/knowledge/regional_sources.py`. **Audit only:** no region is added; a person chooses the source and the mapping rule (a review item).
 

@@ -1,4 +1,4 @@
-# Country representation (2026-11-25)
+# Country representation (2026-11-30)
 
 Three scores per country from `scripts/knowledge/country_scores.py`: **coverage** (at least one dish), **representation** (depth, families, stories, culinary regions) and **enrichment** (origins, variants, related dishes, Walter's lines). Countries of 100,000 people or more. The score rules are a proposal for review (needs_human_review item 28). **Audit only.**
 
@@ -7,19 +7,19 @@ Three scores per country from `scripts/knowledge/country_scores.py`: **coverage*
 | Countries | 200 |
 | Covered | 165 |
 | With three dishes or more | 130 |
-| Weak representation | 37 |
-| Representation (average of covered countries) | 67.1 |
-| Enrichment (average of covered countries) | 57.7 |
+| Weak representation | 35 |
+| Representation (average of covered countries) | 69.3 |
+| Enrichment (average of covered countries) | 58.8 |
 
 ## By continent
 
 | Continent | Countries | Covered | Weak | Representation | Enrichment |
 |---|---:|---:|---:|---:|---:|
-| Africa | 57 | 40 | 17 | 55.9 | 54.9 |
-| Americas | 39 | 35 | 11 | 64.9 | 56.4 |
-| Asia | 51 | 45 | 4 | 74.1 | 58.5 |
-| Europe | 41 | 39 | 2 | 73.7 | 62.1 |
-| Oceania | 12 | 6 | 3 | 58.1 | 48.4 |
+| Africa | 57 | 40 | 15 | 58.3 | 56.6 |
+| Americas | 39 | 35 | 11 | 67.2 | 56.8 |
+| Asia | 51 | 45 | 4 | 76.3 | 59.5 |
+| Europe | 41 | 39 | 2 | 76.2 | 63.5 |
+| Oceania | 12 | 6 | 3 | 58.3 | 48.5 |
 
 ## Weak representation (the next sprint's targets)
 
@@ -38,29 +38,27 @@ Three scores per country from `scripts/knowledge/country_scores.py`: **coverage*
 | Bahrain | Asia | 1 | 44.4 | 25.0 |
 | Barbados | Americas | 1 | 44.4 | 75.0 |
 | Bhutan | Asia | 1 | 44.4 | 50.0 |
-| Chad | Africa | 3 | 44.4 | 58.3 |
 | Grenada | Americas | 1 | 44.4 | 75.0 |
 | Guadeloupe | Americas | 1 | 44.4 | 50.0 |
 | Ivory Coast | Africa | 1 | 44.4 | 50.0 |
 | Montenegro | Europe | 1 | 44.4 | 75.0 |
 | Mozambique | Africa | 1 | 44.4 | 75.0 |
 | New Caledonia | Oceania | 1 | 44.4 | 25.0 |
-| Panama | Americas | 1 | 44.4 | 50.0 |
 | Rwanda | Africa | 1 | 44.4 | 25.0 |
 | Saint Lucia | Americas | 1 | 44.4 | 75.0 |
 | Sierra Leone | Africa | 1 | 44.4 | 75.0 |
-| Tanzania | Africa | 3 | 44.4 | 50.0 |
 | The Gambia | Africa | 1 | 44.4 | 75.0 |
 | Antigua and Barbuda | Americas | 2 | 55.6 | 50.0 |
-| Mali | Africa | 2 | 55.6 | 62.5 |
 | South Sudan | Africa | 2 | 55.6 | 62.5 |
 | Suriname | Americas | 2 | 55.6 | 50.0 |
 | Tonga | Oceania | 2 | 55.6 | 25.0 |
 | Democratic Republic of the Congo | Africa | 2 | 72.2 | 50.0 |
 | Honduras | Americas | 2 | 72.2 | 62.5 |
+| Mali | Africa | 2 | 72.2 | 75.0 |
 | Belize | Americas | 1 | 77.8 | 25.0 |
 | Cape Verde | Africa | 1 | 77.8 | 75.0 |
 | Congo | Africa | 1 | 77.8 | 50.0 |
+| Panama | Americas | 1 | 77.8 | 50.0 |
 | United Arab Emirates | Asia | 1 | 77.8 | 75.0 |
 
 ## Not covered yet

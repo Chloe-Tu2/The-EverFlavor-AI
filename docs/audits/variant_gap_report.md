@@ -1,48 +1,48 @@
-# Variant gaps (2026-11-25)
+# Variant gaps (2026-11-30)
 
 Families whose own dish EverFlavor has, with versions we lack: adding these joins the graph at once (each gets a "version of" link). Most missing first.
 
 | Family | Members | We have | Missing | Missing, for example |
 |---|---:|---:|---:|---:|
-| bread | 207 | 94 | 113 | Adobe bread, Amish Friendship Bread, Antigua Sunday Bread, Apple Bread, Bappir, Basler Brot |
-| pastry | 230 | 132 | 98 | Allerheiligenstriezel, Banana roll, Belly button pastry, Bethmännchen, Bezhi, Black sesame roll |
-| confectionery | 173 | 82 | 91 | Alfeñique, Aplets & Cotlets, Bachwürfel, Belgian praline, Black Jack, Brain Licker |
-| cake | 163 | 77 | 86 | Amish Friendship Bread, Biscuit cake, Boulou, Buccellato di Lucca, Cake dress, Chantilly cake |
-| sandwich | 122 | 66 | 56 | Ayvalık tostu, Bokit, Bosna, Camel rider, Cheese and pickle sandwich, Cudighi |
+| bread | 216 | 103 | 113 | Adobe bread, Amish Friendship Bread, Antigua Sunday Bread, Apple Bread, Bappir, Basler Brot |
+| pastry | 252 | 154 | 98 | Allerheiligenstriezel, Banana roll, Belly button pastry, Bethmännchen, Bezhi, Black sesame roll |
+| confectionery | 201 | 110 | 91 | Alfeñique, Aplets & Cotlets, Bachwürfel, Belgian praline, Black Jack, Brain Licker |
+| cake | 165 | 79 | 86 | Amish Friendship Bread, Biscuit cake, Boulou, Buccellato di Lucca, Cake dress, Chantilly cake |
+| sandwich | 130 | 74 | 56 | Ayvalık tostu, Bokit, Bosna, Camel rider, Cheese and pickle sandwich, Cudighi |
 | ice cream | 66 | 13 | 53 | Biscuit Tortoni, Butter Brickle, Butter Pecan, Chocolate chip cookie dough ice cream, Coffee ice cream, Cookies and Cream |
-| pie | 97 | 50 | 47 | Banbury cake, Banoffee pie, Bedfordshire clanger, Black bottom pie, Butterscotch pie, Cookie Cake Pie |
-| cookie | 85 | 42 | 43 | Achappam, Antwerps Handje, Bath Oliver, Berger Cookies, Biscochos, Brussels cookies |
-| salad | 125 | 84 | 41 | Buddha bowl, Caesar salad, Chilean salad, Esgarrat, Israeli eggplant salad, Kachumber |
+| pie | 100 | 53 | 47 | Banbury cake, Banoffee pie, Bedfordshire clanger, Black bottom pie, Butterscotch pie, Cookie Cake Pie |
+| cookie | 88 | 45 | 43 | Achappam, Antwerps Handje, Bath Oliver, Berger Cookies, Biscochos, Brussels cookies |
+| salad | 132 | 91 | 41 | Buddha bowl, Caesar salad, Chilean salad, Esgarrat, Israeli eggplant salad, Kachumber |
 | pizza | 62 | 28 | 34 | Altoona-style pizza, Argentine pizza, Baked beans pizza, Buffalo-style pizza, Chocolate pizza, Colorado-style pizza |
 | pudding | 75 | 41 | 34 | Bakewell pudding, Brown Betty, Chocolate Biscuit pudding, Cottage Pudding, Dock pudding, Ekmek kadayıfı |
-| stew | 118 | 86 | 32 | Andrajos, Asopao, Calulu, Cocido Montañés, Eintopf, Estufao |
-| biscuit | 61 | 32 | 29 | Abernethy biscuit, Bath Oliver, Bourbon biscuit, Bredela, Cornish fairing, Florentine biscuit |
-| chocolate | 28 | 3 | 25 | Belgian chocolate, Dutch-process cocoa, Gianduja, Giri choco, Mingles, Pellizco |
+| stew | 125 | 93 | 32 | Andrajos, Asopao, Calulu, Cocido Montañés, Eintopf, Estufao |
+| biscuit | 63 | 34 | 29 | Abernethy biscuit, Bath Oliver, Bourbon biscuit, Bredela, Cornish fairing, Florentine biscuit |
+| chocolate | 29 | 4 | 25 | Belgian chocolate, Dutch-process cocoa, Gianduja, Giri choco, Mingles, Pellizco |
 | hamburger | 33 | 9 | 24 | 50/50 burger, BK Stacker, BK XXL, Bacon Deluxe, Bonus Jack, Kiwiburger |
-| doughnut | 49 | 28 | 21 | An-doughnut, Boston cream doughnut, Brown Bobby, Cake doughnut, Coconut doughnut, Donut hole |
+| doughnut | 50 | 29 | 21 | An-doughnut, Boston cream doughnut, Brown Bobby, Cake doughnut, Coconut doughnut, Donut hole |
 | mochi | 21 | 4 | 17 | Goheimochi, Hishi mochi, Kusa mochi, Moffle, agemochi, akumaki |
-| pancake | 48 | 32 | 16 | Boûkète, Crempog, David Eyre's pancake, Filoz, Gyabrag, Pan bati |
+| pancake | 50 | 34 | 16 | Boûkète, Crempog, David Eyre's pancake, Filoz, Gyabrag, Pan bati |
 | bread roll | 22 | 8 | 14 | Belfast bap, French roll, Houska, Iced bun, Kaiser roll, Kolot |
 | sponge cake | 29 | 15 | 14 | Battenberg cake, Donauwelle, Fanta Cake, Frankfurter Kranz, Génoise cake, Ji dan gao |
-| pasta | 87 | 74 | 13 | Farfel, Lorighittas, Manicotti, Pasta mollicata, alphabet pasta, banana pasta |
+| pasta | 91 | 78 | 13 | Farfel, Lorighittas, Manicotti, Pasta mollicata, alphabet pasta, banana pasta |
 | curry | 18 | 8 | 10 | 3-in-1, Buttermilk curry, Ceylon, Kaalan, Paneer makhani, Portuguese sauce |
 | sushi | 11 | 1 | 10 | Rainbow roll, Sinaloan sushi, chirashizushi, inarizushi, makizushi, nigirizushi |
 | budino | 12 | 3 | 9 | Angel Delight, Mango pudding, Teurgoule, bonet, junket, panna cotta |
 | open sandwich | 16 | 7 | 9 | Butterbrot, Kottenbutter, Sol over Gudhjem, Toast Hawaii, Uitsmijter, canapé |
 | rice cake | 20 | 11 | 9 | Hee pan, Ikomochi, Siru-tteok, Tupig, Yubeshi, lampet |
 | meatball | 12 | 4 | 8 | Crab jujube, Harput meatballs, Mavželj, Mirik meatball, Swedish meatballs, pork ball |
-| bun | 10 | 3 | 7 | Colston bun, Pope Ladies, Sally Lunn bun, cream roll, hot dog bun, peanut butter bun |
-| fish sauce | 18 | 11 | 7 | Anchovy essence, Bagoong terong, Pissalat, Shottsuru, Tiparos, garum |
-| fritter | 23 | 16 | 7 | Conch fritter, Corn Mosa, Okoy, Tilkor Tarua, bugak, hojuela |
-| kebab | 18 | 11 | 7 | Bonab Kababi, Jujeh kabab, Kabab Barg, Shami kebab, Tunde ke kabab, chelow kabab |
-| blood sausage | 16 | 10 | 6 | Beutelwurst, Gyurma, Panhas, Slatur, Stornoway black pudding, flönz |
+| bun | 11 | 4 | 7 | Colston bun, Pope Ladies, Sally Lunn bun, cream roll, hot dog bun, peanut butter bun |
+| fish sauce | 19 | 12 | 7 | Anchovy essence, Bagoong terong, Pissalat, Shottsuru, Tiparos, garum |
+| fritter | 24 | 17 | 7 | Conch fritter, Corn Mosa, Okoy, Tilkor Tarua, bugak, hojuela |
+| kebab | 19 | 12 | 7 | Bonab Kababi, Jujeh kabab, Kabab Barg, Shami kebab, Tunde ke kabab, chelow kabab |
+| blood sausage | 17 | 11 | 6 | Beutelwurst, Gyurma, Panhas, Slatur, Stornoway black pudding, flönz |
 | custard | 10 | 4 | 6 | Chiboust cream, Goxua, Intxaursaltsa, banana custard, crème anglaise, doce de ovos |
 | meat pie | 17 | 11 | 6 | Fleischkuekle, Murcian meat pie, game pie, steak and kidney pie, steak and oyster pie, steak pie |
 | waffle | 10 | 4 | 6 | Andruty kaliskie, Belgian waffle, Brussels waffle, Moffle, croffle, potato waffle |
-| donburi | 9 | 4 | 5 | Chūkadon, Tenshindon, butadon, tanindon, tendon |
-| fish soup | 27 | 22 | 5 | Balık çorbası, Bermuda fish chowder, Mojakka, fish chowder, imitation shark's fin soup |
+| donburi | 10 | 5 | 5 | Chūkadon, Tenshindon, butadon, tanindon, tendon |
+| fish soup | 28 | 23 | 5 | Balık çorbası, Bermuda fish chowder, Mojakka, fish chowder, imitation shark's fin soup |
 | fries | 6 | 1 | 5 | air-fried fries, freedom fries, orange chips, triple-cooked chips, waffle fries |
-| hot dog | 14 | 9 | 5 | Czech-style hot dog, Ketwurst, Montreal hot dog, Norfolk hot dog, cheese dog |
+| hot dog | 15 | 10 | 5 | Czech-style hot dog, Ketwurst, Montreal hot dog, Norfolk hot dog, cheese dog |
 | hot pot | 7 | 2 | 5 | Chaoshan beef hot pot, Conveyor belt hot pot, mala hot pot, nabemono, ohaw |
 
 ## The families asked about
@@ -51,9 +51,9 @@ Families whose own dish EverFlavor has, with versions we lack: adding these join
 - **pierogi:** not a family on Wikidata in notebook 15.
 - **ramen:** 1 of 6 versions present; missing: Iekei Ramen, Kagoshima ramen, Kitakata ramen, Taiwan mazesoba, tonkotsu ramen.
 - **curry:** 8 of 18 versions present; missing: 3-in-1, Buttermilk curry, Ceylon, Kaalan, Paneer makhani, Portuguese sauce, Pulissery, Sai bhaji.
-- **dumpling:** 26 of 32 versions present; missing: Dhapu momo, Mataz, Mirik meatball, Oyaki, jau gok, manti.
+- **dumpling:** 27 of 33 versions present; missing: Dhapu momo, Mataz, Mirik meatball, Oyaki, jau gok, manti.
 - **pizza:** 28 of 62 versions present; missing: Altoona-style pizza, Argentine pizza, Baked beans pizza, Buffalo-style pizza, Chocolate pizza, Colorado-style pizza, Fugazza, Greek pizza.
 - **taco:** 2 of 5 versions present; missing: Double decker taco, Spaghetti taco, taco rice.
-- **kebab:** 11 of 18 versions present; missing: Bonab Kababi, Jujeh kabab, Kabab Barg, Shami kebab, Tunde ke kabab, chelow kabab, stonner kebab.
+- **kebab:** 12 of 19 versions present; missing: Bonab Kababi, Jujeh kabab, Kabab Barg, Shami kebab, Tunde ke kabab, chelow kabab, stonner kebab.
 - **pilaf:** 1 of 2 versions present; missing: Baghali polo.
-- **noodle:** 32 of 43 versions present; missing: Chinkiang pot cover noodles, Japanese noodles, Khauk swè, Korean noodles, Singapore chow mein, Tarempa noodles, Vietnamese noodles, cart noodle.
+- **noodle:** 34 of 45 versions present; missing: Chinkiang pot cover noodles, Japanese noodles, Khauk swè, Korean noodles, Singapore chow mein, Tarempa noodles, Vietnamese noodles, cart noodle.

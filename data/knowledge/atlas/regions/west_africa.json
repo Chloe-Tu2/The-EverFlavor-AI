@@ -44,17 +44,17 @@
   "Omo tuo",
   "Eba",
   "Peanut soup",
-  "Palm nut soup"
+  "Thieboudienne"
  ],
  "dish_families": [
   "soup",
   "swallow",
   "stew",
+  "meat dish",
+  "seed",
   "chicken dish",
   "okra soup",
-  "rice",
-  "meat dish",
-  "fish dish"
+  "rice"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -78,6 +78,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

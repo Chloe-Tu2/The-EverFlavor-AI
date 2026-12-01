@@ -9,14 +9,14 @@
   "no photo": 1,
   "weak Walter": 1
  },
- "total": 538,
- "per_country": 3.15,
+ "total": 530,
+ "per_country": 3.1,
  "per_gap": {
   "no culinary region": 116,
   "no story": 26,
-  "no family": 17,
+  "no family": 14,
   "one dish only": 28,
-  "no photo": 45,
+  "no photo": 43,
   "weak Walter": 3
  },
  "countries": [
@@ -286,19 +286,6 @@
    ]
   },
   {
-   "country": "Panama",
-   "continent": "Americas",
-   "subregion": "Central America",
-   "dishes": 1,
-   "walter": 5.0,
-   "debt": 7,
-   "gaps": [
-    "no culinary region",
-    "no family",
-    "one dish only"
-   ]
-  },
-  {
    "country": "San Marino",
    "continent": "Europe",
    "subregion": "Southern Europe",
@@ -469,6 +456,18 @@
    ]
   },
   {
+   "country": "Panama",
+   "continent": "Americas",
+   "subregion": "Central America",
+   "dishes": 1,
+   "walter": 5.0,
+   "debt": 5,
+   "gaps": [
+    "no culinary region",
+    "one dish only"
+   ]
+  },
+  {
    "country": "Bosnia and Herzegovina",
    "continent": "Europe",
    "subregion": "Southern Europe",
@@ -502,18 +501,6 @@
    "gaps": [
     "no culinary region",
     "no story"
-   ]
-  },
-  {
-   "country": "Costa Rica",
-   "continent": "Americas",
-   "subregion": "Central America",
-   "dishes": 3,
-   "walter": 4.33,
-   "debt": 5,
-   "gaps": [
-    "no culinary region",
-    "no family"
    ]
   },
   {
@@ -709,18 +696,6 @@
    ]
   },
   {
-   "country": "Iraq",
-   "continent": "Asia",
-   "subregion": "Western Asia",
-   "dishes": 15,
-   "walter": 3.8,
-   "debt": 4,
-   "gaps": [
-    "no culinary region",
-    "no photo"
-   ]
-  },
-  {
    "country": "Armenia",
    "continent": "Asia",
    "subregion": "Western Asia",
@@ -765,6 +740,17 @@
    "gaps": [
     "no family",
     "no photo"
+   ]
+  },
+  {
+   "country": "Costa Rica",
+   "continent": "Americas",
+   "subregion": "Central America",
+   "dishes": 3,
+   "walter": 4.33,
+   "debt": 3,
+   "gaps": [
+    "no culinary region"
    ]
   },
   {
@@ -1230,6 +1216,17 @@
    ]
   },
   {
+   "country": "Iraq",
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "dishes": 15,
+   "walter": 3.8,
+   "debt": 3,
+   "gaps": [
+    "no culinary region"
+   ]
+  },
+  {
    "country": "Cambodia",
    "continent": "Asia",
    "subregion": "Southeast Asia",
@@ -1450,17 +1447,6 @@
    ]
   },
   {
-   "country": "Tanzania",
-   "continent": "Africa",
-   "subregion": "Eastern Africa",
-   "dishes": 3,
-   "walter": 4.0,
-   "debt": 2,
-   "gaps": [
-    "no family"
-   ]
-  },
-  {
    "country": "Democratic Republic of the Congo",
    "continent": "Africa",
    "subregion": "Middle Africa",
@@ -1505,20 +1491,18 @@
    ]
   },
   {
-   "country": "Ethiopia",
-   "continent": "Africa",
-   "subregion": "Eastern Africa",
-   "dishes": 11,
-   "walter": 3.55,
-   "debt": 1,
-   "gaps": [
-    "no photo"
-   ]
-  },
-  {
    "country": "Sudan",
    "continent": "Africa",
    "subregion": "Northern Africa",
+   "dishes": 3,
+   "walter": 4.0,
+   "debt": 0,
+   "gaps": []
+  },
+  {
+   "country": "Tanzania",
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
    "dishes": 3,
    "walter": 4.0,
    "debt": 0,
@@ -1575,6 +1559,15 @@
    "subregion": "Western Africa",
    "dishes": 10,
    "walter": 3.7,
+   "debt": 0,
+   "gaps": []
+  },
+  {
+   "country": "Ethiopia",
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "dishes": 11,
+   "walter": 3.55,
    "debt": 0,
    "gaps": []
   },

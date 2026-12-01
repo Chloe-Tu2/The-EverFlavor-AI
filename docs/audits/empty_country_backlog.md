@@ -1,4 +1,4 @@
-# UN member states with no dish yet (2026-11-25)
+# UN member states with no dish yet (2026-11-30)
 
 30 of the 193 UN member states have no dish in the atlas. What their sources hold and what to try next, easiest first (sprint 5's starting list). From `scripts/knowledge/empty_country_backlog.py`. **Audit only.**
 
