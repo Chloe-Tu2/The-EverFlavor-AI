@@ -28,6 +28,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   2026-11-30): notebook 15 also reads *instance of* (P31) links to a known family, category or grouping, and the
   Food Graph credits those edges to Wikidata P31. 516 dishes gain 559 memberships; entries linked to a family rise
   from 3,780 to 4,095, and countries with no family fall from 17 to 14.
+- **Q3 image completion, phase 0** (2026-11-30): `scripts/knowledge/photo_sources.py` looks for free Commons
+  photos for the dishes of the 43 countries with no photo, which have no Wikidata image: the lead image of the
+  dish's own Wikipedia article, then its Commons category. File information only, nothing downloaded. 65 of 84
+  dishes have a candidate that passes the photo pipeline's rules, reaching 27 of the 43 countries; they are queued
+  in `data/knowledge/media/photo_source_candidates.json` for a person to check by eye
+  ([photo_source_research.md](docs/audits/photo_source_research.md)).
 
 ## [0.8.0] - 2026-11-30
 
