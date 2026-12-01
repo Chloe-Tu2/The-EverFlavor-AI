@@ -38,6 +38,16 @@ Always put your name in `reviewer`, or the answer does not count. A short `note`
 
 ## After 0.8.0
 
+### Photos for the "no photo" countries (Q3, open)
+
+- Look at: the 6 numbered pages `photos_001_numbers_1-12.jpg` to `photos_006_...` (shared by the team; made with
+  `python -I scripts/dish_photos/review_photo_sources.py pages`). Each photo has a big number, its dish and its
+  country.
+- Fill in: `data/knowledge/review/photo_source_numbers.csv`, one row per number (65 rows, about 10 minutes).
+- Answer: as for the dish photos: `keep` = `no` with a short `reason` when the photo does not show that dish; your
+  name in `reviewer` on every row you looked at. `photo_check` is the automatic check's hint only.
+- Unlocks: dishes of up to 27 countries gain their first photo, so those countries leave the "no photo" debt.
+
 | Sheet | What you decide | Answer columns |
 |---|---|---|
 | `data/knowledge/review/cuisine_page_picks.csv` (item 38) | should this article become a dish of that country? Start with rows whose `intro_names` is "the country" | `verdict` (`add` or `skip`), `note` |
