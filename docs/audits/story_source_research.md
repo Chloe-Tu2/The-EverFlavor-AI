@@ -1,4 +1,4 @@
-# Story source research (Q2b phase 0, 2026-11-26)
+# Story source research (Q2b phase 0, 2026-11-30)
 
 26 countries have no dish story; their 43 dishes were checked in four other Wikipedias. From `scripts/knowledge/story_sources.py`. **Audit only:** only section headings are read; no text is kept or translated. Using a non-English source, and who translates it, is a person's choice (a review item).
 

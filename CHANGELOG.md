@@ -24,7 +24,10 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   dishes that answer all five questions from 149 to 650.
 - **Q4 family recovery, a structural gap** (2026-11-30): `family_recovery.py` also measures dishes that Wikidata
   calls an *instance of* a known family rather than a subclass: 231 dishes in no family today, in 84 countries
-  (Costa Rica, Panama and Tanzania would get their first family). Review item 43 asks whether to read it. Audit only.
+  (Costa Rica, Panama and Tanzania would get their first family). **Applied** (review item 43, med27-coder,
+  2026-11-30): notebook 15 also reads *instance of* (P31) links to a known family, category or grouping, and the
+  Food Graph credits those edges to Wikidata P31. 516 dishes gain 559 memberships; entries linked to a family rise
+  from 3,780 to 4,095, and countries with no family fall from 17 to 14.
 
 ## [0.8.0] - 2026-11-30
 

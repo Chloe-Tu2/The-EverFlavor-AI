@@ -1,4 +1,4 @@
-# World coverage (audit, 2026-11-25)
+# World coverage (audit, 2026-11-30)
 
 Which parts of the world EverFlavor covers, which it lacks, and where the next dishes should come from. Built by `scripts/knowledge/coverage_audit.py`; the data is in `data/knowledge/coverage/`. Nothing was added to the app.
 

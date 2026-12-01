@@ -100,8 +100,8 @@ Coverage is a score per country, averaged. The basic checks are three dishes, a 
 
 | Measure | Now | Exact numbers |
 |---|---:|---:|
-| World culinary coverage (%) | 70.7 | 165 of 200 countries have a dish; 117 pass every basic check |
-| Africa coverage (%) | 54.5 | 40 of 57 countries have a dish; 18 pass every basic check |
+| World culinary coverage (%) | 70.7 | 165 of 200 countries have a dish; 118 pass every basic check |
+| Africa coverage (%) | 54.8 | 40 of 57 countries have a dish; 19 pass every basic check |
 | Americas coverage (%) | 73.4 | 35 of 39 countries have a dish; 22 pass every basic check |
 | Asia coverage (%) | 81.2 | 45 of 51 countries have a dish; 39 pass every basic check |
 | Europe coverage (%) | 87.8 | 39 of 41 countries have a dish; 35 pass every basic check |
@@ -125,9 +125,9 @@ Per country ([country_representation.md](docs/audits/country_representation.md))
 | Countries | 200 |
 | Covered | 165 |
 | With three dishes or more | 130 |
-| Weak representation | 37 |
-| Representation (average of covered countries) | 67.1 |
-| Enrichment (average of covered countries) | 57.7 |
+| Weak representation | 35 |
+| Representation (average of covered countries) | 69.3 |
+| Enrichment (average of covered countries) | 58.8 |
 
 ### Enrichment
 
@@ -135,11 +135,11 @@ Per country ([country_representation.md](docs/audits/country_representation.md))
 |---|---:|
 | Entries with a story (History or Origin sentences) | 2,759 |
 | Entries with a Wikidata origin | 4,194 |
-| Entries linked to a family | 3,780 |
+| Entries linked to a family | 4,095 |
 | Entries with a culinary region | 644 |
-| Rich dishes | 532 |
-| Fair dishes | 1,490 |
-| Thin dishes | 1,847 |
+| Rich dishes | 579 |
+| Fair dishes | 1,567 |
+| Thin dishes | 1,723 |
 | Entries with an Indigenous tradition | 29 |
 
 ### Recovery since the atlas sprints began
@@ -147,7 +147,7 @@ Per country ([country_representation.md](docs/audits/country_representation.md))
 | Measure | Before | Now |
 |---|---:|---:|
 | World culinary coverage (%) | 24.7 | 70.7 |
-| Africa coverage (%) | 6.9 | 54.5 |
+| Africa coverage (%) | 6.9 | 54.8 |
 | Oceania coverage (%) | 14.7 | 35.2 |
 | Countries with a dish | 96 | 171 |
 | Country pages | 54 | 168 |

@@ -1,4 +1,4 @@
-# Coverage by continent (2026-11-25)
+# Coverage by continent (2026-11-30)
 
 Read from the Global Culinary Atlas files (`data/knowledge/atlas/`, regions from Unicode CLDR) by `scripts/knowledge/continent_report.py`. How the score works: [global_culinary_atlas.md](global_culinary_atlas.md). **Audit only:** nothing is added or published.
 

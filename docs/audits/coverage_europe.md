@@ -1,4 +1,4 @@
-# Coverage: Europe (2026-11-25)
+# Coverage: Europe (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -16,17 +16,17 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| United Kingdom | low | 86 | 60 | 41 | 73 | 4,553 | 177 | 33% |
-| Ireland | medium | 23 | 17 | 14 | 14 | 711 | 8 | 74% |
+| United Kingdom | low | 86 | 60 | 42 | 77 | 4,553 | 177 | 33% |
+| Ireland | medium | 23 | 17 | 16 | 18 | 711 | 8 | 74% |
 
 ## Central Europe
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Germany | high | 110 | 57 | 64 | 96 | 1,476 | 40 | 73% |
-| Poland | high | 73 | 28 | 45 | 66 | 418 | 9 | 89% |
-| Hungary | medium | 45 | 23 | 25 | 42 | 346 | 4 | 92% |
-| Switzerland | medium | 34 | 14 | 25 | 28 | 323 | 29 | 54% |
+| Germany | high | 110 | 57 | 65 | 99 | 1,476 | 40 | 73% |
+| Poland | high | 73 | 28 | 48 | 71 | 418 | 9 | 89% |
+| Hungary | medium | 45 | 23 | 26 | 43 | 346 | 4 | 92% |
+| Switzerland | medium | 34 | 14 | 25 | 29 | 323 | 29 | 54% |
 | Austria | medium | 23 | 14 | 21 | 25 | 101 | 9 | 72% |
 | Czech Republic | low | 14 | 5 | 13 | 15 | 94 | 5 | 74% |
 | Slovenia | low | 11 | 0 | 7 | 8 | 0 | 2 | 85% |
@@ -35,28 +35,28 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Russia | high | 54 | 22 | 24 | 45 | 428 | 6 | 90% |
-| Romania | medium | 24 | 6 | 9 | 14 | 0 | 4 | 86% |
-| Ukraine | medium | 22 | 6 | 12 | 15 | 6 | 0 | 100% |
+| Russia | high | 54 | 22 | 25 | 51 | 428 | 6 | 90% |
+| Romania | medium | 24 | 6 | 10 | 16 | 0 | 4 | 86% |
+| Ukraine | medium | 22 | 6 | 12 | 18 | 6 | 0 | 100% |
 | Bulgaria | low | 14 | 3 | 7 | 9 | 7 | 2 | 88% |
 | Serbia | low | 14 | 3 | 9 | 11 | 0 | 0 | 100% |
-| Slovakia | low | 11 | 3 | 6 | 6 | 4 | 3 | 79% |
-| Belarus | low | 7 | 2 | 5 | 5 | 0 | 0 | 100% |
-| Moldova | low | 5 | 1 | 2 | 2 | 0 | 2 | 71% |
+| Slovakia | low | 11 | 3 | 7 | 8 | 4 | 3 | 79% |
+| Belarus | low | 7 | 2 | 6 | 6 | 0 | 0 | 100% |
+| Moldova | low | 5 | 1 | 2 | 3 | 0 | 2 | 71% |
 | North Macedonia | low | 4 | 0 | 4 | 5 | 0 | 0 | 100% |
 
 ## Mediterranean Europe
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Italy | high | 350 | 171 | 81 | 277 | 24,910 | 86 | 80% |
-| Greece | high | 90 | 52 | 44 | 76 | 4,334 | 8 | 92% |
-| Spain | medium | 80 | 38 | 35 | 56 | 1,851 | 58 | 58% |
-| Portugal | high | 79 | 20 | 20 | 36 | 434 | 5 | 94% |
+| Italy | high | 350 | 171 | 86 | 314 | 24,910 | 86 | 80% |
+| Greece | high | 90 | 52 | 45 | 90 | 4,334 | 8 | 92% |
+| Spain | medium | 80 | 38 | 37 | 61 | 1,851 | 58 | 58% |
+| Portugal | high | 79 | 20 | 21 | 40 | 434 | 5 | 94% |
 | Croatia | medium | 18 | 3 | 6 | 6 | 8 | 1 | 95% |
-| Cyprus | low | 11 | 3 | 6 | 6 | 0 | 1 | 92% |
+| Cyprus | low | 11 | 3 | 7 | 7 | 0 | 1 | 92% |
 | Malta | low | 7 | 1 | 5 | 5 | 0 | 0 | 100% |
-| Albania | low | 5 | 1 | 1 | 1 | 11 | 0 | 100% |
+| Albania | low | 5 | 1 | 2 | 2 | 11 | 0 | 100% |
 | Bosnia and Herzegovina | low | 2 | 1 | 1 | 1 | 0 | 0 | 100% |
 | Andorra | low | 1 | 1 | 0 | 0 | 3 | 0 | 100% |
 | Montenegro | low | 1 | 0 | 2 | 2 | 0 | 0 | 100% |
@@ -66,21 +66,21 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Norway | high | 54 | 25 | 33 | 46 | 200 | 3 | 95% |
-| Sweden | medium | 48 | 20 | 29 | 39 | 463 | 20 | 71% |
-| Finland | medium | 31 | 4 | 15 | 19 | 147 | 9 | 78% |
-| Denmark | medium | 23 | 9 | 17 | 20 | 258 | 14 | 62% |
-| Iceland | low | 7 | 0 | 4 | 4 | 34 | 2 | 78% |
+| Norway | high | 54 | 25 | 33 | 48 | 200 | 3 | 95% |
+| Sweden | medium | 48 | 20 | 31 | 43 | 463 | 20 | 71% |
+| Finland | medium | 31 | 4 | 17 | 28 | 147 | 9 | 78% |
+| Denmark | medium | 23 | 9 | 19 | 23 | 258 | 14 | 62% |
+| Iceland | low | 7 | 0 | 5 | 5 | 34 | 2 | 78% |
 
 ## Western Europe
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| France | medium | 138 | 101 | 59 | 115 | 8,520 | 182 | 43% |
-| Netherlands | medium | 38 | 7 | 22 | 34 | 245 | 30 | 56% |
-| Belgium | medium | 30 | 16 | 21 | 28 | 113 | 18 | 62% |
-| Luxembourg | low | 5 | 1 | 3 | 3 | 0 | 0 | 100% |
-| Monaco | low | 2 | 0 | 2 | 2 | 0 | 0 | 100% |
+| France | medium | 138 | 101 | 61 | 121 | 8,520 | 182 | 43% |
+| Netherlands | medium | 38 | 7 | 23 | 35 | 245 | 30 | 56% |
+| Belgium | medium | 30 | 16 | 23 | 30 | 113 | 18 | 62% |
+| Luxembourg | low | 5 | 1 | 4 | 4 | 0 | 0 | 100% |
+| Monaco | low | 2 | 0 | 3 | 3 | 0 | 0 | 100% |
 | Liechtenstein | absent | 0 | 0 | 0 | 0 | 0 | 0 |  |
 
 ## Not in the place tree yet
@@ -158,14 +158,14 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **medium** (24 dishes, 6 with recipes, 0 recipes; place tree: Europe > Eastern Europe).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Pâté, Amandine (dessert), Mămăligă, Mititei, Ciorbă de perișoare, Chocolate salami, Tocană, Saramură.
-- Families present: baked good, bread, cake, cookie, pastry, salad, soup, spread.
+- Families present: baked good, bread, cake, cookie, pastry, ragout, salad, soup.
 - Missing (Wikidata family members we lack, 4): sarmale, Scovardă, Colaci, Blachindla.
 
 ### Sweden
 
 - Coverage: **medium** (48 dishes, 20 with recipes, 463 recipes; place tree: Europe > Nordic Countries).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Cinnamon roll, Marshmallow, Gravlax, Kringle, Glögg, Ginger snap, Herring salad, Rosette (fritter).
-- Families present: baked good, biscuit, candy, casserole, chocolate bar, chocolate cake, confectionery, cookie.
+- Families present: baked good, biscuit, bun, candy, casserole, chocolate bar, chocolate cake, confectionery.
 - Missing (Wikidata family members we lack, 20): Ädelost, Limpa bread, Herrgårdsost, Grevé, toast skagen, paltbröd, mjukkaka, kebab pizza, herring soup, fruktsoppa.
 
 ### Norway
@@ -179,21 +179,21 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **medium** (31 dishes, 4 with recipes, 147 recipes; place tree: Europe > Nordic Countries).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Blueberry pie, Karelian hot pot, Egg butter, Marianne (candy), Åland pancake, Tupla (chocolate bar), Sultsina, Sisu (candy).
-- Families present: candy, candy bar, chocolate bar, fish soup, marmalade, pastry, pie, pirog.
+- Families present: candy, candy bar, chocolate bar, fish soup, marmalade, pancake, pastry, pie.
 - Missing (Wikidata family members we lack, 9): Aura, sweetened potato casserole, liver casserole, lihapiirakka, cabbage casserole, Rosolli, Pulla, Porilainen, Finnish bread.
 
 ### Denmark
 
 - Coverage: **medium** (23 dishes, 9 with recipes, 258 recipes; place tree: Europe > Nordic Countries).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Layer cake, Ham, Liver pâté, Top sirloin, Steak tartare, Danish pastry, Smørrebrød, Rødgrød.
-- Families present: beef, cake, cold cut, cut of beef, fresh sausage, gummy candy, meatball, minced meat.
+- Families present: beef, bread, cake, cold cut, cold sweet soup, cut of beef, fresh sausage, gummy candy.
 - Missing (Wikidata family members we lack, 14): butter cookie, Tybo, Maribo cheese, rugbrød, pålægschokolade, kammerjunker, bøfsandwich, Sol over Gudhjem, Samsø cheese, Remonce.
 
 ### Iceland
 
 - Coverage: **low** (7 dishes, 0 with recipes, 34 recipes; place tree: Europe > Nordic Countries).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Þorramatur, Vínarterta, Rúgbrauð, Laufabrauð, Hákarl, Hangikjöt, Flatkaka.
-- Families present: bread, fermented fish, flatbread, rye bread.
+- Families present: bread, fermented fish, flatbread, rye bread, torte.
 - Missing (Wikidata family members we lack, 2): Ábrystir, Slatur.
 
 ### Serbia
@@ -228,7 +228,7 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **low** (5 dishes, 1 with recipes, 11 recipes; place tree: Europe > Mediterranean Europe).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Tavë kosi, Trileçe, Kabuni, Fërgesë, Ballokume.
-- Families present: tres leches cake.
+- Families present: pastry, tres leches cake.
 - Missing (Wikidata family members we lack, 0): none listed.
 
 ### North Macedonia
@@ -256,7 +256,7 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **medium** (30 dishes, 16 with recipes, 113 recipes; place tree: Europe > Western Europe).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Relish, Tuna salad, French fries, Galette, Sauerbraten, Vol-au-vent, Tarte au sucre, Steak frites.
-- Families present: biscuit, condiment, cookie, fish soup, flatbread, gummy candy, meat pastry, pastry.
+- Families present: biscuit, condiment, confectionery, cookie, culinary speciality, fish soup, flatbread, gummy candy.
 - Missing (Wikidata family members we lack, 18): Belgian praline, vlaai, ruby chocolate, pistolet, merveilleux, flying saucer, dagobert, bolus, Remoudou, Passendale cheese.
 
 ### Netherlands
@@ -270,7 +270,7 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **low** (5 dishes, 1 with recipes, 0 recipes; place tree: Europe > Western Europe).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): McRib, Éisleker Ham, Verwurelter, Judd mat Gaardebounen, Bouneschlupp.
-- Families present: ham, sandwich, soup.
+- Families present: ham, pastry, sandwich, soup.
 - Missing (Wikidata family members we lack, 0): none listed.
 
 ### Austria
@@ -298,7 +298,7 @@ Back to [world coverage](coverage_world.md).
 
 - Coverage: **low** (11 dishes, 3 with recipes, 4 recipes; place tree: Europe > Eastern Europe).
 - Its listed dishes with the most recipes (the country's Wikipedia list includes shared dishes): Nut roll, Liptauer, Bryndzové halušky, Šúľance, Šumienkový zákusok, Strapačky, Ryžový nákyp, Pudingový koláč.
-- Families present: bakers' confection, cake, gnocchi, pastry, roll, spread.
+- Families present: bakers' confection, cake, gnocchi, pastry, potato-dough dumpling, roll, spread.
 - Missing (Wikidata family members we lack, 3): Parenica, Korbáčik, Oštiepok.
 
 The Balkans are not a region of the place tree: Albania and Croatia sit under Mediterranean Europe, Bulgaria under Eastern Europe, and Serbia, Bosnia and Herzegovina, North Macedonia, Montenegro, Kosovo and Slovenia are not in it. Adding a Balkans region needs a published source that draws it, as the planner's rule for new levels says.

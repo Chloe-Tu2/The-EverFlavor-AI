@@ -21,23 +21,23 @@
  "story_count": 69,
  "representative_dishes": [
   "Shawarma",
+  "Ka'ak",
   "Baba ghanoush",
   "Hummus",
   "Confectionery",
-  "Ka'ak",
-  "Tabbouleh",
-  "Mansaf",
-  "Israeli salad"
+  "Israeli salad",
+  "Falafel",
+  "Kibbeh"
  ],
  "dish_families": [
   "salad",
   "rice dish",
+  "cookie",
   "chicken dish",
   "cake",
   "bread",
   "lamb dish",
-  "flatbread",
-  "cookie"
+  "flatbread"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -64,6 +64,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

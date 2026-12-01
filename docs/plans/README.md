@@ -401,7 +401,7 @@ is now a first-class objective next to coverage: 227 points on 2026-11-24, aimin
 | Q2a. Story recovery from existing sources | no story | 33 (2026-11-25; 43 before item 34) | largely exhausted: History, Origin and Culture sections and intro sentences under item 34; item 37 asks whether a bare origin sentence counts |
 | Q2b. New story sources | no story | 33 | find free, reusable sources of food history beyond the dishes' own articles; nothing is added until a source is chosen |
 | Q3. Image completion | no photo | 32 | Claude finds and queues; a person approves every photo |
-| Q4. Family recovery | no dish family | 23 | Wikidata families or new family nodes, never guessed |
+| Q4. Family recovery | no dish family | 14 (2026-11-30; 17 before item 43) | Wikidata families or new family nodes, never guessed; item 43 added *instance of* links to known families |
 | Walter debt | weak Walter coverage | 7 | the weakest countries in [walter_five_questions.md](../audits/walter_five_questions.md) become enrichment targets |
 | Q5. Multi-origin normalization (later) | shared dishes | see [multi_origin_dishes.md](../audits/multi_origin_dishes.md) | record every sourced origin, link related countries, feed region pages; builds on the [multi-origin dish policy](../governance/multi_origin_dish_policy.md) |
 

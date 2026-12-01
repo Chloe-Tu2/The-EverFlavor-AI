@@ -31,10 +31,10 @@
   "flour",
   "porridge",
   "brown bread",
-  "butter",
-  "baked good",
-  "rye bread",
-  "pie"
+  "cow's-milk cheese",
+  "cheese",
+  "acid-set cheese",
+  "butter"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -61,6 +61,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

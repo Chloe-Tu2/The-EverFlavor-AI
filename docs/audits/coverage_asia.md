@@ -1,4 +1,4 @@
-# Coverage: Asia (2026-11-25)
+# Coverage: Asia (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -18,8 +18,8 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| China | high | 216 | 89 | 64 | 136 | 5,878 | 99 | 69% |
-| Japan | medium | 115 | 52 | 56 | 99 | 2,232 | 138 | 46% |
+| China | high | 216 | 89 | 66 | 144 | 5,878 | 99 | 69% |
+| Japan | medium | 115 | 52 | 59 | 105 | 2,232 | 138 | 46% |
 | South Korea | high | 79 | 14 | 27 | 65 | 605 | 9 | 90% |
 | Taiwan | medium | 31 | 6 | 12 | 14 | 5 | 7 | 82% |
 | Mongolia | low | 5 | 1 | 2 | 2 | 0 | 1 | 83% |
@@ -29,11 +29,11 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| India | high | 117 | 79 | 36 | 77 | 7,312 | 64 | 65% |
-| Nepal | low | 14 | 1 | 4 | 4 | 33 | 1 | 93% |
-| Bangladesh | low | 13 | 1 | 6 | 6 | 3 | 1 | 93% |
-| Pakistan | low | 11 | 9 | 7 | 8 | 82 | 5 | 69% |
-| Afghanistan | low | 10 | 2 | 7 | 7 | 7 | 1 | 91% |
+| India | high | 117 | 79 | 39 | 89 | 7,312 | 64 | 65% |
+| Nepal | low | 14 | 1 | 6 | 7 | 33 | 1 | 93% |
+| Bangladesh | low | 13 | 1 | 7 | 8 | 3 | 1 | 93% |
+| Pakistan | low | 11 | 9 | 8 | 9 | 82 | 5 | 69% |
+| Afghanistan | low | 10 | 2 | 8 | 8 | 7 | 1 | 91% |
 | Maldives | low | 9 | 0 | 3 | 3 | 0 | 0 | 100% |
 | Sri Lanka | low | 5 | 2 | 2 | 2 | 0 | 5 | 50% |
 | Bhutan | low | 1 | 1 | 0 | 0 | 0 | 1 | 50% |
@@ -42,16 +42,16 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Indonesia | high | 265 | 45 | 64 | 182 | 218 | 25 | 91% |
-| Philippines | high | 92 | 39 | 31 | 53 | 255 | 30 | 75% |
-| Thailand | high | 79 | 28 | 25 | 45 | 2,428 | 6 | 93% |
-| Vietnam | high | 74 | 18 | 26 | 55 | 500 | 6 | 92% |
-| Malaysia | high | 55 | 7 | 23 | 32 | 79 | 3 | 95% |
-| Myanmar | medium | 20 | 0 | 10 | 14 | 0 | 2 | 91% |
+| Indonesia | high | 265 | 45 | 65 | 192 | 218 | 25 | 91% |
+| Philippines | high | 92 | 39 | 32 | 59 | 255 | 30 | 75% |
+| Thailand | high | 79 | 28 | 26 | 48 | 2,428 | 6 | 93% |
+| Vietnam | high | 74 | 18 | 27 | 56 | 500 | 6 | 92% |
+| Malaysia | high | 55 | 7 | 24 | 33 | 79 | 3 | 95% |
+| Myanmar | medium | 20 | 0 | 11 | 15 | 0 | 2 | 91% |
 | Singapore | medium | 20 | 6 | 8 | 10 | 0 | 1 | 95% |
-| Cambodia | medium | 16 | 2 | 7 | 9 | 53 | 2 | 89% |
-| Laos | low | 9 | 1 | 5 | 7 | 18 | 1 | 90% |
-| Brunei | low | 4 | 0 | 1 | 1 | 0 | 0 | 100% |
+| Cambodia | medium | 16 | 2 | 9 | 12 | 53 | 2 | 89% |
+| Laos | low | 9 | 1 | 6 | 8 | 18 | 1 | 90% |
+| Brunei | low | 4 | 0 | 2 | 2 | 0 | 0 | 100% |
 | Timor-Leste | absent | 0 | 0 | 0 | 0 | 0 | 0 |  |
 
 ## Countries with the most to add

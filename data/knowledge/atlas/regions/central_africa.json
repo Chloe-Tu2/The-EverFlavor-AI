@@ -25,19 +25,21 @@
  "food_and_drink_count": 3,
  "story_count": 3,
  "representative_dishes": [
-  "Koki (food)",
   "La bouillie (Chadian food)",
+  "Koki (food)",
   "Ndolé",
   "Moambe chicken",
+  "Achu (soup)",
   "Kondreh (food)",
   "Babute",
-  "Catatos",
-  "Kissuto rombo"
+  "Catatos"
  ],
  "dish_families": [
   "chili pepper",
   "chicken dish",
-  "stew"
+  "soup",
+  "stew",
+  "porridge"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -61,6 +63,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

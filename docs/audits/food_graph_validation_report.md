@@ -1,8 +1,8 @@
-# Food Graph validation (2026-11-25)
+# Food Graph validation (2026-11-30)
 
 `scripts/knowledge/graph_validation.py` built the Food Graph as the app does (dishes, families, versions and the place tree; recipes are counted in `data/knowledge/recipe_graph_counts.json`) and checked its links. **Nothing was changed.**
 
-Nodes: 7,435 dishes (5,976 ours, foods and drinks included),2,460 versions, 258 families, and the places. Edges: eaten_in 5,976, in_family 4,354, origin 5,743, part_of 280, variant_of 5,482.
+Nodes: 7,435 dishes (5,976 ours, foods and drinks included),2,460 versions, 258 families, and the places. Edges: eaten_in 5,976, in_family 4,641, origin 5,743, part_of 280, variant_of 5,754.
 
 ## Broken links (should be zero)
 

@@ -31,17 +31,7 @@
 
 ## A structural gap: instance of a family (review item 43)
 
-Across the atlas, **231** dishes in no family today are a Wikidata *instance of* (P31) a known family, in 84 countries; the Food Graph reads only *subclass of* (P279). Reading P31 too would give 3 of the 17 countries above their first family (Costa Rica, Panama, Tanzania). Nothing is changed until item 43 is answered.
+Across the atlas, **0** dishes in no family today are a Wikidata *instance of* (P31) a known family, in 0 countries; the Food Graph reads only *subclass of* (P279). Reading P31 too would give 3 of the 17 countries above their first family (Costa Rica, Panama, Tanzania). Nothing is changed until item 43 is answered.
 
 | Family (instance of) | Dishes |
 |---|---:|
-| pastry | 17 |
-| meat dish | 16 |
-| potato dish | 16 |
-| confectionery | 15 |
-| soup | 15 |
-| fish dish | 12 |
-| rice dish | 10 |
-| candy | 10 |
-| chicken dish | 8 |
-| sandwich | 7 |

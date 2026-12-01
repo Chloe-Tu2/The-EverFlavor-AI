@@ -1,4 +1,4 @@
-# Country recovery candidates (2026-11-25)
+# Country recovery candidates (2026-11-30)
 
 Campaign A: the 27 UN members still without a dish that have a cuisine page. Their pages link 88 dishes the atlas already holds under another country; for 2 the dish's own intro names the empty country (evidence the multi-origin dish policy allows). From `scripts/knowledge/country_recovery_candidates.py`. **Audit only:** a person writes `add` or `no` in `data/knowledge/review/country_recovery_candidates.csv` (intro rows first); nothing counts until then.
 
