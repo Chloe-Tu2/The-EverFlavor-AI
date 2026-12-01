@@ -50,13 +50,13 @@
  ],
  "dish_families": [
   "fish dish",
-  "soup",
   "bread",
+  "soup",
   "pastry",
   "sandwich",
   "rice dish",
   "cake",
-  "pie"
+  "baked good"
  ],
  "indigenous_traditions": [
   {
@@ -82,6 +82,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

@@ -5,12 +5,12 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Generated at
 
 - Date: 2026-11-30
-- Time: 08:19
-- Git commit: a7a7976+work (compared with 68211cb+work, 2026-11-30)
+- Time: 20:03
+- Git commit: f646794+work (compared with a7a7976+work, 2026-11-30)
 
 ## Current status
 
-- Branch: q4/instance-of-families
+- Branch: chain/refresh-2026-11-30
 - Campaign: Q1. Regional source discovery (the first on the campaign scoreboard, in the planner's order)
 - Version: 0.8.0
 - Release readiness 0.8: 9 of 9 conditions done
@@ -21,7 +21,7 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 - Coverage: 70.7%
 - UN members with a dish: 163 of 193
-- Atlas debt: 3.15 per country
+- Atlas debt: 3.1 per country
 - Regional debt: 116 countries
 - Story debt: 26 countries
 - Campaign: Q1. Regional source discovery
@@ -29,8 +29,8 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 
 ## Atlas debt
 
-- Current debt: 538 (3.15 per country)
-- Debt change: no change
+- Current debt: 530 (3.1 per country)
+- Debt change: atlas debt 538 -> 530; debt per country 3.15 -> 3.1
 - Top debt categories:
   1. no culinary region: 116 countries, 348 points
   2. one dish only: 28 countries, 56 points
@@ -43,11 +43,11 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Coverage
 
 - world culinary coverage (%): 70.7
-- Africa coverage (%): 54.5
+- Africa coverage (%): 54.8
 - Oceania coverage (%): 35.2
 - countries with a dish: 171
 - UN members with a dish: 163
-- Change since the last run: no change
+- Change since the last run: Africa coverage (%) 54.5 -> 54.8
 
 ## Representation
 
@@ -75,21 +75,25 @@ Read this first in a new session, then [atlas_health.md](atlas_health.md), [revi
 ## Governance
 
 - Review items open: 31
-- Review items added since the last run: 1
+- Review items added since the last run: 0
 - Review items answered by a person: 12 (items 21, 24, 28, 29, 30, 32, 33, 34, 36, 37, 40, 42)
-- Change since the last run: review items open 30 -> 31
+- Change since the last run: no change
 
 ## Work completed since the last snapshot
 
-- b75eb6e Apply review item 42: 694 dishes' versions from their own article; 'its versions' 250 -> 944
+- d3b9aba Q4: 231 dishes are a Wikidata 'instance of' a known family; review item 43
 
 ## What improved
 
-- review items logged: 42 -> 43
+- Africa coverage (%): 54.5 -> 54.8
+- atlas debt: 538 -> 530
+- debt per country: 3.15 -> 3.1
+- debt: no family: 17 -> 14
+- debt: no photo: 45 -> 43
 
 ## What regressed
 
-- review items open: 30 -> 31
+- nothing
 
 ## Human review required
 

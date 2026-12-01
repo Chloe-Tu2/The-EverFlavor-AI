@@ -34,7 +34,7 @@ def small_graph() -> FoodGraph:
             {"qid": "Q2", "name": "Hyderabadi biryani", "in_everflavor": True},
             {"qid": "Q90", "name": "Sindhi biryani", "in_everflavor": False, "wikipedia": "https://en.wikipedia.org/wiki/Sindhi_biryani"}]},
         {"qid": "Q50", "name": "dumpling", "kind": "family", "members": [
-            {"qid": "Q3", "name": "Jiaozi", "in_everflavor": True}, {"qid": "Q4", "name": "Wonton", "in_everflavor": True},
+            {"qid": "Q3", "name": "Jiaozi", "in_everflavor": True}, {"qid": "Q4", "name": "Wonton", "in_everflavor": True, "via": "P31"},
             {"qid": "Q91", "name": "Khinkali", "in_everflavor": False}]},
         {"qid": "Q6", "name": "finger food", "kind": "grouping", "members": [
             {"qid": "Q3", "name": "Jiaozi", "in_everflavor": True}, {"qid": "Q1", "name": "Biryani", "in_everflavor": True}]},
@@ -50,6 +50,9 @@ def test_nodes_and_edges_use_the_schema():
     assert sindhi.node_type == "variant" and not sindhi.in_everflavor and sindhi.url.endswith("Sindhi_biryani")
     assert g.nodes["family:Q50"].node_type == "dish_family" and g.nodes["dish:Q91"].node_type == "dish"
     assert g.node("dish:nothing") is None
+    # item 43: a member through "instance of" is credited to P31, the others to P279
+    credit = {e.source: e.evidence for e in g.edges if e.target == "family:Q50"}
+    assert credit["dish:Q4"] == "Wikidata P31" and credit["dish:Q3"] == "Wikidata P279"
     with pytest.raises(ValueError):
         g.add_node(FoodNode("x", "x", "x", "planet"))
 

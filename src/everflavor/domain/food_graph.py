@@ -153,10 +153,12 @@ class FoodGraph:
                     place = taxonomy.node_for(m["country"]) if taxonomy is not None and m.get("country") else None
                     if place:
                         self.add_edge(member, f"place:{place}", "origin", "Wikidata P495 via notebook 15")
+                # review item 43: a member through "instance of" is credited to that property
+                via = "Wikidata P31" if m.get("via") == "P31" else "Wikidata P279"
                 if is_dish:
-                    self.add_edge(member, root, "variant_of", "Wikidata P279")
+                    self.add_edge(member, root, "variant_of", via)
                 else:
-                    self.add_edge(member, f"family:{f['qid']}", "in_family", "Wikidata P279")
+                    self.add_edge(member, f"family:{f['qid']}", "in_family", via)
 
     def add_recipes(self, recipes: Iterable[Recipe], taxonomy: Taxonomy | None = None) -> int:
         """Every recipe as a node. A recipe whose dish is linked (`KnowledgeGraph.link_dish`) joins it: `recipe_of`

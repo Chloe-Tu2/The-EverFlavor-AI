@@ -1,5 +1,5 @@
 {
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/recipe_quality_audit.py",
  "recipes": {
   "all": 291755,
@@ -122,10 +122,10 @@
    "themealdb": 0
   },
   "no photo at all (neither its own nor its dish's)": {
-   "all": 108991,
-   "foodcom": 81436,
-   "culinarydb": 26543,
-   "huggingface": 1012,
+   "all": 108533,
+   "foodcom": 81291,
+   "culinarydb": 26235,
+   "huggingface": 1007,
    "themealdb": 0
   },
   "own photo checked and rejected": {

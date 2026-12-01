@@ -1,4 +1,4 @@
-# Global Culinary Atlas (2026-11-25)
+# Global Culinary Atlas (2026-11-30)
 
 Coverage of the world's food by the UN's regions (M49), from Unicode CLDR 49 (Unicode License V3). Reports only: nothing is added or published.
 Every dish named comes from the Wikidata backlog (`coverage_audit.py`); no dish, fact or link is invented. Data: `data/knowledge/atlas/`, written by `scripts/knowledge/atlas_audit.py`.
