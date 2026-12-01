@@ -1,9 +1,9 @@
 {
  "about": "Wikidata images of our dishes that pass the photo pipeline's rules (free licence, an author to credit, a photo type, at least 400 px, not a map or drawing). Not downloaded and not shown: the pipeline fetches them when the team agrees, and a person checks each photo by eye.",
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/image_queue.py",
- "asked": 1891,
- "approved": 1740,
+ "asked": 1693,
+ "approved": 1542,
  "rejected": 151,
  "rejected_by_reason": {
   "smaller than 400 px": 97,
@@ -13,21 +13,6 @@
   "not a photo": 2
  },
  "dishes": [
-  {
-   "dish_id": "Q16975807",
-   "dish_name": "Cheese slaw",
-   "country": "Australia",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Cheese slaw.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cheese_slaw.jpg",
-   "license": "CC BY 2.0",
-   "author": "denverkid",
-   "width": 789,
-   "height": 829,
-   "credit": "Photo of Cheese slaw: denverkid, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
   {
    "dish_id": "Q20714247",
    "dish_name": "Cruffin",
@@ -41,21 +26,6 @@
    "width": 2570,
    "height": 3855,
    "credit": "Photo of Cruffin: Tobias Kleinlercher / Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5462783",
-   "dish_name": "Flummery",
-   "country": "Australia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Flum1.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Flum1.JPG",
-   "license": "Public domain",
-   "author": "Jrej09",
-   "width": 1200,
-   "height": 1600,
-   "credit": "Photo of Flummery: Jrej09, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -104,51 +74,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q564500",
-   "dish_name": "Caruru (food)",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Caruru vegano.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Caruru_vegano.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Catarina Leite",
-   "width": 3648,
-   "height": 2736,
-   "credit": "Photo of Caruru (food): Catarina Leite, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q6914349",
-   "dish_name": "Mortadella sandwich",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Mercado Central - SP (3177933088).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mercado_Central_-_SP_(3177933088).jpg",
-   "license": "CC BY 2.0",
-   "author": "Otávio Nogueira from Fortaleza, BR",
-   "width": 3872,
-   "height": 2592,
-   "credit": "Photo of Mortadella sandwich: Otávio Nogueira from Fortaleza, BR, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q10332768",
-   "dish_name": "Passion fruit mousse",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "MouseDeMaracuja.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:MouseDeMaracuja.jpg",
-   "license": "CC BY 2.0",
-   "author": "Gilberto Santa Rosa",
-   "width": 2592,
-   "height": 1944,
-   "credit": "Photo of Passion fruit mousse: Gilberto Santa Rosa, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q956379",
    "dish_name": "Quibebé",
    "country": "Brazil",
@@ -161,21 +86,6 @@
    "width": 1800,
    "height": 1338,
    "credit": "Photo of Quibebé: Mil va , cropped by User:RoRo, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q426103",
-   "dish_name": "Johnnycake",
-   "country": "Canada",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Jonnycakes 01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Jonnycakes_01.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Shockingly Tasty's photostream",
-   "width": 1876,
-   "height": 1774,
-   "credit": "Photo of Johnnycake: Shockingly Tasty's photostream, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -194,33 +104,18 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q190715",
-   "dish_name": "Sashimi",
+   "dish_id": "Q117475843",
+   "dish_name": "Quiaude",
    "country": "Canada",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "high",
-   "commons_file": "Sushi 1.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sushi_1.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Arnaud 25 (assumed by Wikimedia Commons)",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Sashimi: Arnaud 25 (assumed by Wikimedia Commons), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q412754",
-   "dish_name": "Ajiaco",
-   "country": "Chile",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Ajiaco.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ajiaco.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Mauricio Giraldo from Bogotá, Colombia",
-   "width": 800,
-   "height": 600,
-   "credit": "Photo of Ajiaco: Mauricio Giraldo from Bogotá, Colombia, CC BY-SA 2.0, via Wikimedia Commons",
+   "commons_file": "Quiaude - 01.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Quiaude_-_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Jeangagnon",
+   "width": 4160,
+   "height": 3120,
+   "credit": "Photo of Quiaude: Jeangagnon, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -236,6 +131,21 @@
    "width": 2850,
    "height": 2184,
    "credit": "Photo of Arroz chaufa: Dtarazona, Public domain, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q983160",
+   "dish_name": "Bak kut teh",
+   "country": "China",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Bakutteh.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Bakutteh.jpg",
+   "license": "CC BY 2.5",
+   "author": "Indradi Soemardjan http://www.indrani.net",
+   "width": 600,
+   "height": 400,
+   "credit": "Photo of Bak kut teh: Indradi Soemardjan http://www.indrani.net, CC BY 2.5, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -281,6 +191,21 @@
    "width": 2560,
    "height": 1920,
    "credit": "Photo of Beef chow fun: stu_spivack, CC BY-SA 2.0, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q4880437",
+   "dish_name": "Beggar's chicken",
+   "country": "China",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Beggar's Chicken.JPG",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Beggar%27s_Chicken.JPG",
+   "license": "Public domain",
+   "author": "TastySyrup",
+   "width": 2816,
+   "height": 2112,
+   "credit": "Photo of Beggar's chicken: TastySyrup, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -404,21 +329,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q842376",
-   "dish_name": "Har gow",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Xiajiao.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Xiajiao.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "sfllaw of Flickr",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Har gow: sfllaw of Flickr, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1051265",
    "dish_name": "Instant noodles",
    "country": "China",
@@ -476,21 +386,6 @@
    "width": 4032,
    "height": 2688,
    "credit": "Photo of Laziji: N509FZ, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q197969",
-   "dish_name": "Mooncake",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Mooncake.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mooncake.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Lybil BER",
-   "width": 2180,
-   "height": 1748,
-   "credit": "Photo of Mooncake: Lybil BER, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -734,6 +629,21 @@
    "status": "approved_for_collection"
   },
   {
+   "dish_id": "Q702662",
+   "dish_name": "Xiaolongbao",
+   "country": "China",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Xiao Long Bao at Nanxiang Mantou Dian 1.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Xiao_Long_Bao_at_Nanxiang_Mantou_Dian_1.jpg",
+   "license": "CC BY-SA 2.0",
+   "author": "Eason Lai from 上海",
+   "width": 1214,
+   "height": 910,
+   "credit": "Photo of Xiaolongbao: Eason Lai from 上海, CC BY-SA 2.0, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
    "dish_id": "Q25327061",
    "dish_name": "Xuanwei ham",
    "country": "China",
@@ -839,21 +749,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3269818",
-   "dish_name": "Nasi kuning",
-   "country": "Cuba",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Nasi Kuning dan Ungkep Ayam.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Nasi_Kuning_dan_Ungkep_Ayam.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "RahmadHimawan Photography",
-   "width": 6000,
-   "height": 4500,
-   "credit": "Photo of Nasi kuning: RahmadHimawan Photography, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1028754",
    "dish_name": "Wine gum",
    "country": "Denmark",
@@ -866,36 +761,6 @@
    "width": 640,
    "height": 480,
    "credit": "Photo of Wine gum: User Woseph on en.wikipedia, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3740034",
-   "dish_name": "Fatayer",
-   "country": "Egypt",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Fatayer.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Fatayer.jpg",
-   "license": "CC BY 2.0",
-   "author": "Joe Foodie",
-   "width": 5184,
-   "height": 3456,
-   "credit": "Photo of Fatayer: Joe Foodie, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q935807",
-   "dish_name": "Injera",
-   "country": "Ethiopia",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Injera from ivory teff.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Injera_from_ivory_teff.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Edsel Little",
-   "width": 7952,
-   "height": 5304,
-   "credit": "Photo of Injera: Edsel Little, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -917,7 +782,7 @@
    "dish_id": "Q1817903",
    "dish_name": "Runeberg torte",
    "country": "Finland",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "high",
    "commons_file": "Runeberg's torte.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Runeberg%27s_torte.jpg",
@@ -926,21 +791,6 @@
    "width": 1900,
    "height": 2220,
    "credit": "Photo of Runeberg torte: Tiia Monto, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2724885",
-   "dish_name": "Aligot",
-   "country": "France",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Bol d'aligot.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bol_d%27aligot.jpg",
-   "license": "Public domain",
-   "author": "Slastic",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Aligot: Slastic, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -956,21 +806,6 @@
    "width": 3072,
    "height": 2304,
    "credit": "Photo of Chouquette: Original uploader was Aerith at fr.wikipedia, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2751128",
-   "dish_name": "Fougasse (bread)",
-   "country": "France",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Fougasse 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Fougasse_1.jpg",
-   "license": "CC BY 2.0",
-   "author": "https://www.flickr.com/photos/70253321@N00/",
-   "width": 1024,
-   "height": 733,
-   "credit": "Photo of Fougasse (bread): https://www.flickr.com/photos/70253321@N00/, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -1079,21 +914,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q136922",
-   "dish_name": "Ashure",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Aşure (1) (cropped).JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:A%C5%9Fure_(1)_(cropped).JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Maderibeyza",
-   "width": 512,
-   "height": 421,
-   "credit": "Photo of Ashure: Maderibeyza, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q895009",
    "dish_name": "Bougatsa",
    "country": "Greece",
@@ -1127,7 +947,7 @@
    "dish_id": "Q2744577",
    "dish_name": "Koliva",
    "country": "Greece",
-   "now_shows": "placeholder",
+   "now_shows": "variant",
    "priority": "high",
    "commons_file": "Coliva in biserica 04.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Coliva_in_biserica_04.jpg",
@@ -1199,21 +1019,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1246721",
-   "dish_name": "Taramasalata",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Taramosalata01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Taramosalata01.jpg",
-   "license": "CC BY-SA 2.5",
-   "author": "Robert Kindermann",
-   "width": 1400,
-   "height": 933,
-   "credit": "Photo of Taramasalata: Robert Kindermann, CC BY-SA 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q295568",
    "dish_name": "Dobos torte",
    "country": "Hungary",
@@ -1226,6 +1031,21 @@
    "width": 1280,
    "height": 853,
    "credit": "Photo of Dobos torte: Savannah Grandfather, CC BY 2.0, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q134374794",
+   "dish_name": "Dunakavics",
+   "country": "Hungary",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Dunakavics.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Dunakavics.jpg",
+   "license": "CC0",
+   "author": "Carlazmirou21",
+   "width": 1170,
+   "height": 1549,
+   "credit": "Photo of Dunakavics: Carlazmirou21, CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -1259,156 +1079,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q370637",
-   "dish_name": "Lecsó",
-   "country": "Hungary",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Hungarian Lecsó (7837303170).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Hungarian_Lecs%C3%B3_(7837303170).jpg",
-   "license": "CC BY 2.0",
-   "author": "Top Budapest",
-   "width": 3648,
-   "height": 2736,
-   "credit": "Photo of Lecsó: Top Budapest, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q552287",
-   "dish_name": "Linzertorte",
-   "country": "Hungary",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Linzer Torte, 2023.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Linzer_Torte,_2023.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Burkhard Mücke",
-   "width": 5100,
-   "height": 3171,
-   "credit": "Photo of Linzertorte: Burkhard Mücke, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q131442",
-   "dish_name": "Sachertorte",
-   "country": "Hungary",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Café Sabarsky Sachertorte.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Sabarsky_Sachertorte.jpg",
-   "license": "CC BY 2.5",
-   "author": "Hellokitty893112 at en.wikipedia",
-   "width": 3456,
-   "height": 2304,
-   "credit": "Photo of Sachertorte: Hellokitty893112 at en.wikipedia, CC BY 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q920940",
-   "dish_name": "Dosa (food)",
-   "country": "India",
-   "now_shows": "variant",
-   "priority": "high",
-   "commons_file": "Dosa-chutney-sambhar.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Dosa-chutney-sambhar.jpg",
-   "license": "CC BY 2.0",
-   "author": "Roland",
-   "width": 3504,
-   "height": 2332,
-   "credit": "Photo of Dosa (food): Roland, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2445410",
-   "dish_name": "Hyderabadi biryani",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Chicken Hyderabadi Biryani.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chicken_Hyderabadi_Biryani.JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "Dheerajk88",
-   "width": 4288,
-   "height": 2848,
-   "credit": "Photo of Hyderabadi biryani: Dheerajk88, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3051553",
-   "dish_name": "Kulfi",
-   "country": "India",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Matkakulfi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Matkakulfi.jpg",
-   "license": "CC BY 2.0",
-   "author": "danchitnis",
-   "width": 832,
-   "height": 624,
-   "credit": "Photo of Kulfi: danchitnis, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1759289",
-   "dish_name": "Laddu",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Coconut and Jaggery Balls ...... Bengali Narkel Naru.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Coconut_and_Jaggery_Balls_......_Bengali_Narkel_Naru.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Rajdeep Das",
-   "width": 6144,
-   "height": 4069,
-   "credit": "Photo of Laddu: Rajdeep Das, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2723706",
-   "dish_name": "Pongal (dish)",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Pongalpot.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pongalpot.jpg",
-   "license": "Public domain",
-   "author": "Jennifer Kumar",
-   "width": 1047,
-   "height": 660,
-   "credit": "Photo of Pongal (dish): Jennifer Kumar, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3630852",
-   "dish_name": "Puran poli",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Coconut holige.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Coconut_holige.jpg",
-   "license": "Public domain",
-   "author": "Pamri (assumed by Wikimedia Commons)",
-   "width": 1287,
-   "height": 1167,
-   "credit": "Photo of Puran poli: Pamri (assumed by Wikimedia Commons), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3520287",
-   "dish_name": "Puttu",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Puttu (Rice Flour steamed cake).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Puttu_(Rice_Flour_steamed_cake).jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Mathew Jibin",
-   "width": 3920,
-   "height": 2204,
-   "credit": "Photo of Puttu: Mathew Jibin, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1897149",
    "dish_name": "South Indian parotta",
    "country": "India",
@@ -1421,36 +1091,6 @@
    "width": 1024,
    "height": 768,
    "credit": "Photo of South Indian parotta: Amanbedi1, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q6004351",
-   "dish_name": "Suji ka halwa",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Sooji Halwa (Semolina Pudding).JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sooji_Halwa_(Semolina_Pudding).JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "Mdsmds0",
-   "width": 4376,
-   "height": 3568,
-   "credit": "Photo of Suji ka halwa: Mdsmds0, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2723131",
-   "dish_name": "Vada (food)",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Vada 2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Vada_2.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Charles Haynes",
-   "width": 4368,
-   "height": 2912,
-   "credit": "Photo of Vada (food): Charles Haynes, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -1559,21 +1199,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q4918871",
-   "dish_name": "Budu (sauce)",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "YosriBuduMempelam.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:YosriBuduMempelam.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Yosri",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Budu (sauce): Yosri, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q5396648",
    "dish_name": "Es teler",
    "country": "Indonesia",
@@ -1604,25 +1229,10 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q10566528",
-   "dish_name": "Kahk",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "كعك العيد.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:%D9%83%D8%B9%D9%83_%D8%A7%D9%84%D8%B9%D9%8A%D8%AF.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Rotana Nawwaf Al Hasanat",
-   "width": 960,
-   "height": 540,
-   "credit": "Photo of Kahk: Rotana Nawwaf Al Hasanat, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q14468365",
    "dish_name": "Kuih",
    "country": "Indonesia",
-   "now_shows": "placeholder",
+   "now_shows": "variant",
    "priority": "high",
    "commons_file": "Jajan Pasar in Jakarta.JPG",
    "file_page": "https://commons.wikimedia.org/wiki/File:Jajan_Pasar_in_Jakarta.JPG",
@@ -1754,21 +1364,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q5162437",
-   "dish_name": "Serabi",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Serabi-01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Serabi-01.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Ivan Lanin",
-   "width": 768,
-   "height": 1024,
-   "credit": "Photo of Serabi: Ivan Lanin, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7878708",
    "dish_name": "Ulam (salad)",
    "country": "Indonesia",
@@ -1829,18 +1424,18 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q15630073",
-   "dish_name": "Acquacotta",
+   "dish_id": "Q446578",
+   "dish_name": "Arrosticini",
    "country": "Italy",
    "now_shows": "placeholder",
    "priority": "high",
-   "commons_file": "Acquacotta.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Acquacotta.jpg",
-   "license": "CC BY 2.0",
-   "author": "Fooding Around",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Acquacotta: Fooding Around, CC BY 2.0, via Wikimedia Commons",
+   "commons_file": "Campo Imperatore 2009 -Ristoro Mucciante Arrosticini- by RaBoe 014.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Campo_Imperatore_2009_-Ristoro_Mucciante_Arrosticini-_by_RaBoe_014.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Ra Boe",
+   "width": 599,
+   "height": 800,
+   "credit": "Photo of Arrosticini: Ra Boe, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -1856,6 +1451,21 @@
    "width": 1280,
    "height": 960,
    "credit": "Photo of Bisciola: Florixc, CC0, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q1790835",
+   "dish_name": "Cioccolato di Modica",
+   "country": "Italy",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Cioccolato modicano.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Cioccolato_modicano.jpg",
+   "license": "CC BY 2.0",
+   "author": "Coralie Ferreira",
+   "width": 499,
+   "height": 500,
+   "credit": "Photo of Cioccolato di Modica: Coralie Ferreira, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -1934,21 +1544,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1278788",
-   "dish_name": "Panforte",
-   "country": "Italy",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Panforte, Firenze.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Panforte,_Firenze.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Ellen Forsyth",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Panforte: Ellen Forsyth, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3897500",
    "dish_name": "Pasticciotto",
    "country": "Italy",
@@ -1961,21 +1556,6 @@
    "width": 1024,
    "height": 768,
    "credit": "Photo of Pasticciotto: I, Calcagnile Floriano, User:Florixc https://www.flickr.com/photos/florixc/, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q926532",
-   "dish_name": "Piadina romagnola",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Piadina.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Piadina.jpg",
-   "license": "CC BY-SA 2.5",
-   "author": "Kobako",
-   "width": 2088,
-   "height": 2052,
-   "credit": "Photo of Piadina romagnola: Kobako, CC BY-SA 2.5, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2006,81 +1586,6 @@
    "width": 847,
    "height": 811,
    "credit": "Photo of Pizza dolce di Beridde: Alessandro57, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q265457",
-   "dish_name": "Rum baba",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "BabaRum.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:BabaRum.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Popo le Chien",
-   "width": 3434,
-   "height": 2332,
-   "credit": "Photo of Rum baba: Popo le Chien, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3991203",
-   "dish_name": "Tiella",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Tiella di Gaeta.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tiella_di_Gaeta.jpg",
-   "license": "CC BY 2.0",
-   "author": "Letizia Palmisano",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Tiella: Letizia Palmisano, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q918216",
-   "dish_name": "Zeppole",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Zeppula.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Zeppula.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "I, Calcagnile Floriano, Florixc",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Zeppole: I, Calcagnile Floriano, Florixc, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5655520",
-   "dish_name": "Hard dough bread",
-   "country": "Jamaica",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Jamaican hard dough bread.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Jamaican_hard_dough_bread.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Xaymacan",
-   "width": 2785,
-   "height": 2818,
-   "credit": "Photo of Hard dough bread: Xaymacan, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1142483",
-   "dish_name": "Tart",
-   "country": "Jamaica",
-   "now_shows": "variant",
-   "priority": "high",
-   "commons_file": "Tarte abricots.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tarte_abricots.jpg",
-   "license": "CC0",
-   "author": "Popo le Chien",
-   "width": 1936,
-   "height": 1936,
-   "credit": "Photo of Tart: Popo le Chien, CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2144,21 +1649,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q203176",
-   "dish_name": "Gyūdon",
-   "country": "Japan",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Gyuu-don 001.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg",
-   "license": "CC0",
-   "author": "Ocdp",
-   "width": 4288,
-   "height": 2848,
-   "credit": "Photo of Gyūdon: Ocdp, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3847402",
    "dish_name": "Hanabiramochi",
    "country": "Japan",
@@ -2201,21 +1691,6 @@
    "width": 3624,
    "height": 2422,
    "credit": "Photo of Imagawayaki: Ocdp, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1062483",
-   "dish_name": "Jjigae",
-   "country": "Japan",
-   "now_shows": "variant",
-   "priority": "high",
-   "commons_file": "Korean.food-Budaejjigae-01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Korean.food-Budaejjigae-01.jpg",
-   "license": "CC BY 2.0",
-   "author": "jetalone (a flickr user)",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Jjigae: jetalone (a flickr user), CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2294,21 +1769,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q388983",
-   "dish_name": "Takikomi gohan",
-   "country": "Japan",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Takenoko gohan.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Takenoko_gohan.jpg",
-   "license": "Public domain",
-   "author": "Lombroso",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Takikomi gohan: Lombroso, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q905527",
    "dish_name": "Takoyaki",
    "country": "Japan",
@@ -2354,21 +1814,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q249169",
-   "dish_name": "Zōni",
-   "country": "Japan",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Zoni by atmo in Nagoya.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Zoni_by_atmo_in_Nagoya.jpg",
-   "license": "CC BY 2.0",
-   "author": "atmo from Nagoya, Aichi",
-   "width": 3008,
-   "height": 2000,
-   "credit": "Photo of Zōni: atmo from Nagoya, Aichi, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q192892",
    "dish_name": "Ayran",
    "country": "Lebanon",
@@ -2384,36 +1829,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q12197801",
-   "dish_name": "Barazek",
-   "country": "Lebanon",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Barazeq.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Barazeq.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "El Mono Español",
-   "width": 7306,
-   "height": 5273,
-   "credit": "Photo of Barazek: El Mono Español, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q16852074",
-   "dish_name": "Ka'ak",
-   "country": "Lebanon",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Kaak warka.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kaak_warka.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Afek91",
-   "width": 5312,
-   "height": 2988,
-   "credit": "Photo of Ka'ak: Afek91, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q4130778",
    "dish_name": "Ais kacang",
    "country": "Malaysia",
@@ -2426,21 +1841,6 @@
    "width": 1536,
    "height": 2048,
    "credit": "Photo of Ais kacang: Andrew Bogott, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q841908",
-   "dish_name": "Chilli crab",
-   "country": "Malaysia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Chilli crab-02.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chilli_crab-02.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "megawatts86",
-   "width": 876,
-   "height": 584,
-   "credit": "Photo of Chilli crab: megawatts86, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2474,21 +1874,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q938682",
-   "dish_name": "Alfajor",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Alfajorartes.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Alfajorartes.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "קרלוס הגדול",
-   "width": 5184,
-   "height": 3456,
-   "credit": "Photo of Alfajor: קרלוס הגדול, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q17064154",
    "dish_name": "Bionico",
    "country": "Mexico",
@@ -2501,51 +1886,6 @@
    "width": 612,
    "height": 612,
    "credit": "Photo of Bionico: RileyOne, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4916959",
-   "dish_name": "Birria",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Plato de birria.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Plato_de_birria.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Equipo 9mkt",
-   "width": 3264,
-   "height": 2448,
-   "credit": "Photo of Birria: Equipo 9mkt, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4918187",
-   "dish_name": "Biscocho",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "05545jfFoods Cuisine Desserts of the Philippinesfvf 07.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:05545jfFoods_Cuisine_Desserts_of_the_Philippinesfvf_07.jpg",
-   "license": "CC0",
-   "author": "Judgefloro",
-   "width": 4608,
-   "height": 3456,
-   "credit": "Photo of Biscocho: Judgefloro, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4939444",
-   "dish_name": "Bolillo",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Bolillos rolls.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bolillos_rolls.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Glane23",
-   "width": 2272,
-   "height": 1704,
-   "credit": "Photo of Bolillo: Glane23, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2654,21 +1994,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q111443336",
-   "dish_name": "Fyrstekake",
-   "country": "Norway",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Fyrstekake i aluminiumsform på stekerist, forfra.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Fyrstekake_i_aluminiumsform_p%C3%A5_stekerist,_forfra.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Annikdance",
-   "width": 2778,
-   "height": 2383,
-   "credit": "Photo of Fyrstekake: Annikdance, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q890360",
    "dish_name": "Fårikål",
    "country": "Norway",
@@ -2696,21 +2021,6 @@
    "width": 712,
    "height": 512,
    "credit": "Photo of School bread: BodyTag (ul by TBjornstad 19:22, 3 February 2008 (UTC)), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q28169436",
-   "dish_name": "Chapli kebab",
-   "country": "Pakistan",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Chapli Kabab.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chapli_Kabab.JPG",
-   "license": "Public domain",
-   "author": "Miansari66",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Chapli kebab: Miansari66, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -2789,36 +2099,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q6013649",
-   "dish_name": "Chicken inasal",
-   "country": "Philippines",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Chicken inasal (Philippines).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chicken_inasal_(Philippines).jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Obsidian Soul",
-   "width": 3834,
-   "height": 2958,
-   "credit": "Photo of Chicken inasal: Obsidian Soul, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q12964466",
-   "dish_name": "Hamonado",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Hamonado - pork with pineapples, black peppercorns, bay leaves, soy sauce, garlic, and vinegar (Philippines).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Hamonado_-_pork_with_pineapples,_black_peppercorns,_bay_leaves,_soy_sauce,_garlic,_and_vinegar_(Philippines).jpg",
-   "license": "CC0",
-   "author": "Obsidian Soul",
-   "width": 3580,
-   "height": 2701,
-   "credit": "Photo of Hamonado: Obsidian Soul, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q60738894",
    "dish_name": "Lugaw",
    "country": "Philippines",
@@ -2864,51 +2144,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q152288",
-   "dish_name": "Sisig",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Sisig (32623486).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sisig_(32623486).jpg",
-   "license": "CC BY 2.0",
-   "author": "Bing Ramos from Quezon City, Philippines",
-   "width": 1200,
-   "height": 900,
-   "credit": "Photo of Sisig: Bing Ramos from Quezon City, Philippines, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3550480",
-   "dish_name": "Tinola",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Tinolalunch.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tinolalunch.jpg",
-   "license": "CC BY 3.0",
-   "author": "FoxLad at English Wikipedia",
-   "width": 2736,
-   "height": 1656,
-   "credit": "Photo of Tinola: FoxLad at English Wikipedia, CC BY 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q598222",
-   "dish_name": "Bigos",
-   "country": "Poland",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Bigos in Kraków (Rynek Główny).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bigos_in_Krak%C3%B3w_(Rynek_G%C5%82%C3%B3wny).jpg",
-   "license": "CC BY 2.0",
-   "author": "Alberto Racatumba from Spain / España",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Bigos: Alberto Racatumba from Spain / España, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1975589",
    "dish_name": "Ptasie mleczko",
    "country": "Poland",
@@ -2936,21 +2171,6 @@
    "width": 5184,
    "height": 3888,
    "credit": "Photo of St. Martin's croissant: Rzuwig, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1703431",
-   "dish_name": "Korovai",
-   "country": "Russia",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Russian bread and salt.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Russian_bread_and_salt.jpg",
-   "license": "CC0",
-   "author": "Olli Niemitalo",
-   "width": 3184,
-   "height": 2216,
-   "credit": "Photo of Korovai: Olli Niemitalo, CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3026,21 +2246,6 @@
    "width": 1000,
    "height": 667,
    "credit": "Photo of Hotteok: Korea.net / Korean Culture and Information Service, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q715040",
-   "dish_name": "Japchae",
-   "country": "South Korea",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Korean.food-Chapchae-01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Korean.food-Chapchae-01.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "ayustety (a flickr user)",
-   "width": 2272,
-   "height": 1704,
-   "credit": "Photo of Japchae: ayustety (a flickr user), CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3137,7 +2342,7 @@
    "dish_id": "Q909649",
    "dish_name": "Sundubu-jjigae",
    "country": "South Korea",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "high",
    "commons_file": "Korean stew-Sundubu jjigae-05.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Korean_stew-Sundubu_jjigae-05.jpg",
@@ -3146,21 +2351,6 @@
    "width": 3008,
    "height": 2000,
    "credit": "Photo of Sundubu-jjigae: by titanium22, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q685352",
-   "dish_name": "Tteokguk",
-   "country": "South Korea",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Tteokguk 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tteokguk_1.jpg",
-   "license": "CC BY-SA 2.0 kr",
-   "author": "해능",
-   "width": 960,
-   "height": 540,
-   "credit": "Photo of Tteokguk: 해능, CC BY-SA 2.0 kr, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3179,33 +2369,18 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1635129",
-   "dish_name": "Salmorejo",
-   "country": "Spain",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Salmorejo cordouan.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Salmorejo_cordouan.JPG",
-   "license": "CC0",
-   "author": "P.Lechien",
-   "width": 2592,
-   "height": 1936,
-   "credit": "Photo of Salmorejo: P.Lechien, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q7723658",
-   "dish_name": "Glögg",
+   "dish_id": "Q595744",
+   "dish_name": "Oatmeal ball",
    "country": "Sweden",
-   "now_shows": "family",
+   "now_shows": "placeholder",
    "priority": "high",
-   "commons_file": "Glögg kastrull.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Gl%C3%B6gg_kastrull.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Mr.choppers",
-   "width": 2356,
-   "height": 1654,
-   "credit": "Photo of Glögg: Mr.choppers, CC BY-SA 3.0, via Wikimedia Commons",
+   "commons_file": "Chokladbollar.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Chokladbollar.jpg",
+   "license": "CC BY 2.5",
+   "author": "Stefan w~commonswiki (assumed by Wikimedia Commons)",
+   "width": 1000,
+   "height": 688,
+   "credit": "Photo of Oatmeal ball: Stefan w~commonswiki (assumed by Wikimedia Commons), CC BY 2.5, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3221,21 +2396,6 @@
    "width": 1920,
    "height": 1434,
    "credit": "Photo of Palt: Mrs. Gemstone on Flickr, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q695101",
-   "dish_name": "Pickled herring",
-   "country": "Sweden",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Pickled herring (Poznan).JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pickled_herring_(Poznan).JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "MOs810",
-   "width": 1767,
-   "height": 1057,
-   "credit": "Photo of Pickled herring: MOs810, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3266,51 +2426,6 @@
    "width": 4160,
    "height": 3120,
    "credit": "Photo of Malakoff (food): Popo le Chien, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1189241",
-   "dish_name": "Mont Blanc (dessert)",
-   "country": "Switzerland",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Mont-blanc P1020796.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mont-blanc_P1020796.jpg",
-   "license": "CC0",
-   "author": "User: Franki71",
-   "width": 2543,
-   "height": 1691,
-   "credit": "Photo of Mont Blanc (dessert): User: Franki71, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4745482",
-   "dish_name": "American fried rice",
-   "country": "Thailand",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "American fried rice.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:American_fried_rice.jpg",
-   "license": "CC BY 2.0",
-   "author": "Biyu Lau",
-   "width": 2796,
-   "height": 2097,
-   "credit": "Photo of American fried rice: Biyu Lau, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q837480",
-   "dish_name": "Aspic",
-   "country": "Thailand",
-   "now_shows": "variant",
-   "priority": "high",
-   "commons_file": "GelatinaDiMaiale.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:GelatinaDiMaiale.JPG",
-   "license": "Public domain",
-   "author": "Gmelfi",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Aspic: Gmelfi, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3389,21 +2504,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1031787",
-   "dish_name": "Gözleme",
-   "country": "Turkey",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Gözleme.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Maderibeyza",
-   "width": 3072,
-   "height": 2304,
-   "credit": "Photo of Gözleme: Maderibeyza, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q15427731",
    "dish_name": "Kumpir",
    "country": "Turkey",
@@ -3419,21 +2519,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q909438",
-   "dish_name": "Lavash",
-   "country": "Turkey",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Pan armenio en el mercado de Yerevan.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pan_armenio_en_el_mercado_de_Yerevan.JPG",
-   "license": "Public domain",
-   "author": "Wiquijote",
-   "width": 800,
-   "height": 600,
-   "credit": "Photo of Lavash: Wiquijote, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q4784939",
    "dish_name": "Arbroath smokie",
    "country": "United Kingdom",
@@ -3446,36 +2531,6 @@
    "width": 640,
    "height": 427,
    "credit": "Photo of Arbroath smokie: Anne Burgess, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2917846",
-   "dish_name": "Black bun",
-   "country": "United Kingdom",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Black bun cut open.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Black_bun_cut_open.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "IMBJR",
-   "width": 2091,
-   "height": 1434,
-   "credit": "Photo of Black bun: IMBJR, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4966940",
-   "dish_name": "Bridie",
-   "country": "United Kingdom",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Bridie.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bridie.jpg",
-   "license": "CC BY 2.0",
-   "author": "Lindy Buckley from Nanjing, China",
-   "width": 1520,
-   "height": 1222,
-   "credit": "Photo of Bridie: Lindy Buckley from Nanjing, China, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3524,21 +2579,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3074271",
-   "dish_name": "Scotch pie",
-   "country": "United Kingdom",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Scotch pie.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Scotch_pie.jpg",
-   "license": "Public domain",
-   "author": "Delta-NC ( talk )",
-   "width": 2878,
-   "height": 2304,
-   "credit": "Photo of Scotch pie: Delta-NC ( talk ), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7523638",
    "dish_name": "Singing hinny",
    "country": "United Kingdom",
@@ -3566,36 +2606,6 @@
    "width": 1101,
    "height": 696,
    "credit": "Photo of Star rock: Ggreig, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q7605238",
-   "dish_name": "Steak and kidney pudding",
-   "country": "United Kingdom",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Steak and Kidney Pudding.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Steak_and_Kidney_Pudding.jpg",
-   "license": "CC BY 2.0",
-   "author": "Annie Mole from London, UK",
-   "width": 800,
-   "height": 559,
-   "credit": "Photo of Steak and kidney pudding: Annie Mole from London, UK, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3502845",
-   "dish_name": "Tablet (confectionery)",
-   "country": "United Kingdom",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Butter tablet.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Butter_tablet.JPG",
-   "license": "Public domain",
-   "author": "Seraphim Whipp at English Wikipedia",
-   "width": 2362,
-   "height": 1601,
-   "credit": "Photo of Tablet (confectionery): Seraphim Whipp at English Wikipedia, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3674,21 +2684,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q5159611",
-   "dish_name": "Coney Island hot dog",
-   "country": "United States",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Flint coney island.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Flint_coney_island.jpg",
-   "license": "Public domain",
-   "author": "LG2 ( talk ) (Transfered by Diádoco /Original uploaded by LG2 )",
-   "width": 2400,
-   "height": 1300,
-   "credit": "Photo of Coney Island hot dog: LG2 ( talk ) (Transfered by Diádoco /Original uploaded by LG2 ), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q5180222",
    "dish_name": "Crab Louie",
    "country": "United States",
@@ -3701,21 +2696,6 @@
    "width": 4032,
    "height": 3024,
    "credit": "Photo of Crab Louie: Missvain, CC BY 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q28163307",
-   "dish_name": "Curly fries",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "high",
-   "commons_file": "Curly Fries (3623916806).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Curly_Fries_(3623916806).jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Alexandratx from Austin, USA",
-   "width": 2000,
-   "height": 3008,
-   "credit": "Photo of Curly fries: Alexandratx from Austin, USA, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3776,6 +2756,21 @@
    "width": 2304,
    "height": 1728,
    "credit": "Photo of Fluffernutter: Keitei, CC BY 2.5, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q122723474",
+   "dish_name": "Goose as food",
+   "country": "United States",
+   "now_shows": "placeholder",
+   "priority": "high",
+   "commons_file": "Weihnachtsgans 2H1A5069WI.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Weihnachtsgans_2H1A5069WI.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Kora27",
+   "width": 5088,
+   "height": 3172,
+   "credit": "Photo of Goose as food: Kora27, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -3869,21 +2864,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q8047029",
-   "dish_name": "Yaka mein",
-   "country": "United States",
-   "now_shows": "family",
-   "priority": "high",
-   "commons_file": "Yakamein bowl (cropped).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Yakamein_bowl_(cropped).jpg",
-   "license": "CC BY 2.0",
-   "author": "Gary Stevens",
-   "width": 1849,
-   "height": 1724,
-   "credit": "Photo of Yaka mein: Gary Stevens, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q564567",
    "dish_name": "Bánh chưng",
    "country": "Vietnam",
@@ -3944,21 +2924,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1819455",
-   "dish_name": "Locro",
-   "country": "Argentina",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Argentine locro.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Argentine_locro.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Horacio Cambeiro",
-   "width": 4032,
-   "height": 2268,
-   "credit": "Photo of Locro: Horacio Cambeiro, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q59260812",
    "dish_name": "Picada (Rioplatense cuisine)",
    "country": "Argentina",
@@ -4001,21 +2966,6 @@
    "width": 3024,
    "height": 3024,
    "credit": "Photo of Afghan (biscuit): Mike Dickison, CC BY 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q61078926",
-   "dish_name": "Boil up",
-   "country": "Australia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Maori boil up.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Maori_boil_up.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Matyas Havel",
-   "width": 2592,
-   "height": 1944,
-   "credit": "Photo of Boil up: Matyas Havel, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -4259,21 +3209,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1137315",
-   "dish_name": "Dame blanche (dessert)",
-   "country": "Belgium",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Coupe Dänemark 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Coupe_D%C3%A4nemark_1.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "https://kochtopf.twoday.net",
-   "width": 500,
-   "height": 734,
-   "credit": "Photo of Dame blanche (dessert): https://kochtopf.twoday.net, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q22348764",
    "dish_name": "Filet américain",
    "country": "Belgium",
@@ -4286,21 +3221,6 @@
    "width": 2500,
    "height": 2500,
    "credit": "Photo of Filet américain: Takeaway, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q138553",
-   "dish_name": "Flemish stew",
-   "country": "Belgium",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Carbonade flamande 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Carbonade_flamande_1.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Arnaud 25",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Flemish stew: Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -4514,21 +3434,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q86726090",
-   "dish_name": "Bolo de fubá",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bolo de milho caseiro.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bolo_de_milho_caseiro.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Alebasi24",
-   "width": 3120,
-   "height": 3019,
-   "credit": "Photo of Bolo de fubá: Alebasi24, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q10333224",
    "dish_name": "Canjica (dish)",
    "country": "Brazil",
@@ -4556,21 +3461,6 @@
    "width": 663,
    "height": 497,
    "credit": "Photo of Carne de sol: Wilfredor, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2634653",
-   "dish_name": "Coxinha",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Coxinhas made in Puerto Iguazú, Argentina.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Coxinhas_made_in_Puerto_Iguaz%C3%BA,_Argentina.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Horacio Cambeiro",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Coxinha: Horacio Cambeiro, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -4832,7 +3722,7 @@
    "dish_id": "Q3490797",
    "dish_name": "Sopa de mondongo",
    "country": "Brazil",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Modongo soup.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Modongo_soup.jpg",
@@ -4856,21 +3746,6 @@
    "width": 724,
    "height": 608,
    "credit": "Photo of Tacacá: Foreade, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1544629",
-   "dish_name": "Vatapá",
-   "country": "Brazil",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Vatapá.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Vatap%C3%A1.jpg",
-   "license": "CC BY 3.0",
-   "author": "Elingunnur",
-   "width": 3264,
-   "height": 2448,
-   "credit": "Photo of Vatapá: Elingunnur, CC BY 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -5099,21 +3974,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q117475843",
-   "dish_name": "Quiaude",
-   "country": "Canada",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Quiaude - 01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Quiaude_-_01.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Jeangagnon",
-   "width": 4160,
-   "height": 3120,
-   "credit": "Photo of Quiaude: Jeangagnon, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q16861024",
    "dish_name": "Rappie pie",
    "country": "Canada",
@@ -5126,21 +3986,6 @@
    "width": 1000,
    "height": 750,
    "credit": "Photo of Rappie pie: Rappie Pie, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q60750699",
-   "dish_name": "Saskatoon berry pie",
-   "country": "Canada",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Saskatoonberry pie.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Saskatoonberry_pie.jpg",
-   "license": "CC BY 2.0",
-   "author": "Original: Elsie Hui Cropping: User:Mr. Granger",
-   "width": 3236,
-   "height": 2385,
-   "credit": "Photo of Saskatoon berry pie: Original: Elsie Hui Cropping: User:Mr. Granger, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -5279,21 +4124,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q5072910",
-   "dish_name": "Chapalele",
-   "country": "Chile",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Chapalele.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chapalele.jpg",
-   "license": "CC0",
-   "author": "Juann2345",
-   "width": 668,
-   "height": 456,
-   "credit": "Photo of Chapalele: Juann2345, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q2890029",
    "dish_name": "Charquicán",
    "country": "Chile",
@@ -5327,7 +4157,7 @@
    "dish_id": "Q11680825",
    "dish_name": "Completo",
    "country": "Chile",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Completo italiano.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Completo_italiano.jpg",
@@ -5387,7 +4217,7 @@
    "dish_id": "Q5643212",
    "dish_name": "Hallulla",
    "country": "Chile",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Panes chilenos.JPG",
    "file_page": "https://commons.wikimedia.org/wiki/File:Panes_chilenos.JPG",
@@ -5549,36 +4379,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q17032101",
-   "dish_name": "Baba (bread)",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Xizhou baba.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Xizhou_baba.jpg",
-   "license": "CC0",
-   "author": "Mx. Granger",
-   "width": 4160,
-   "height": 3120,
-   "credit": "Photo of Baba (bread): Mx. Granger, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q983160",
-   "dish_name": "Bak kut teh",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bakutteh.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bakutteh.jpg",
-   "license": "CC BY 2.5",
-   "author": "Indradi Soemardjan http://www.indrani.net",
-   "width": 600,
-   "height": 400,
-   "credit": "Photo of Bak kut teh: Indradi Soemardjan http://www.indrani.net, CC BY 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7220887",
    "dish_name": "Baked pork chop rice",
    "country": "China",
@@ -5591,36 +4391,6 @@
    "width": 3920,
    "height": 2940,
    "credit": "Photo of Baked pork chop rice: Ceeseven, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3238238",
-   "dish_name": "Beef ball",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Beefball closeup.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Beefball_closeup.jpg",
-   "license": "Public domain",
-   "author": "Benjwong",
-   "width": 626,
-   "height": 442,
-   "credit": "Photo of Beef ball: Benjwong, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4880437",
-   "dish_name": "Beggar's chicken",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Beggar's Chicken.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Beggar%27s_Chicken.JPG",
-   "license": "Public domain",
-   "author": "TastySyrup",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Beggar's chicken: TastySyrup, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -5666,21 +4436,6 @@
    "width": 1280,
    "height": 851,
    "credit": "Photo of Cantonese seafood soup: ninisi, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q622547",
-   "dish_name": "Century egg",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Arranged century egg on a plate.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Arranged_century_egg_on_a_plate.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "irrational_cat",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Century egg: irrational_cat, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -5741,21 +4496,6 @@
    "width": 1704,
    "height": 2272,
    "credit": "Photo of Chwee kueh: Ruth Ellison ., CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5188689",
-   "dish_name": "Crossing-the-bridge noodles",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Crossing the Bridge Noodle at Qian Xiang Yuan.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Crossing_the_Bridge_Noodle_at_Qian_Xiang_Yuan.jpg",
-   "license": "CC BY-SA 2.5",
-   "author": "Baycrest",
-   "width": 1200,
-   "height": 800,
-   "credit": "Photo of Crossing-the-bridge noodles: Baycrest, CC BY-SA 2.5, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -6179,21 +4919,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3371467",
-   "dish_name": "Red braised pork belly",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Red braised pork (20141106191221).JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Red_braised_pork_(20141106191221).JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "N509FZ",
-   "width": 2592,
-   "height": 1936,
-   "credit": "Photo of Red braised pork belly: N509FZ, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q2902203",
    "dish_name": "Salted duck egg",
    "country": "China",
@@ -6326,36 +5051,6 @@
    "width": 2048,
    "height": 1536,
    "credit": "Photo of White boiled shrimp: Alpha, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q846581",
-   "dish_name": "White cut chicken",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "BeiQieJi-WhiteCutChicken.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:BeiQieJi-WhiteCutChicken.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Sjschen",
-   "width": 3648,
-   "height": 2736,
-   "credit": "Photo of White cut chicken: Sjschen, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q702662",
-   "dish_name": "Xiaolongbao",
-   "country": "China",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Xiao Long Bao at Nanxiang Mantou Dian 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Xiao_Long_Bao_at_Nanxiang_Mantou_Dian_1.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Eason Lai from 上海",
-   "width": 1214,
-   "height": 910,
-   "credit": "Photo of Xiaolongbao: Eason Lai from 上海, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -6509,21 +5204,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q9055021",
-   "dish_name": "Pan de yuca",
-   "country": "Colombia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pandeyuca-colombiano.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pandeyuca-colombiano.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Ahoraes",
-   "width": 1046,
-   "height": 575,
-   "credit": "Photo of Pan de yuca: Ahoraes, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7130544",
    "dish_name": "Pandebono",
    "country": "Colombia",
@@ -6566,21 +5246,6 @@
    "width": 3648,
    "height": 2736,
    "credit": "Photo of Sweet corn arepa: Nelson Fernando Sotelo Castro, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4918497",
-   "dish_name": "Bistec de palomilla",
-   "country": "Cuba",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bistec de palomilla.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bistec_de_palomilla.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "LittleT889",
-   "width": 4032,
-   "height": 3024,
-   "credit": "Photo of Bistec de palomilla: LittleT889, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -6674,21 +5339,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1639853",
-   "dish_name": "Moros y Cristianos (dish)",
-   "country": "Cuba",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Ropa viecha 2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ropa_viecha_2.jpg",
-   "license": "Public domain",
-   "author": "Sarang",
-   "width": 2048,
-   "height": 1232,
-   "credit": "Photo of Moros y Cristianos (dish): Sarang, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q10978475",
    "dish_name": "Pekasam",
    "country": "Cuba",
@@ -6716,21 +5366,6 @@
    "width": 5184,
    "height": 3456,
    "credit": "Photo of Pundut Nasi: Tim WikiPuluran - WikiBanua, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1211684",
-   "dish_name": "Kolach (cake)",
-   "country": "Czech Republic",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Koláčky.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kol%C3%A1%C4%8Dky.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Chmee2",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Kolach (cake): Chmee2, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -7364,21 +5999,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q895255",
-   "dish_name": "Bourride",
-   "country": "France",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Bourride de fruits de mer.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bourride_de_fruits_de_mer.JPG",
-   "license": "Public domain",
-   "author": "Véronique PAGNIER",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Bourride: Véronique PAGNIER, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q612283",
    "dish_name": "Brandade",
    "country": "France",
@@ -7421,21 +6041,6 @@
    "width": 3300,
    "height": 1878,
    "credit": "Photo of Calisson: Mathsci, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q623923",
-   "dish_name": "Croquembouche",
-   "country": "France",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Ceremonial cake whacker (6744018029).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ceremonial_cake_whacker_(6744018029).jpg",
-   "license": "CC BY 2.0",
-   "author": "John Johnston",
-   "width": 2592,
-   "height": 3888,
-   "credit": "Photo of Croquembouche: John Johnston, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -7541,21 +6146,6 @@
    "width": 541,
    "height": 480,
    "credit": "Photo of Kig ha farz: Maison Pour Tous de Saint-Pierre - Brest, CC BY-SA 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q548319",
-   "dish_name": "Kouign-amann",
-   "country": "France",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Kouignamann.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kouignamann.JPG",
-   "license": "Public domain",
-   "author": "Haltopub",
-   "width": 1774,
-   "height": 1496,
-   "credit": "Photo of Kouign-amann: Haltopub, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -7859,21 +6449,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q154482",
-   "dish_name": "Blood sausage",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Morcilla-burgos 2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Morcilla-burgos_2.jpg",
-   "license": "CC BY 2.0",
-   "author": "PincasPhoto",
-   "width": 1024,
-   "height": 683,
-   "credit": "Photo of Blood sausage: PincasPhoto, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1715200",
    "dish_name": "Brenntar",
    "country": "Germany",
@@ -7916,36 +6491,6 @@
    "width": 3648,
    "height": 2736,
    "credit": "Photo of Christmas carp: Honza Groh ( Jagro ), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q176063",
-   "dish_name": "Currywurst",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Currywurst-1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Currywurst-1.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Rainer Z ...",
-   "width": 2586,
-   "height": 2025,
-   "credit": "Photo of Currywurst: Rainer Z ..., CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q22976",
-   "dish_name": "Dampfnudel",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "2026-08-28 Pfälzer Dampfnudeln Salzkruste mit Vanillesauce 0.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:2026-08-28_Pf%C3%A4lzer_Dampfnudeln_Salzkruste_mit_Vanillesauce_0.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Burkhard Mücke",
-   "width": 5100,
-   "height": 3128,
-   "credit": "Photo of Dampfnudel: Burkhard Mücke, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -8144,21 +6689,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1570466",
-   "dish_name": "Liverwurst",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pfälzer-Leberwurst.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pf%C3%A4lzer-Leberwurst.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Elvis untot",
-   "width": 3872,
-   "height": 2592,
-   "credit": "Photo of Liverwurst: Elvis untot, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1476953",
    "dish_name": "Möpkenbrot",
    "country": "Germany",
@@ -8249,36 +6779,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q2142880",
-   "dish_name": "Rump steak",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Rump steak.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Rump_steak.jpg",
-   "license": "CC BY 3.0",
-   "author": "Blammermouth ( talk )",
-   "width": 3648,
-   "height": 2736,
-   "credit": "Photo of Rump steak: Blammermouth ( talk ), CC BY 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q493749",
-   "dish_name": "Rødgrød",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Rote Grütze mit Vanillesoße.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Rote_Gr%C3%BCtze_mit_Vanilleso%C3%9Fe.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Olaf Simons",
-   "width": 3680,
-   "height": 2760,
-   "credit": "Photo of Rødgrød: Olaf Simons, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q574483",
    "dish_name": "Saumagen",
    "country": "Germany",
@@ -8351,21 +6851,6 @@
    "width": 1932,
    "height": 1620,
    "credit": "Photo of Schwarzsauer: Schwarzsauer.JPG : Overberg derivative work: An-d ( talk ), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q15751355",
-   "dish_name": "Schweinshaxe",
-   "country": "Germany",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Schweinshaxe Chiang Mai.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Schweinshaxe_Chiang_Mai.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Takeaway",
-   "width": 1600,
-   "height": 1219,
-   "credit": "Photo of Schweinshaxe: Takeaway, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -8534,21 +7019,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q762285",
-   "dish_name": "Dakos",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Koukouvagia.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Koukouvagia.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Frente",
-   "width": 906,
-   "height": 800,
-   "credit": "Photo of Dakos: Frente, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1157769",
    "dish_name": "Daktyla",
    "country": "Greece",
@@ -8621,21 +7091,6 @@
    "width": 3072,
    "height": 2304,
    "credit": "Photo of Ghorayeba: Alborz Fallah at English Wikipedia ( Original text: Alborz Fallah ( talk ) ), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5560177",
-   "dish_name": "Gigantes plaki",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Gigandes plaki.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Gigandes_plaki.jpg",
-   "license": "Public domain",
-   "author": "Hevesli",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Gigantes plaki: Hevesli, Public domain, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -8849,36 +7304,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1753265",
-   "dish_name": "Skordalia",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Skordalia.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Skordalia.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Amymoni",
-   "width": 2988,
-   "height": 2724,
-   "credit": "Photo of Skordalia: Amymoni, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q134957009",
-   "dish_name": "Smyrna meatballs",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Soutzoukakia smyrneika.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Soutzoukakia_smyrneika.jpg",
-   "license": "Public domain",
-   "author": "Perique des Palottes",
-   "width": 500,
-   "height": 473,
-   "credit": "Photo of Smyrna meatballs: Perique des Palottes, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7571549",
    "dish_name": "Souvla",
    "country": "Greece",
@@ -8906,21 +7331,6 @@
    "width": 5184,
    "height": 3456,
    "credit": "Photo of Tirokafteri: Alexander Baxevanis, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3088941",
-   "dish_name": "Tiropita",
-   "country": "Greece",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tiropita Greek dish.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tiropita_Greek_dish.jpg",
-   "license": "CC BY 3.0",
-   "author": "Tanya Bakogiannis",
-   "width": 3433,
-   "height": 2298,
-   "credit": "Photo of Tiropita: Tanya Bakogiannis, CC BY 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -8999,21 +7409,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q134374794",
-   "dish_name": "Dunakavics",
-   "country": "Hungary",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Dunakavics.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Dunakavics.jpg",
-   "license": "CC0",
-   "author": "Carlazmirou21",
-   "width": 1170,
-   "height": 1549,
-   "credit": "Photo of Dunakavics: Carlazmirou21, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3016776",
    "dish_name": "Fatányéros",
    "country": "Hungary",
@@ -9026,36 +7421,6 @@
    "width": 2592,
    "height": 1944,
    "credit": "Photo of Fatányéros: Christo, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q268114",
-   "dish_name": "Fisherman's soup",
-   "country": "Hungary",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Halászlé.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szl%C3%A9.jpg",
-   "license": "CC BY-SA 2.5",
-   "author": "User:Themightyquill",
-   "width": 2272,
-   "height": 1256,
-   "credit": "Photo of Fisherman's soup: User:Themightyquill, CC BY-SA 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q931367",
-   "dish_name": "Fruit butter",
-   "country": "Hungary",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Powidl1.png",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Powidl1.png",
-   "license": "CC BY-SA 3.0",
-   "author": "Accu",
-   "width": 1569,
-   "height": 2040,
-   "credit": "Photo of Fruit butter: Accu, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -9116,21 +7481,6 @@
    "width": 2400,
    "height": 1600,
    "credit": "Photo of Hortobágyi palacsinta: Themightyquill, CC BY 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q575790",
-   "dish_name": "Lángos",
-   "country": "Hungary",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Langos Eger Hungary.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "sikeri",
-   "width": 4608,
-   "height": 3456,
-   "credit": "Photo of Lángos: sikeri, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -9314,36 +7664,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3634389",
-   "dish_name": "Bati (bread)",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "DalBati.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:DalBati.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Niranjan.gohane",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Bati (bread): Niranjan.gohane, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q921706",
-   "dish_name": "Bhakri",
-   "country": "India",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Bhakri 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bhakri_1.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Hemal0105",
-   "width": 2592,
-   "height": 1944,
-   "credit": "Photo of Bhakri: Hemal0105, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q2451463",
    "dish_name": "Chole bhature",
    "country": "India",
@@ -9404,25 +7724,10 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q171983",
-   "dish_name": "Dhokla",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Dhokla prepared at home, Gurgaon, India.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Dhokla_prepared_at_home,_Gurgaon,_India.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Tarunpant",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Dhokla: Tarunpant, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q690292",
    "dish_name": "Fritter",
    "country": "India",
-   "now_shows": "placeholder",
+   "now_shows": "variant",
    "priority": "medium",
    "commons_file": "Tahu isi goreng plus cabe rawit.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Tahu_isi_goreng_plus_cabe_rawit.jpg",
@@ -9464,21 +7769,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q2478703",
-   "dish_name": "Khichdi",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Masala Khichadi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Masala_Khichadi.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Dkgohil",
-   "width": 5184,
-   "height": 3456,
-   "credit": "Photo of Khichdi: Dkgohil, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q6432257",
    "dish_name": "Kori rotti",
    "country": "India",
@@ -9491,21 +7781,6 @@
    "width": 1037,
    "height": 717,
    "credit": "Photo of Kori rotti: DreamyFlutura11, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q964296",
-   "dish_name": "Kulcha",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Kulchachole.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kulchachole.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "J I G I S H A a.k.a Nitin Badhwar",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Kulcha: J I G I S H A a.k.a Nitin Badhwar, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -9584,21 +7859,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q6881572",
-   "dish_name": "Mishti doi",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Mishti Doi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mishti_Doi.jpg",
-   "license": "CC BY 2.0",
-   "author": "Kirti Poddar",
-   "width": 904,
-   "height": 733,
-   "credit": "Photo of Mishti doi: Kirti Poddar, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q12447286",
    "dish_name": "Murgh musallam",
    "country": "India",
@@ -9674,21 +7934,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q110894306",
-   "dish_name": "Phirni",
-   "country": "India",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Phirni at Cool Point, Chandni Chawk.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Phirni_at_Cool_Point,_Chandni_Chawk.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Anwesha394",
-   "width": 3264,
-   "height": 1836,
-   "credit": "Photo of Phirni: Anwesha394, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q25302577",
    "dish_name": "Pinni",
    "country": "India",
@@ -9701,36 +7946,6 @@
    "width": 2338,
    "height": 2167,
    "credit": "Photo of Pinni: Divas Grover (original image); reprocessed by Off-shell, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q2472937",
-   "dish_name": "Rasam (dish)",
-   "country": "India",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Rasam.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Rasam.JPG",
-   "license": "Public domain",
-   "author": "Miansari66",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Rasam (dish): Miansari66, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3349224",
-   "dish_name": "Rasgulla",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Rasgullas from Odisha and Bengal.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Rasgullas_from_Odisha_and_Bengal.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "User:Utcursch , based on images from User:Psubhashish (Subhashish Panigrahi) and User:Pamri",
-   "width": 1500,
-   "height": 738,
-   "credit": "Photo of Rasgulla: User:Utcursch , based on images from User:Psubhashish (Subhashish Panigrahi) and User:Pamri, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -9761,21 +7976,6 @@
    "width": 4928,
    "height": 3264,
    "credit": "Photo of Shukto: Schwiki, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q534126",
-   "dish_name": "Soan papdi",
-   "country": "India",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Soan sohan papdi India Festive Sweets.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Soan_sohan_papdi_India_Festive_Sweets.jpg",
-   "license": "CC BY 2.0",
-   "author": "Abigail Batchelder",
-   "width": 3504,
-   "height": 2336,
-   "credit": "Photo of Soan papdi: Abigail Batchelder, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -9812,7 +8012,7 @@
    "dish_id": "Q15648182",
    "dish_name": "Thepla",
    "country": "India",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Thepla main.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Thepla_main.jpg",
@@ -10121,21 +8321,6 @@
    "width": 3099,
    "height": 3069,
    "credit": "Photo of Bakwan: Supardisahabu, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q12473662",
-   "dish_name": "Balado (food)",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Talua balado.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Talua_balado.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "D.W. Fisher-Freberg",
-   "width": 4633,
-   "height": 3456,
-   "credit": "Photo of Balado (food): D.W. Fisher-Freberg, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -11582,7 +9767,7 @@
    "dish_id": "Q6967043",
    "dish_name": "Nasi bakar",
    "country": "Indonesia",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Nasi Bakar Ayam.JPG",
    "file_page": "https://commons.wikimedia.org/wiki/File:Nasi_Bakar_Ayam.JPG",
@@ -11717,7 +9902,7 @@
    "dish_id": "Q6967048",
    "dish_name": "Nasi liwet",
    "country": "Indonesia",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Nasi Liwet Solo.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Nasi_Liwet_Solo.jpg",
@@ -11966,21 +10151,6 @@
    "width": 2592,
    "height": 1944,
    "credit": "Photo of Plecing kangkung: Midori, CC BY 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1152821",
-   "dish_name": "Profiterole",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Choux à la crème (19387655069).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Choux_%C3%A0_la_cr%C3%A8me_(19387655069).jpg",
-   "license": "CC0",
-   "author": "俊哉 佐伯 ( la-fontaine )",
-   "width": 2816,
-   "height": 2112,
-   "credit": "Photo of Profiterole: 俊哉 佐伯 ( la-fontaine ), CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -12386,21 +10556,6 @@
    "width": 2592,
    "height": 1944,
    "credit": "Photo of Soto padang: Midori, CC BY 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q24906818",
-   "dish_name": "Stir-fried water spinach",
-   "country": "Indonesia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tumis kangkung Makassar.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tumis_kangkung_Makassar.JPG",
-   "license": "CC BY 3.0",
-   "author": "Midori",
-   "width": 2592,
-   "height": 1944,
-   "credit": "Photo of Stir-fried water spinach: Midori, CC BY 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -12854,21 +11009,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q7227262",
-   "dish_name": "Pomegranate soup",
-   "country": "Iraq",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Asheanar.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Asheanar.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Danielle E. Sucher",
-   "width": 2272,
-   "height": 1704,
-   "credit": "Photo of Pomegranate soup: Danielle E. Sucher, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7273069",
    "dish_name": "Quzi",
    "country": "Iraq",
@@ -12932,7 +11072,7 @@
    "dish_id": "Q1259136",
    "dish_name": "Drisheen",
    "country": "Ireland",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Drisheen.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Drisheen.jpg",
@@ -13076,36 +11216,6 @@
    "width": 3886,
    "height": 2591,
    "credit": "Photo of Anelli: Alice Wiegand, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q446578",
-   "dish_name": "Arrosticini",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Campo Imperatore 2009 -Ristoro Mucciante Arrosticini- by RaBoe 014.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Campo_Imperatore_2009_-Ristoro_Mucciante_Arrosticini-_by_RaBoe_014.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Ra Boe",
-   "width": 599,
-   "height": 800,
-   "credit": "Photo of Arrosticini: Ra Boe, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3632533",
-   "dish_name": "Baci di dama",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Baci di dama.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Baci_di_dama.jpg",
-   "license": "CC BY 2.0",
-   "author": "p.s.v.",
-   "width": 612,
-   "height": 612,
-   "credit": "Photo of Baci di dama: p.s.v., CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -13319,21 +11429,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q961051",
-   "dish_name": "Cacciucco",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cacciucco.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cacciucco.jpg",
-   "license": "Public domain",
-   "author": "Lucarelli (assumed by Wikimedia Commons)",
-   "width": 1500,
-   "height": 919,
-   "credit": "Photo of Cacciucco: Lucarelli (assumed by Wikimedia Commons), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q22936428",
    "dish_name": "Calamarata",
    "country": "Italy",
@@ -13376,21 +11471,6 @@
    "width": 1200,
    "height": 1600,
    "credit": "Photo of Cappon magro: Gianni Scopinaro from Genova, Italia, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q18785184",
-   "dish_name": "Carrozza (sandwich)",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Starters 06.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Starters_06.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Catia Giaccherini",
-   "width": 2560,
-   "height": 1920,
-   "credit": "Photo of Carrozza (sandwich): Catia Giaccherini, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -13571,21 +11651,6 @@
    "width": 1105,
    "height": 828,
    "credit": "Photo of Ciceri e tria: Florixc, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1790835",
-   "dish_name": "Cioccolato di Modica",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cioccolato modicano.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cioccolato_modicano.jpg",
-   "license": "CC BY 2.0",
-   "author": "Coralie Ferreira",
-   "width": 499,
-   "height": 500,
-   "credit": "Photo of Cioccolato di Modica: Coralie Ferreira, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -13964,21 +12029,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q25040576",
-   "dish_name": "Gnudi",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "RicottaGnudiStrawberryBologneseSaladBurnettOlive (8328797015).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:RicottaGnudiStrawberryBologneseSaladBurnettOlive_(8328797015).jpg",
-   "license": "CC BY 2.0",
-   "author": "H. Alexander Talbot",
-   "width": 3072,
-   "height": 2048,
-   "credit": "Photo of Gnudi: H. Alexander Talbot, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q24942317",
    "dish_name": "Graffe",
    "country": "Italy",
@@ -14006,21 +12056,6 @@
    "width": 3024,
    "height": 4032,
    "credit": "Photo of Guastedda dolce nissena: OppidumNissenae, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1136304",
-   "dish_name": "Jota (food)",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Jota 02.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Jota_02.JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "Petar43",
-   "width": 4000,
-   "height": 3000,
-   "credit": "Photo of Jota (food): Petar43, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -14294,21 +12329,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1057256",
-   "dish_name": "Ossobuco",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Ossobuco.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ossobuco.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Mogens Engelund",
-   "width": 900,
-   "height": 582,
-   "credit": "Photo of Ossobuco: Mogens Engelund, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q20023",
    "dish_name": "Paccheri",
    "country": "Italy",
@@ -14417,7 +12437,7 @@
    "dish_id": "Q190921",
    "dish_name": "Panpepato",
    "country": "Italy",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Panpepato at a shop in San Gimignano.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Panpepato_at_a_shop_in_San_Gimignano.jpg",
@@ -14456,21 +12476,6 @@
    "width": 1144,
    "height": 1260,
    "credit": "Photo of Parrozzo: Ra Boe, CC BY-SA 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1136702",
-   "dish_name": "Passatelli",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Passatelli.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Passatelli.jpg",
-   "license": "CC0",
-   "author": "Popo le Chien",
-   "width": 3968,
-   "height": 2976,
-   "credit": "Photo of Passatelli: Popo le Chien, CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -14609,21 +12614,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q18388803",
-   "dish_name": "Pizza capricciosa",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pizza capricciosa.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pizza_capricciosa.jpg",
-   "license": "CC BY 2.0",
-   "author": "Phil Whitehouse from London, United Kingdom",
-   "width": 4320,
-   "height": 3240,
-   "credit": "Photo of Pizza capricciosa: Phil Whitehouse from London, United Kingdom, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q91908928",
    "dish_name": "Pizza quattro formaggi",
    "country": "Italy",
@@ -14744,36 +12734,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1559248",
-   "dish_name": "Ribollita",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Ribollita toscana.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ribollita_toscana.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Ithunn",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Ribollita: Ithunn, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1059643",
-   "dish_name": "Ricciarelli",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Ricciarelli from Siena-2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ricciarelli_from_Siena-2.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Ricciarelli_from_Siena.jpg : Shaw from Shanghai %u4E0A%u6D77, China derivative work: Saibo ( Δ )",
-   "width": 2048,
-   "height": 1366,
-   "credit": "Photo of Ricciarelli: Ricciarelli_from_Siena.jpg : Shaw from Shanghai %u4E0A%u6D77, China derivative work: Saibo ( Δ ), CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q19958364",
    "dish_name": "Rollò",
    "country": "Italy",
@@ -14786,21 +12746,6 @@
    "width": 2816,
    "height": 2112,
    "credit": "Photo of Rollò: OppidumNissenae, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q62019316",
-   "dish_name": "Roman pizza",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Thin crust Roman style pizza on table.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Thin_crust_Roman_style_pizza_on_table.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Dr-john",
-   "width": 1200,
-   "height": 900,
-   "credit": "Photo of Roman pizza: Dr-john, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -14924,21 +12869,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q662189",
-   "dish_name": "Sfogliatella",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Sfogliatelle on plate.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sfogliatelle_on_plate.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "stu_spivack",
-   "width": 3008,
-   "height": 2000,
-   "credit": "Photo of Sfogliatella: stu_spivack, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3958721",
    "dish_name": "Sgabeo",
    "country": "Italy",
@@ -14951,36 +12881,6 @@
    "width": 1024,
    "height": 768,
    "credit": "Photo of Sgabeo: Filippo from Bergamo, Italy, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1419233",
-   "dish_name": "Spaghetti aglio e olio",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Spaghetti aglio olio e peperoncino by matsuyuki retouched.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_olio_e_peperoncino_by_matsuyuki_retouched.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "matsuyuki",
-   "width": 2354,
-   "height": 2054,
-   "credit": "Photo of Spaghetti aglio e olio: matsuyuki, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1262980",
-   "dish_name": "Spaghetti alla puttanesca",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pasta Puttanesca.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pasta_Puttanesca.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Popo le Chien",
-   "width": 4160,
-   "height": 2340,
-   "credit": "Photo of Spaghetti alla puttanesca: Popo le Chien, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -15044,21 +12944,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1150150",
-   "dish_name": "Taralli",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tarallini2.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tarallini2.JPG",
-   "license": "Public domain",
-   "author": "Haragayato",
-   "width": 1977,
-   "height": 1785,
-   "credit": "Photo of Taralli: Haragayato, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3985208",
    "dish_name": "Testaroli",
    "country": "Italy",
@@ -15101,36 +12986,6 @@
    "width": 2434,
    "height": 1625,
    "credit": "Photo of Torta Barozzi: Nico Tranquilli, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q30061155",
-   "dish_name": "Torta mimosa",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Le nostre torte (8937128050).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Le_nostre_torte_(8937128050).jpg",
-   "license": "CC BY 2.0",
-   "author": "caffesargenti",
-   "width": 800,
-   "height": 583,
-   "credit": "Photo of Torta mimosa: caffesargenti, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3995818",
-   "dish_name": "Tortelli",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tortelli.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tortelli.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Luca Vanzella from Milano, Italy",
-   "width": 800,
-   "height": 545,
-   "credit": "Photo of Tortelli: Luca Vanzella from Milano, Italy, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -15284,21 +13139,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q46623421",
-   "dish_name": "Veneziana",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "1 kg veneziana with almond icing and sugar grains 03 (cropped).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:1_kg_veneziana_with_almond_icing_and_sugar_grains_03_(cropped).jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "M&A",
-   "width": 2517,
-   "height": 2517,
-   "credit": "Photo of Veneziana: M&A, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q4013610",
    "dish_name": "Vincisgrassi",
    "country": "Italy",
@@ -15311,21 +13151,6 @@
    "width": 4000,
    "height": 2670,
    "credit": "Photo of Vincisgrassi: Daniele La Monaca, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q941230",
-   "dish_name": "Vitello tonnato",
-   "country": "Italy",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Vitello tonnato (6977537544).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato_(6977537544).jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "cyclonebill from Copenhagen, Denmark",
-   "width": 4288,
-   "height": 2848,
-   "credit": "Photo of Vitello tonnato: cyclonebill from Copenhagen, Denmark, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -15419,18 +13244,18 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q5454680",
-   "dish_name": "Fish tea",
+   "dish_id": "Q5655520",
+   "dish_name": "Hard dough bread",
    "country": "Jamaica",
-   "now_shows": "family",
+   "now_shows": "placeholder",
    "priority": "medium",
-   "commons_file": "Fish soup with reef fish and coconut milk.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Fish_soup_with_reef_fish_and_coconut_milk.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Dave O from North Vancouver, CANADA",
-   "width": 3264,
-   "height": 2448,
-   "credit": "Photo of Fish tea: Dave O from North Vancouver, CANADA, CC BY-SA 2.0, via Wikimedia Commons",
+   "commons_file": "Jamaican hard dough bread.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Jamaican_hard_dough_bread.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Xaymacan",
+   "width": 2785,
+   "height": 2818,
+   "credit": "Photo of Hard dough bread: Xaymacan, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -15689,21 +13514,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q682384",
-   "dish_name": "Galbi",
-   "country": "Japan",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Korean.food-Galbi-03.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Korean.food-Galbi-03.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "ayustety (a flickr user)",
-   "width": 2272,
-   "height": 1704,
-   "credit": "Photo of Galbi: ayustety (a flickr user), CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q109866",
    "dish_name": "Gyūhi",
    "country": "Japan",
@@ -15761,21 +13571,6 @@
    "width": 800,
    "height": 533,
    "credit": "Photo of Higashi (food): iwaryo from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q716820",
-   "dish_name": "Hiyashi chūka",
-   "country": "Japan",
-   "now_shows": "family",
-   "priority": "medium",
-   "commons_file": "Hiyashi chuka by woinary at 551 Horai in Osaka Intl Airport.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Hiyashi_chuka_by_woinary_at_551_Horai_in_Osaka_Intl_Airport.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "woinary from Osaka International Airport",
-   "width": 1280,
-   "height": 853,
-   "credit": "Photo of Hiyashi chūka: woinary from Osaka International Airport, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -16064,21 +13859,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1304390",
-   "dish_name": "Oyakodon",
-   "country": "Japan",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Oyakodon 003.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
-   "license": "CC0",
-   "author": "Ocdp",
-   "width": 4303,
-   "height": 2871,
-   "credit": "Photo of Oyakodon: Ocdp, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q2641090",
    "dish_name": "Red caviar",
    "country": "Japan",
@@ -16196,21 +13976,6 @@
    "width": 4131,
    "height": 3366,
    "credit": "Photo of Tonjiru: Kentin, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1142841",
-   "dish_name": "Tonkatsu",
-   "country": "Japan",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tonkatsu of Kimukatsu.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Minseong Kim",
-   "width": 4121,
-   "height": 2627,
-   "credit": "Photo of Tonkatsu: Minseong Kim, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -16889,21 +14654,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q7083004",
-   "dish_name": "Caldo tlalpeño",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Caldo tlalpeño.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Caldo_tlalpe%C3%B1o.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Saloca",
-   "width": 1200,
-   "height": 1600,
-   "credit": "Photo of Caldo tlalpeño: Saloca, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q20748063",
    "dish_name": "Carne a la tampiqueña",
    "country": "Mexico",
@@ -16949,21 +14699,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q4804467",
-   "dish_name": "Cochinita pibil",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cochinita pibil 2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cochinita_pibil_2.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Popo le Chien",
-   "width": 4160,
-   "height": 2340,
-   "credit": "Photo of Cochinita pibil: Popo le Chien, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q16969131",
    "dish_name": "Cochinito de piloncillo",
    "country": "Mexico",
@@ -16976,21 +14711,6 @@
    "width": 6016,
    "height": 4000,
    "credit": "Photo of Cochinito de piloncillo: AlejandroLinaresGarcia, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q868158",
-   "dish_name": "Cocido",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cozido de grão.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cozido_de_gr%C3%A3o.jpg",
-   "license": "CC BY 3.0",
-   "author": "Elingunnur",
-   "width": 3264,
-   "height": 2448,
-   "credit": "Photo of Cocido: Elingunnur, CC BY 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -17036,36 +14756,6 @@
    "width": 2880,
    "height": 1920,
    "credit": "Photo of Fritada: Agencia de Noticias ANDES, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q17073167",
-   "dish_name": "Huachinango a la Veracruzana",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "HuachinangoVeracruzana.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:HuachinangoVeracruzana.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Thelmadatter",
-   "width": 3872,
-   "height": 2592,
-   "credit": "Photo of Huachinango a la Veracruzana: Thelmadatter, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q11682627",
-   "dish_name": "Huarache (food)",
-   "country": "Mexico",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Huarache nopal.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Huarache_nopal.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Brenda lopez lee",
-   "width": 533,
-   "height": 400,
-   "credit": "Photo of Huarache (food): Brenda lopez lee, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -17279,21 +14969,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q725125",
-   "dish_name": "Ma'amoul",
-   "country": "Morocco",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Mamoul biscotti libanesi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mamoul_biscotti_libanesi.jpg",
-   "license": "CC BY 2.0",
-   "author": "fugzu",
-   "width": 1024,
-   "height": 768,
-   "credit": "Photo of Ma'amoul: fugzu, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q12192991",
    "dish_name": "Meskouta",
    "country": "Morocco",
@@ -17432,7 +15107,7 @@
    "dish_id": "Q572275",
    "dish_name": "Balkenbrij",
    "country": "Netherlands",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Balkenbrij met aardappel en wortel.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Balkenbrij_met_aardappel_en_wortel.jpg",
@@ -17636,21 +15311,6 @@
    "width": 2249,
    "height": 1797,
    "credit": "Photo of Poffert: Aiko (assumed by Wikimedia Commons), Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q283740",
-   "dish_name": "Poffertjes",
-   "country": "Netherlands",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Poffertjes-Melkhuis (cropped).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Poffertjes-Melkhuis_(cropped).jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Illustratedjc",
-   "width": 4928,
-   "height": 3136,
-   "credit": "Photo of Poffertjes: Illustratedjc, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -17924,21 +15584,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1065990",
-   "dish_name": "Lingonberry jam",
-   "country": "Norway",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "LingonberryJam.jpeg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:LingonberryJam.jpeg",
-   "license": "CC BY-SA 3.0",
-   "author": "The original uploader was Hephaestos at English Wikipedia .",
-   "width": 700,
-   "height": 662,
-   "credit": "Photo of Lingonberry jam: The original uploader was Hephaestos at English Wikipedia ., CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q17082973",
    "dish_name": "Marzipan pig",
    "country": "Norway",
@@ -18134,21 +15779,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3634538",
-   "dish_name": "Sheermal",
-   "country": "Pakistan",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Sheermal Lucknow.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sheermal_Lucknow.JPG",
-   "license": "CC BY-SA 4.0",
-   "author": "Pranaykuma12",
-   "width": 2996,
-   "height": 1346,
-   "credit": "Photo of Sheermal: Pranaykuma12, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q4783300",
    "dish_name": "Arab salad",
    "country": "Palestine",
@@ -18197,7 +15827,7 @@
    "dish_id": "Q6564586",
    "dish_name": "Jerusalem bagel",
    "country": "Palestine",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "كعك وسور المدينة.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:%D9%83%D8%B9%D9%83_%D9%88%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9.jpg",
@@ -18734,21 +16364,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q6669461",
-   "dish_name": "Lomi",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "09990jfCuisine of Bulacan Lomifvf 02.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:09990jfCuisine_of_Bulacan_Lomifvf_02.jpg",
-   "license": "CC0",
-   "author": "Judgefloro",
-   "width": 4608,
-   "height": 3456,
-   "credit": "Photo of Lomi: Judgefloro, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q16999502",
    "dish_name": "Mami soup",
    "country": "Philippines",
@@ -18776,21 +16391,6 @@
    "width": 2848,
    "height": 2136,
    "credit": "Photo of Nata de coco: Midori, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q108568436",
-   "dish_name": "Nilaga",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bulacan,Batangasjf8355 22.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bulacan,Batangasjf8355_22.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Ramon FVelasquez",
-   "width": 4608,
-   "height": 3456,
-   "credit": "Photo of Nilaga: Ramon FVelasquez, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -18929,21 +16529,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1642157",
-   "dish_name": "Pinakbet",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pinakbet3.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pinakbet3.jpg",
-   "license": "CC BY 2.5",
-   "author": "Thepacificconoisseur",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Pinakbet: Thepacificconoisseur, CC BY 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q12969195",
    "dish_name": "Pinapaitan",
    "country": "Philippines",
@@ -18971,21 +16556,6 @@
    "width": 3456,
    "height": 2304,
    "credit": "Photo of Puchero: jtoledo, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3543297",
-   "dish_name": "Puto (food)",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "22. Kué putu 1.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:22._Ku%C3%A9_putu_1.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Danangtrihartanto",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Puto (food): Danangtrihartanto, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -19091,21 +16661,6 @@
    "width": 1280,
    "height": 738,
    "credit": "Photo of Sinangag: Bing Ramos from Quezon City, Philippines, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3544562",
-   "dish_name": "Sinigang",
-   "country": "Philippines",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Sinigang na Baboy.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Sinigang_na_Baboy.jpg",
-   "license": "CC BY 2.0",
-   "author": "??? ??? from San Francisco, California, USA",
-   "width": 1600,
-   "height": 1200,
-   "credit": "Photo of Sinigang: ??? ??? from San Francisco, California, USA, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -19439,21 +16994,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1940968",
-   "dish_name": "Mizeria",
-   "country": "Poland",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Mizeria.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Mizeria.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Mariuszjbie",
-   "width": 1668,
-   "height": 1411,
-   "credit": "Photo of Mizeria: Mariuszjbie, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q6436743",
    "dish_name": "Napoleonka",
    "country": "Poland",
@@ -19511,21 +17051,6 @@
    "width": 4928,
    "height": 3264,
    "credit": "Photo of Pasta with strawberries: Marsilar, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q11816618",
-   "dish_name": "Pierogi leniwe",
-   "country": "Poland",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pierogi leniwe 3538.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pierogi_leniwe_3538.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Przykuta",
-   "width": 2706,
-   "height": 2304,
-   "credit": "Photo of Pierogi leniwe: Przykuta, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -19889,21 +17414,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q10989778",
-   "dish_name": "Bacalhau",
-   "country": "Portugal",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bacalhoada.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bacalhoada.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Glum~commonswiki (assumed by Wikimedia Commons)",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Bacalhau: Glum~commonswiki (assumed by Wikimedia Commons), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q4838579",
    "dish_name": "Bacalhau com natas",
    "country": "Portugal",
@@ -19931,21 +17441,6 @@
    "width": 1758,
    "height": 1080,
    "credit": "Photo of Bacalhau à Brás: Fpenteado at en.wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4838584",
-   "dish_name": "Bacalhau à Gomes de Sá",
-   "country": "Portugal",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Bacalhau à Gomes de Sá.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Bacalhau_%C3%A0_Gomes_de_S%C3%A1.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Adriao",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Bacalhau à Gomes de Sá: Adriao, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -20051,21 +17546,6 @@
    "width": 1440,
    "height": 1440,
    "credit": "Photo of Bolo do caco: Ana Cake Design, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3305189",
-   "dish_name": "Cabidela",
-   "country": "Portugal",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "PortoExterior PatoDeCabidela.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:PortoExterior_PatoDeCabidela.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Jpatokal",
-   "width": 3008,
-   "height": 2000,
-   "credit": "Photo of Cabidela: Jpatokal, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -20402,7 +17882,7 @@
    "dish_id": "Q10345990",
    "dish_name": "Pastel de feijão",
    "country": "Portugal",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Pastel-de-feijao.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Pastel-de-feijao.jpg",
@@ -20471,21 +17951,6 @@
    "width": 2322,
    "height": 3231,
    "credit": "Photo of Pudim Molotov: David Ceballos from Madrid, España, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q123251283",
-   "dish_name": "Pão de Ló",
-   "country": "Portugal",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pão-de-ló.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:P%C3%A3o-de-l%C3%B3.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Adriao",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Pão de Ló: Adriao, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -20624,21 +18089,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q2631681",
-   "dish_name": "Dressed herring",
-   "country": "Russia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Selidi pod shuboi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Selidi_pod_shuboi.jpg",
-   "license": "Public domain",
-   "author": "User:Zserghei",
-   "width": 2500,
-   "height": 1879,
-   "credit": "Photo of Dressed herring: User:Zserghei, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3505415",
    "dish_name": "Farina (food)",
    "country": "Russia",
@@ -20699,18 +18149,18 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q12061056",
-   "dish_name": "Kulich (bread)",
+   "dish_id": "Q1703431",
+   "dish_name": "Korovai",
    "country": "Russia",
    "now_shows": "placeholder",
    "priority": "medium",
-   "commons_file": "Kulichi.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kulichi.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Wolverène",
-   "width": 8000,
-   "height": 6000,
-   "credit": "Photo of Kulich (bread): Wolverène, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_file": "Russian bread and salt.jpg",
+   "file_page": "https://commons.wikimedia.org/wiki/File:Russian_bread_and_salt.jpg",
+   "license": "CC0",
+   "author": "Olli Niemitalo",
+   "width": 3184,
+   "height": 2216,
+   "credit": "Photo of Korovai: Olli Niemitalo, CC0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -20726,21 +18176,6 @@
    "width": 3264,
    "height": 2448,
    "credit": "Photo of Kurnik (pirog): Off-shell, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1794677",
-   "dish_name": "Kutia",
-   "country": "Russia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Kutia in traditional ukrainian bowl 2023.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kutia_in_traditional_ukrainian_bowl_2023.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Віщун",
-   "width": 2400,
-   "height": 1600,
-   "credit": "Photo of Kutia: Віщун, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -20954,21 +18389,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q2304005",
-   "dish_name": "Uszka",
-   "country": "Russia",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Uszka-aasica.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Uszka-aasica.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "http://en.wikipedia.org/wiki/User:Vegalabs",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Uszka: http://en.wikipedia.org/wiki/User:Vegalabs, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q951361",
    "dish_name": "Vatrushka",
    "country": "Russia",
@@ -21002,7 +18422,7 @@
    "dish_id": "Q303956",
    "dish_name": "Zakuski",
    "country": "Russia",
-   "now_shows": "placeholder",
+   "now_shows": "variant",
    "priority": "medium",
    "commons_file": "Russian Celebration Zakuski.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Russian_Celebration_Zakuski.jpg",
@@ -21221,21 +18641,6 @@
    "width": 2670,
    "height": 3190,
    "credit": "Photo of Spatlo: EAT&ART TARO, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q7818558",
-   "dish_name": "Tomato bredie",
-   "country": "South Africa",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Chicken with tomato bredie (12567481243).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chicken_with_tomato_bredie_(12567481243).jpg",
-   "license": "CC BY 2.0",
-   "author": "Tibor Kelemen",
-   "width": 1000,
-   "height": 664,
-   "credit": "Photo of Tomato bredie: Tibor Kelemen, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -21824,21 +19229,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q716464",
-   "dish_name": "Pajeon",
-   "country": "South Korea",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pajeon.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pajeon.jpg",
-   "license": "CC0",
-   "author": "Brücke-Osteuropa",
-   "width": 3328,
-   "height": 1872,
-   "credit": "Photo of Pajeon: Brücke-Osteuropa, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q843252",
    "dish_name": "Saeu-jeot",
    "country": "South Korea",
@@ -21944,21 +19334,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q908311",
-   "dish_name": "Ssam",
-   "country": "South Korea",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Ssam.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Ssam.jpg",
-   "license": "CC BY-SA 2.0 kr",
-   "author": "국립국어원",
-   "width": 1020,
-   "height": 1500,
-   "credit": "Photo of Ssam: 국립국어원, CC BY-SA 2.0 kr, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q47089226",
    "dish_name": "Sukhoe",
    "country": "South Korea",
@@ -21971,21 +19346,6 @@
    "width": 3872,
    "height": 2592,
    "credit": "Photo of Sukhoe: egg (Hong, Yun Seon), CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1190475",
-   "dish_name": "Tteokbokki",
-   "country": "South Korea",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Korean.snacks-Tteokbokki-08.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg",
-   "license": "CC BY 2.0",
-   "author": "by jetalone (flickr)",
-   "width": 1280,
-   "height": 960,
-   "credit": "Photo of Tteokbokki: by jetalone (flickr), CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -22076,21 +19436,6 @@
    "width": 4109,
    "height": 3083,
    "credit": "Photo of Ajoblanco: Popo le Chien, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q4796278",
-   "dish_name": "Arroz a la cubana",
-   "country": "Spain",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Arroz a la cubana.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Arroz_a_la_cubana.jpg",
-   "license": "CC BY 2.0",
-   "author": "Jacob Sunol",
-   "width": 968,
-   "height": 768,
-   "credit": "Photo of Arroz a la cubana: Jacob Sunol, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -22259,21 +19604,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q20016",
-   "dish_name": "Fideuà",
-   "country": "Spain",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Fideua - xurde.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Fideua_-_xurde.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "Jorge Díaz from Madrid, Spain",
-   "width": 4054,
-   "height": 2657,
-   "credit": "Photo of Fideuà: Jorge Díaz from Madrid, Spain, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q950976",
    "dish_name": "Gachas",
    "country": "Spain",
@@ -22409,21 +19739,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1452513",
-   "dish_name": "Pincho",
-   "country": "Spain",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Pinchos bermeo 2.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Pinchos_bermeo_2.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Telle",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Pincho: Telle, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7367472",
    "dish_name": "Rosca",
    "country": "Spain",
@@ -22451,21 +19766,6 @@
    "width": 3008,
    "height": 2000,
    "credit": "Photo of Talo (food): Harrieta171 (assumed by Wikimedia Commons), CC BY 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q34715",
-   "dish_name": "Tarta de Santiago",
-   "country": "Spain",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Tarta de Santiago-2009.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Tarta_de_Santiago-2009.jpg",
-   "license": "CC BY 3.0",
-   "author": "Tamorlan",
-   "width": 3888,
-   "height": 2592,
-   "credit": "Photo of Tarta de Santiago: Tamorlan, CC BY 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -22589,21 +19889,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q252630",
-   "dish_name": "Gravlax",
-   "country": "Sweden",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Gravlax 2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Gravlax_2.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Tiia Monto",
-   "width": 3663,
-   "height": 2651,
-   "credit": "Photo of Gravlax: Tiia Monto, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1317898",
    "dish_name": "Ischoklad",
    "country": "Sweden",
@@ -22721,21 +20006,6 @@
    "width": 2304,
    "height": 1712,
    "credit": "Photo of Kroppkaka: Sendelbach ( talk ), CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q595744",
-   "dish_name": "Oatmeal ball",
-   "country": "Sweden",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Chokladbollar.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chokladbollar.jpg",
-   "license": "CC BY 2.5",
-   "author": "Stefan w~commonswiki (assumed by Wikimedia Commons)",
-   "width": 1000,
-   "height": 688,
-   "credit": "Photo of Oatmeal ball: Stefan w~commonswiki (assumed by Wikimedia Commons), CC BY 2.5, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -23114,21 +20384,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q681301",
-   "dish_name": "Papet Vaudois",
-   "country": "Switzerland",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Papet vaudois2.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Papet_vaudois2.jpg",
-   "license": "CC0",
-   "author": "Popo le Chien",
-   "width": 1936,
-   "height": 1936,
-   "credit": "Photo of Papet Vaudois: Popo le Chien, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q138992",
    "dish_name": "Rheintaler Ribelmais",
    "country": "Switzerland",
@@ -23192,7 +20447,7 @@
    "dish_id": "Q2595950",
    "dish_name": "Wähe",
    "country": "Switzerland",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Käsdönnala Rad.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:K%C3%A4sd%C3%B6nnala_Rad.jpg",
@@ -23261,21 +20516,6 @@
    "width": 1984,
    "height": 1703,
    "credit": "Photo of Cendol: Gunawan Kartapranata, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q564570",
-   "dish_name": "Chả lụa",
-   "country": "Thailand",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Chalua.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Chalua.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "stu_spivack",
-   "width": 2560,
-   "height": 1920,
-   "credit": "Photo of Chả lụa: stu_spivack, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -23939,21 +21179,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q893318",
-   "dish_name": "Borani",
-   "country": "Turkey",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Boranı.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Boran%C4%B1.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "Maderibeyza",
-   "width": 640,
-   "height": 480,
-   "credit": "Photo of Borani: Maderibeyza, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q20113734",
    "dish_name": "Ciğer kebabı",
    "country": "Turkey",
@@ -24014,21 +21239,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q3677884",
-   "dish_name": "Ezogelin soup",
-   "country": "Turkey",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Turkish soup Ezo Gelin.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Turkish_soup_Ezo_Gelin.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "E4024",
-   "width": 2560,
-   "height": 1920,
-   "credit": "Photo of Ezogelin soup: E4024, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q19723512",
    "dish_name": "Fava (Turkish dish)",
    "country": "Turkey",
@@ -24056,6 +21266,21 @@
    "width": 2560,
    "height": 1920,
    "credit": "Photo of Glasswort salad: E4024, CC BY-SA 4.0, via Wikimedia Commons",
+   "status": "approved_for_collection"
+  },
+  {
+   "dish_id": "Q1031787",
+   "dish_name": "Gözleme",
+   "country": "Turkey",
+   "now_shows": "placeholder",
+   "priority": "medium",
+   "commons_file": "Gözleme.JPG",
+   "file_page": "https://commons.wikimedia.org/wiki/File:G%C3%B6zleme.JPG",
+   "license": "CC BY-SA 3.0",
+   "author": "Maderibeyza",
+   "width": 3072,
+   "height": 2304,
+   "credit": "Photo of Gözleme: Maderibeyza, CC BY-SA 3.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -24464,21 +21689,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q1636488",
-   "dish_name": "Stovies",
-   "country": "United Kingdom",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Stovies.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Stovies.JPG",
-   "license": "Public domain",
-   "author": "JSL595",
-   "width": 2048,
-   "height": 1536,
-   "credit": "Photo of Stovies: JSL595, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q3081857",
    "dish_name": "Tatws Pum Munud",
    "country": "United Kingdom",
@@ -24539,36 +21749,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q16850213",
-   "dish_name": "Cactus fries",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cactus fries.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cactus_fries.jpg",
-   "license": "CC BY-SA 3.0",
-   "author": "phyxiusone",
-   "width": 620,
-   "height": 465,
-   "credit": "Photo of Cactus fries: phyxiusone, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5057827",
-   "dish_name": "Celery Victor",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Celery Victor (7033758499).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Celery_Victor_(7033758499).jpg",
-   "license": "CC BY 2.0",
-   "author": "Katje Sabin from Chicago, IL, USA",
-   "width": 750,
-   "height": 532,
-   "credit": "Photo of Celery Victor: Katje Sabin from Chicago, IL, USA, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q7570647",
    "dish_name": "Chicken mull",
    "country": "United States",
@@ -24611,36 +21791,6 @@
    "width": 640,
    "height": 480,
    "credit": "Photo of Danger dog: Perlow at en.wikipedia, Public domain, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q5261545",
-   "dish_name": "Derby pie",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Kentucky Chocolate walnut pie slice.JPG",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Kentucky_Chocolate_walnut_pie_slice.JPG",
-   "license": "CC BY-SA 3.0",
-   "author": "Markmark28",
-   "width": 3072,
-   "height": 2304,
-   "credit": "Photo of Derby pie: Markmark28, CC BY-SA 3.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q1297721",
-   "dish_name": "Eggs Sardou",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Eggs Sardou.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Eggs_Sardou.jpg",
-   "license": "CC BY 2.0",
-   "author": "Susan",
-   "width": 3072,
-   "height": 2304,
-   "credit": "Photo of Eggs Sardou: Susan, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -24749,21 +21899,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q122723474",
-   "dish_name": "Goose as food",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Weihnachtsgans 2H1A5069WI.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Weihnachtsgans_2H1A5069WI.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Kora27",
-   "width": 5088,
-   "height": 3172,
-   "credit": "Photo of Goose as food: Kora27, CC BY-SA 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q65089898",
    "dish_name": "Grandma pizza",
    "country": "United States",
@@ -24869,21 +22004,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q12408621",
-   "dish_name": "Lobster Newberg",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Lobster Newburg.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Lobster_Newburg.jpg",
-   "license": "CC0",
-   "author": "stu_spivack",
-   "width": 2752,
-   "height": 1922,
-   "credit": "Photo of Lobster Newberg: stu_spivack, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q1202221",
    "dish_name": "Lox",
    "country": "United States",
@@ -24911,21 +22031,6 @@
    "width": 1024,
    "height": 768,
    "credit": "Photo of Machacado con huevo: Limbo@MX C, CC BY-SA 2.5, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q137908295",
-   "dish_name": "Maryland crab soup",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Maryland Crab Soup.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Maryland_Crab_Soup.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "SoloporfeDLF",
-   "width": 1440,
-   "height": 1080,
-   "credit": "Photo of Maryland crab soup: SoloporfeDLF, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -24986,21 +22091,6 @@
    "width": 1280,
    "height": 960,
    "credit": "Photo of Natchitoches meat pie: Kimberly Vardeman, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q3301336",
-   "dish_name": "Negimaki",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Beef negimaki.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Beef_negimaki.jpg",
-   "license": "CC BY-SA 2.0",
-   "author": "stu_spivack",
-   "width": 2560,
-   "height": 1920,
-   "credit": "Photo of Negimaki: stu_spivack, CC BY-SA 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -25184,21 +22274,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q16916781",
-   "dish_name": "Shrimp Louie",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Shrimp-Louie-01.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Shrimp-Louie-01.jpg",
-   "license": "CC BY 2.0",
-   "author": "Neeta Lind",
-   "width": 2272,
-   "height": 1704,
-   "credit": "Photo of Shrimp Louie: Neeta Lind, CC BY 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q17110181",
    "dish_name": "Sloppy joe (New Jersey)",
    "country": "United States",
@@ -25256,21 +22331,6 @@
    "width": 3580,
    "height": 1440,
    "credit": "Photo of Sour Patch Kids: Evan-Amos, CC0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q25006844",
-   "dish_name": "Spaghetti sandwich",
-   "country": "United States",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Spaghetti sandwich.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Spaghetti_sandwich.jpg",
-   "license": "CC BY 2.0",
-   "author": "Daniel Zemans",
-   "width": 3648,
-   "height": 2736,
-   "credit": "Photo of Spaghetti sandwich: Daniel Zemans, CC BY 2.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -25754,21 +22814,6 @@
    "status": "approved_for_collection"
   },
   {
-   "dish_id": "Q5034353",
-   "dish_name": "Cao lầu",
-   "country": "Vietnam",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Cao lầu Hội An (2024).jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg",
-   "license": "CC BY 4.0",
-   "author": "Chainwit.",
-   "width": 4030,
-   "height": 3023,
-   "credit": "Photo of Cao lầu: Chainwit., CC BY 4.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
    "dish_id": "Q16480872",
    "dish_name": "Caramelized pork and eggs",
    "country": "Vietnam",
@@ -25946,21 +22991,6 @@
    "width": 1024,
    "height": 768,
    "credit": "Photo of Fun guo: stuart_spivack of Flickr, CC BY-SA 2.0, via Wikimedia Commons",
-   "status": "approved_for_collection"
-  },
-  {
-   "dish_id": "Q27909648",
-   "dish_name": "Hủ tiếu",
-   "country": "Vietnam",
-   "now_shows": "placeholder",
-   "priority": "medium",
-   "commons_file": "Hủ tiếu.jpg",
-   "file_page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu.jpg",
-   "license": "CC BY-SA 4.0",
-   "author": "Baoothersks",
-   "width": 4128,
-   "height": 2322,
-   "credit": "Photo of Hủ tiếu: Baoothersks, CC BY-SA 4.0, via Wikimedia Commons",
    "status": "approved_for_collection"
   },
   {
@@ -26512,7 +23542,7 @@
    "dish_id": "Q356690",
    "dish_name": "Tripes à la mode de Caen",
    "country": "France",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Tripe à la mode de Caen 2.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Tripe_%C3%A0_la_mode_de_Caen_2.jpg",
@@ -26695,7 +23725,7 @@
    "dish_id": "Q7171328",
    "dish_name": "Pesarattu",
    "country": "India",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Pesarattu.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Pesarattu.jpg",
@@ -27202,7 +24232,7 @@
    "dish_id": "Q2138334",
    "dish_name": "Ikizukuri",
    "country": "Japan",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Ikizukuri.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Ikizukuri.jpg",
@@ -27230,7 +24260,7 @@
    "dish_id": "Q905204",
    "dish_name": "Kakigōri",
    "country": "Japan",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "medium",
    "commons_file": "Macha kakigori snow cone.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Macha_kakigori_snow_cone.jpg",
@@ -27244,7 +24274,7 @@
    "dish_id": "Q2718618",
    "dish_name": "Kamameshi",
    "country": "Japan",
-   "now_shows": "placeholder",
+   "now_shows": "family",
    "priority": "high",
    "commons_file": "Kamameshi.JPG",
    "file_page": "https://commons.wikimedia.org/wiki/File:Kamameshi.JPG",
@@ -27721,7 +24751,7 @@
    "dish_name": "Broa de Avintes",
    "country": "Portugal",
    "now_shows": "placeholder",
-   "priority": "high",
+   "priority": "medium",
    "commons_file": "Broa-avintes.jpg",
    "file_page": "https://commons.wikimedia.org/wiki/File:Broa-avintes.jpg",
    "license": "CC BY-SA 3.0",

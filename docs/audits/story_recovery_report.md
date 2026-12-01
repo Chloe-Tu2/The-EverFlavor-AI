@@ -1,4 +1,4 @@
-# Story recovery (Q2, 2026-11-25)
+# Story recovery (Q2, 2026-11-30)
 
 26 countries have no dish story (no sentence from a History, Origin, Culture or similar section). For 1 of them a dish already carries sourced material that could become one: a history sentence in its own Wikipedia intro, or Wikidata facts (inception, inventor, named after, heritage). From `scripts/knowledge/story_recovery.py`. **Audit only:** nothing is written as a story; the full queue is `data/knowledge/quality/story_recovery_queue.json`.
 

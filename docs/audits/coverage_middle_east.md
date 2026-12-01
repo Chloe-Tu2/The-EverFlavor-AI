@@ -1,4 +1,4 @@
-# Coverage: the Middle East and North Africa (2026-11-25)
+# Coverage: the Middle East and North Africa (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -8,7 +8,7 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Turkey | high | 85 | 24 | 28 | 57 | 458 | 31 | 73% |
+| Turkey | high | 85 | 24 | 32 | 65 | 458 | 31 | 73% |
 
 ## Arabian Peninsula
 
@@ -27,16 +27,16 @@ Back to [world coverage](coverage_world.md).
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Georgia | medium | 22 | 3 | 8 | 15 | 0 | 4 | 85% |
-| Armenia | medium | 18 | 5 | 7 | 10 | 3 | 2 | 90% |
-| Azerbaijan | low | 12 | 1 | 6 | 6 | 2 | 1 | 92% |
+| Armenia | medium | 18 | 5 | 8 | 12 | 3 | 2 | 90% |
+| Azerbaijan | low | 12 | 1 | 6 | 8 | 2 | 1 | 92% |
 
 ## Levant
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Lebanon | medium | 31 | 19 | 18 | 21 | 596 | 0 | 100% |
-| Palestine | medium | 19 | 1 | 10 | 11 | 51 | 0 | 100% |
-| Israel | medium | 16 | 3 | 8 | 9 | 0 | 3 | 84% |
+| Lebanon | medium | 31 | 19 | 20 | 24 | 596 | 0 | 100% |
+| Palestine | medium | 19 | 1 | 11 | 12 | 51 | 0 | 100% |
+| Israel | medium | 16 | 3 | 9 | 10 | 0 | 3 | 84% |
 | Syria | low | 12 | 4 | 5 | 6 | 5 | 1 | 92% |
 | Jordan | low | 3 | 1 | 0 | 0 | 0 | 1 | 75% |
 
@@ -44,24 +44,24 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Iraq | medium | 15 | 3 | 8 | 10 | 66 | 2 | 88% |
+| Iraq | medium | 15 | 3 | 8 | 11 | 66 | 2 | 88% |
 
 ## North Africa
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Egypt | medium | 26 | 17 | 13 | 14 | 205 | 2 | 93% |
-| Algeria | medium | 23 | 2 | 6 | 9 | 11 | 1 | 96% |
-| Morocco | medium | 22 | 9 | 12 | 14 | 1,592 | 0 | 100% |
-| Tunisia | low | 8 | 2 | 4 | 4 | 7 | 1 | 89% |
-| Libya | low | 4 | 0 | 2 | 2 | 17 | 0 | 100% |
-| Sudan | low | 3 | 1 | 4 | 4 | 12 | 0 | 100% |
+| Egypt | medium | 26 | 17 | 14 | 16 | 205 | 2 | 93% |
+| Algeria | medium | 23 | 2 | 7 | 13 | 11 | 1 | 96% |
+| Morocco | medium | 22 | 9 | 13 | 19 | 1,592 | 0 | 100% |
+| Tunisia | low | 8 | 2 | 5 | 5 | 7 | 1 | 89% |
+| Libya | low | 4 | 0 | 3 | 3 | 17 | 0 | 100% |
+| Sudan | low | 3 | 1 | 5 | 5 | 12 | 0 | 100% |
 
 ## Persian Region
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Iran | medium | 32 | 11 | 20 | 25 | 432 | 26 | 55% |
+| Iran | medium | 32 | 11 | 21 | 26 | 432 | 26 | 55% |
 
 ## Countries with the most to add
 

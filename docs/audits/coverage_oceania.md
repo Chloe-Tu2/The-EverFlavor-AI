@@ -1,4 +1,4 @@
-# Coverage: Oceania (2026-11-25)
+# Coverage: Oceania (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -8,7 +8,7 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Australia | high | 60 | 40 | 30 | 48 | 2,758 | 4 | 94% |
+| Australia | high | 60 | 40 | 30 | 49 | 2,758 | 4 | 94% |
 | New Zealand | low | 13 | 7 | 6 | 7 | 384 | 1 | 93% |
 
 ## Melanesia

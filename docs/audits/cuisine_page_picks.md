@@ -1,4 +1,4 @@
-# Cuisine page pick sheets (2026-11-25)
+# Cuisine page pick sheets (2026-11-30)
 
 For the 27 UN members without a dish that have a cuisine page: 447 dish or food articles the page links, none kept by the fetch. From `scripts/knowledge/cuisine_page_picks.py`. **Audit only:** a person writes a verdict (add, skip) in `data/knowledge/review/cuisine_page_picks.csv`; nothing is added until then (campaign G, and F for Southern Africa).
 

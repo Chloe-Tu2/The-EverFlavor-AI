@@ -1,4 +1,4 @@
-# Coverage: the Americas and the Caribbean (2026-11-25)
+# Coverage: the Americas and the Caribbean (2026-11-30)
 
 Back to [world coverage](coverage_world.md).
 
@@ -8,8 +8,8 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Jamaica | high | 51 | 40 | 32 | 47 | 402 | 1 | 98% |
-| Cuba | medium | 23 | 14 | 9 | 12 | 397 | 0 | 100% |
+| Jamaica | high | 51 | 40 | 33 | 49 | 402 | 1 | 98% |
+| Cuba | medium | 23 | 14 | 12 | 15 | 397 | 0 | 100% |
 | Puerto Rico | low | 9 | 5 | 4 | 4 | 71 | 0 | 100% |
 | Trinidad and Tobago | low | 8 | 6 | 4 | 7 | 0 | 0 | 100% |
 | Haiti | low | 6 | 2 | 2 | 3 | 0 | 0 | 100% |
@@ -32,9 +32,9 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Mexico | high | 131 | 97 | 46 | 82 | 11,490 | 15 | 90% |
+| Mexico | high | 131 | 97 | 48 | 90 | 11,490 | 15 | 90% |
 | Nicaragua | low | 8 | 1 | 2 | 2 | 0 | 0 | 100% |
-| Guatemala | low | 7 | 4 | 3 | 4 | 24 | 0 | 100% |
+| Guatemala | low | 7 | 4 | 3 | 5 | 24 | 0 | 100% |
 | El Salvador | low | 4 | 2 | 3 | 3 | 0 | 0 | 100% |
 | Costa Rica | low | 3 | 2 | 0 | 0 | 43 | 0 | 100% |
 | Honduras | low | 2 | 0 | 1 | 1 | 10 | 0 | 100% |
@@ -45,16 +45,16 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Brazil | high | 59 | 20 | 22 | 39 | 311 | 6 | 91% |
-| Chile | medium | 29 | 5 | 15 | 22 | 71 | 4 | 88% |
-| Peru | medium | 24 | 10 | 11 | 14 | 98 | 11 | 69% |
-| Colombia | medium | 21 | 8 | 10 | 15 | 70 | 2 | 91% |
+| Brazil | high | 59 | 20 | 23 | 40 | 311 | 6 | 91% |
+| Chile | medium | 29 | 5 | 17 | 25 | 71 | 4 | 88% |
+| Peru | medium | 24 | 10 | 12 | 15 | 98 | 11 | 69% |
+| Colombia | medium | 21 | 8 | 11 | 18 | 70 | 2 | 91% |
 | Argentina | low | 13 | 7 | 8 | 8 | 108 | 10 | 56% |
 | Venezuela | low | 11 | 6 | 4 | 6 | 42 | 1 | 92% |
-| Paraguay | low | 9 | 1 | 6 | 7 | 0 | 1 | 90% |
+| Paraguay | low | 9 | 1 | 6 | 9 | 0 | 1 | 90% |
 | Ecuador | low | 7 | 2 | 3 | 3 | 35 | 0 | 100% |
 | Uruguay | low | 7 | 3 | 6 | 6 | 7 | 0 | 100% |
-| Bolivia | low | 4 | 1 | 4 | 4 | 0 | 0 | 100% |
+| Bolivia | low | 4 | 1 | 5 | 5 | 0 | 0 | 100% |
 | Guyana | low | 3 | 2 | 0 | 0 | 0 | 0 | 100% |
 | Suriname | low | 2 | 1 | 0 | 0 | 0 | 0 | 100% |
 
@@ -62,8 +62,8 @@ Back to [world coverage](coverage_world.md).
 
 | Country | Coverage | Dishes | With recipes | Families | Variants | Recipes | Missing | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| United States | high | 395 | 334 | 112 | 297 | 131,095 | 153 | 72% |
-| Canada | high | 92 | 74 | 49 | 72 | 4,577 | 20 | 82% |
+| United States | high | 395 | 334 | 113 | 314 | 131,095 | 153 | 72% |
+| Canada | high | 92 | 74 | 53 | 79 | 4,577 | 20 | 82% |
 
 ## Not in the place tree yet
 

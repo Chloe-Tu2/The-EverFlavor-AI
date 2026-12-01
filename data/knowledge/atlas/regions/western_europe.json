@@ -35,13 +35,13 @@
  ],
  "dish_families": [
   "potato dish",
-  "cookie",
   "pastry",
+  "cookie",
+  "condiment",
   "sauce",
   "stew",
   "cow's-milk cheese",
-  "French cheese",
-  "soup"
+  "French cheese"
  ],
  "indigenous_traditions": [],
  "related_regions": [
@@ -68,6 +68,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

@@ -1,12 +1,12 @@
 {
  "about": "Every recipe as a Food Graph node and the one edge it gets (FoodGraph.add_recipes). Built by scripts/knowledge/recipe_graph.py; counts only, no recipe text.",
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "recipes": 291755,
  "recipe_nodes": 291755,
  "by_relation": {
   "recipe_from": 162994,
-  "recipe_of": 74031,
-  "none": 50414,
+  "recipe_of": 74032,
+  "none": 50413,
   "named_for": 4316
  },
  "by_source": {
@@ -18,8 +18,8 @@
   },
   "foodcom": {
    "recipe_from": 118815,
-   "recipe_of": 53716,
-   "none": 42487,
+   "recipe_of": 53717,
+   "none": 42486,
    "named_for": 3006
   },
   "huggingface": {
@@ -151,6 +151,6 @@
   "Andorra": 1
  },
  "no_edge_by_country": {
-  "(no country)": 50414
+  "(no country)": 50413
  }
 }

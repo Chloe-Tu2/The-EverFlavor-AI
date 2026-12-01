@@ -32,23 +32,23 @@
  "food_and_drink_count": 238,
  "story_count": 315,
  "representative_dishes": [
+  "Curry",
+  "Kuih",
   "Appam",
   "Nasi goreng",
   "Tempeh",
   "Bibingka",
   "Embutido (Filipino cuisine)",
-  "Mechado",
-  "Green papaya salad",
-  "Massaman curry"
+  "Mechado"
  ],
  "dish_families": [
   "soup",
   "rice dish",
+  "salad",
   "fish dish",
   "pork dish",
-  "salad",
-  "bánh",
   "jajan pasar",
+  "bánh",
   "chicken dish"
  ],
  "indigenous_traditions": [],
@@ -73,6 +73,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }

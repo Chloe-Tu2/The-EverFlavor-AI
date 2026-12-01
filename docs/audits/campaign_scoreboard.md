@@ -2,11 +2,11 @@
 
 Where every campaign stands, in the planner's order: the number now, the next target, the gap and what blocks it. From `scripts/knowledge/atlas_health.py`; targets for E, F and B are Claude's working targets, not release gates. **Audit only.**
 
-**Debt first.** Debt per country did not fall since the last snapshot (3.15 -> 3.15), so the charter's rule applies: reduce the debt (Q1, Q2, Walter, Q4) before further expansion, so Q1 comes first.
+Debt per country fell since the last snapshot; expansion and debt work can both go ahead.
 
-**Debt velocity** since 68211cb+work (2026-11-30): atlas debt 538 -> 538 (+0); no culinary region 116 -> 116 (+0); no story 26 -> 26 (+0); no family 17 -> 17 (+0); one dish only 28 -> 28 (+0); no photo 45 -> 45 (+0); weak Walter 3 -> 3 (+0).
+**Debt velocity** since a7a7976+work (2026-11-30): atlas debt 538 -> 530 (-8); no culinary region 116 -> 116 (+0); no story 26 -> 26 (+0); no family 17 -> 14 (-3); one dish only 28 -> 28 (+0); no photo 45 -> 43 (-2); weak Walter 3 -> 3 (+0).
 
-**Debt reduction efficiency:** no new dishes; +0 debt points removed (+0.00 per country)
+**Debt reduction efficiency:** no new dishes; +8 debt points removed (-0.05 per country)
 
 | Campaign | Now | Next target | Gap | Blocked by |
 |---|---:|---:|---:|---:|
@@ -15,12 +15,12 @@ Where every campaign stands, in the planner's order: the number now, the next ta
 | C. Oceania 35% | 35.2% | 35% | met | none |
 | Q2b. New story sources | 26 countries without a story | 0 | 26 | a new free story source (Q2a, the existing sources, is largely exhausted) |
 | Walter debt | 3 weak countries; average 3.75 of 5 | 0 weak | 3 | none |
-| Q4. Family recovery | 17 countries without a family | 0 | 17 | none |
-| Q3. Image completion | 45 countries without a photo | 0 | 45 | a person approves every photo |
+| Q4. Family recovery | 14 countries without a family | 0 | 14 | none |
+| Q3. Image completion | 43 countries without a photo | 0 | 43 | a person approves every photo |
 | G. Manual country research | 30 UN members without a dish | 0 | 30 members | a person or a new approved source (A's automatic routes are exhausted) |
 | E. Western Asia | 75.3% | 80% | 4.7 points | none |
 | B. Caribbean | 57.8% | 60% | 2.2 points | none |
-| D. Africa 50% (complete, maintenance) | 54.5% | 50% | met | none; keep above 50% |
+| D. Africa 50% (complete, maintenance) | 54.8% | 50% | met | none; keep above 50% |
 
 ## Campaign health
 
@@ -55,9 +55,9 @@ A campaign is complete only when every condition holds (med27-coder, 2026-11-25)
 | C. Oceania 35% | no Oceania country among the 10 highest-debt countries | Samoa, Marshall Islands | no |
 | Walter debt | no country under 3 of 5 | 3 | no |
 | Q2b. New story sources | no country without a story | 26 | no |
-| Q4. Family recovery | no country without a family | 17 | no |
+| Q4. Family recovery | no country without a family | 14 | no |
 | G. Manual country research | every UN member has a dish | 163 of 193 | no |
-| Q3. Image completion | no country without a photo | 45 | no |
+| Q3. Image completion | no country without a photo | 43 | no |
 | E. Western Asia | coverage at least 80% | 75.3% | no |
 | B. Caribbean | coverage at least 60% | 57.8% | no |
-| D. Africa 50% | coverage stays at least 50% | 54.5% | yes |
+| D. Africa 50% | coverage stays at least 50% | 54.8% | yes |

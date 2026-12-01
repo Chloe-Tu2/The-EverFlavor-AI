@@ -1,50 +1,50 @@
 {
  "by": "scripts/knowledge/country_scores.py",
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "rule": "(proposed by Claude on med27-coder's KPIs, 2026-11-23; needs_human_review item 28):\n- coverage: the country has at least one dish (yes or no).\n- representation (0-100): the average of depth (dishes / 3, at most 1), the share of dishes in a family, the share\n  with a story, and the share with a culinary region (only where the place tree has its culinary regions).\n- enrichment (0-100): the average of the shares of dishes with a Wikidata origin, a known variant, a related dish\n  (a next dish to try) and two or more of Walter's lines.\n- weak representation: covered, but fewer than three dishes or a representation score under 50.",
  "summary": {
   "countries": 200,
   "covered": 165,
   "with three dishes or more": 130,
-  "weak representation": 37,
-  "representation (average of covered countries)": 67.1,
-  "enrichment (average of covered countries)": 57.7
+  "weak representation": 35,
+  "representation (average of covered countries)": 69.3,
+  "enrichment (average of covered countries)": 58.8
  },
  "continents": {
   "Africa": {
    "countries": 57,
    "covered": 40,
-   "weak": 17,
-   "representation": 55.9,
-   "enrichment": 54.9
+   "weak": 15,
+   "representation": 58.3,
+   "enrichment": 56.6
   },
   "Americas": {
    "countries": 39,
    "covered": 35,
    "weak": 11,
-   "representation": 64.9,
-   "enrichment": 56.4
+   "representation": 67.2,
+   "enrichment": 56.8
   },
   "Asia": {
    "countries": 51,
    "covered": 45,
    "weak": 4,
-   "representation": 74.1,
-   "enrichment": 58.5
+   "representation": 76.3,
+   "enrichment": 59.5
   },
   "Europe": {
    "countries": 41,
    "covered": 39,
    "weak": 2,
-   "representation": 73.7,
-   "enrichment": 62.1
+   "representation": 76.2,
+   "enrichment": 63.5
   },
   "Oceania": {
    "countries": 12,
    "covered": 6,
    "weak": 3,
-   "representation": 58.1,
-   "enrichment": 48.4
+   "representation": 58.3,
+   "enrichment": 48.5
   }
  },
  "targets": {
@@ -94,7 +94,6 @@
    "Bosnia and Herzegovina",
    "Cape Verde",
    "Central African Republic",
-   "Chad",
    "Congo",
    "Curaçao",
    "Democratic Republic of the Congo",
@@ -116,7 +115,6 @@
    "Sierra Leone",
    "South Sudan",
    "Suriname",
-   "Tanzania",
    "The Bahamas",
    "The Gambia",
    "Tonga",
@@ -133,18 +131,18 @@
    "counted": true,
    "dishes": 10,
    "covered": true,
-   "representation": 73.3,
-   "enrichment": 62.5,
+   "representation": 76.7,
+   "enrichment": 65.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.8,
+    "families": 0.9,
     "stories": 0.4
    },
    "enrichment_parts": {
     "origins": 0.9,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.6
+    "walter": 0.7
    },
    "weak": false
   },
@@ -155,18 +153,18 @@
    "counted": true,
    "dishes": 5,
    "covered": true,
-   "representation": 60.0,
-   "enrichment": 45.0,
+   "representation": 66.7,
+   "enrichment": 50.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.4,
+    "families": 0.6,
     "stories": 0.4
    },
    "enrichment_parts": {
     "origins": 0.6,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.2
+    "walter": 0.4
    },
    "weak": false
   },
@@ -177,18 +175,18 @@
    "counted": true,
    "dishes": 23,
    "covered": true,
-   "representation": 59.4,
-   "enrichment": 51.1,
+   "representation": 65.2,
+   "enrichment": 55.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.391,
+    "families": 0.565,
     "stories": 0.391
    },
    "enrichment_parts": {
     "origins": 0.652,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.391
+    "walter": 0.565
    },
    "weak": false
   },
@@ -309,11 +307,11 @@
    "counted": true,
    "dishes": 13,
    "covered": true,
-   "representation": 76.9,
+   "representation": 79.5,
    "enrichment": 57.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.692,
+    "families": 0.769,
     "stories": 0.615
    },
    "enrichment_parts": {
@@ -331,18 +329,18 @@
    "counted": true,
    "dishes": 18,
    "covered": true,
-   "representation": 70.4,
-   "enrichment": 59.7,
+   "representation": 74.1,
+   "enrichment": 61.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.611,
+    "families": 0.722,
     "stories": 0.5
    },
    "enrichment_parts": {
     "origins": 0.722,
     "variants": 0.111,
     "related": 1.0,
-    "walter": 0.556
+    "walter": 0.611
    },
    "weak": false
   },
@@ -375,18 +373,18 @@
    "counted": true,
    "dishes": 60,
    "covered": true,
-   "representation": 83.3,
-   "enrichment": 62.1,
+   "representation": 84.4,
+   "enrichment": 62.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.783,
+    "families": 0.817,
     "stories": 0.717
    },
    "enrichment_parts": {
     "origins": 0.733,
     "variants": 0.05,
     "related": 1.0,
-    "walter": 0.7
+    "walter": 0.717
    },
    "weak": false
   },
@@ -397,11 +395,11 @@
    "counted": true,
    "dishes": 23,
    "covered": true,
-   "representation": 91.3,
+   "representation": 92.8,
    "enrichment": 73.9,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.957,
+    "families": 1.0,
     "stories": 0.783
    },
    "enrichment_parts": {
@@ -419,18 +417,18 @@
    "counted": true,
    "dishes": 12,
    "covered": true,
-   "representation": 61.1,
-   "enrichment": 56.2,
+   "representation": 66.7,
+   "enrichment": 60.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.5,
+    "families": 0.667,
     "stories": 0.333
    },
    "enrichment_parts": {
     "origins": 0.75,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.5
+    "walter": 0.667
    },
    "weak": false
   },
@@ -463,18 +461,18 @@
    "counted": true,
    "dishes": 13,
    "covered": true,
-   "representation": 64.1,
-   "enrichment": 48.1,
+   "representation": 74.4,
+   "enrichment": 50.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.462,
+    "families": 0.769,
     "stories": 0.462
    },
    "enrichment_parts": {
     "origins": 0.462,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.462
+    "walter": 0.538
    },
    "weak": false
   },
@@ -507,18 +505,18 @@
    "counted": true,
    "dishes": 7,
    "covered": true,
-   "representation": 71.4,
-   "enrichment": 67.9,
+   "representation": 76.2,
+   "enrichment": 71.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.714,
+    "families": 0.857,
     "stories": 0.429
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.714
+    "walter": 0.857
    },
    "weak": false
   },
@@ -727,11 +725,11 @@
    "counted": true,
    "dishes": 59,
    "covered": true,
-   "representation": 74.0,
+   "representation": 74.6,
    "enrichment": 57.2,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.729,
+    "families": 0.746,
     "stories": 0.492
    },
    "enrichment_parts": {
@@ -793,18 +791,18 @@
    "counted": true,
    "dishes": 4,
    "covered": true,
-   "representation": 50.0,
-   "enrichment": 56.2,
+   "representation": 58.3,
+   "enrichment": 62.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.25,
+    "families": 0.5,
     "stories": 0.25
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.25
+    "walter": 0.5
    },
    "weak": false
   },
@@ -881,18 +879,18 @@
    "counted": true,
    "dishes": 16,
    "covered": true,
-   "representation": 64.6,
-   "enrichment": 54.7,
+   "representation": 70.8,
+   "enrichment": 59.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.625,
+    "families": 0.812,
     "stories": 0.312
    },
    "enrichment_parts": {
     "origins": 0.688,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.5
+    "walter": 0.688
    },
    "weak": false
   },
@@ -903,18 +901,18 @@
    "counted": true,
    "dishes": 8,
    "covered": true,
-   "representation": 50.0,
-   "enrichment": 46.9,
+   "representation": 54.2,
+   "enrichment": 50.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.125,
+    "families": 0.25,
     "stories": 0.375
    },
    "enrichment_parts": {
     "origins": 0.75,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.125
+    "walter": 0.25
    },
    "weak": false
   },
@@ -925,11 +923,11 @@
    "counted": true,
    "dishes": 92,
    "covered": true,
-   "representation": 68.2,
-   "enrichment": 62.0,
+   "representation": 70.1,
+   "enrichment": 63.6,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.783,
+    "families": 0.859,
     "stories": 0.663,
     "regions": 0.283
    },
@@ -937,7 +935,7 @@
     "origins": 0.696,
     "variants": 0.152,
     "related": 1.0,
-    "walter": 0.63
+    "walter": 0.696
    },
    "weak": false
   },
@@ -1036,20 +1034,20 @@
    "counted": true,
    "dishes": 3,
    "covered": true,
-   "representation": 44.4,
-   "enrichment": 58.3,
+   "representation": 55.6,
+   "enrichment": 66.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.333,
+    "families": 0.667,
     "stories": 0.0
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.333
+    "walter": 0.667
    },
-   "weak": true
+   "weak": false
   },
   {
    "country": "Chile",
@@ -1058,18 +1056,18 @@
    "counted": true,
    "dishes": 29,
    "covered": true,
-   "representation": 73.6,
-   "enrichment": 62.9,
+   "representation": 75.9,
+   "enrichment": 63.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.862,
+    "families": 0.931,
     "stories": 0.345
    },
    "enrichment_parts": {
     "origins": 0.897,
     "variants": 0.034,
     "related": 1.0,
-    "walter": 0.586
+    "walter": 0.621
    },
    "weak": false
   },
@@ -1080,11 +1078,11 @@
    "counted": true,
    "dishes": 216,
    "covered": true,
-   "representation": 77.0,
-   "enrichment": 62.3,
+   "representation": 78.6,
+   "enrichment": 63.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.769,
+    "families": 0.833,
     "stories": 0.644,
     "regions": 0.667
    },
@@ -1092,7 +1090,7 @@
     "origins": 0.824,
     "variants": 0.134,
     "related": 1.0,
-    "walter": 0.532
+    "walter": 0.56
    },
    "weak": false
   },
@@ -1147,18 +1145,18 @@
    "counted": true,
    "dishes": 21,
    "covered": true,
-   "representation": 77.8,
-   "enrichment": 60.7,
+   "representation": 81.0,
+   "enrichment": 63.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.81,
+    "families": 0.905,
     "stories": 0.524
    },
    "enrichment_parts": {
     "origins": 0.81,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.619
+    "walter": 0.714
    },
    "weak": false
   },
@@ -1235,11 +1233,11 @@
    "counted": true,
    "dishes": 3,
    "covered": true,
-   "representation": 55.6,
+   "representation": 66.7,
    "enrichment": 58.3,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.0,
+    "families": 0.333,
     "stories": 0.667
    },
    "enrichment_parts": {
@@ -1257,11 +1255,11 @@
    "counted": true,
    "dishes": 18,
    "covered": true,
-   "representation": 63.0,
+   "representation": 66.7,
    "enrichment": 50.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.5,
+    "families": 0.611,
     "stories": 0.389
    },
    "enrichment_parts": {
@@ -1279,18 +1277,18 @@
    "counted": true,
    "dishes": 23,
    "covered": true,
-   "representation": 78.3,
-   "enrichment": 56.5,
+   "representation": 82.6,
+   "enrichment": 58.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.696,
+    "families": 0.826,
     "stories": 0.652
    },
    "enrichment_parts": {
     "origins": 0.739,
     "variants": 0.087,
     "related": 1.0,
-    "walter": 0.435
+    "walter": 0.522
    },
    "weak": false
   },
@@ -1323,18 +1321,18 @@
    "counted": true,
    "dishes": 11,
    "covered": true,
-   "representation": 69.7,
-   "enrichment": 56.8,
+   "representation": 72.7,
+   "enrichment": 59.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.727,
+    "families": 0.818,
     "stories": 0.364
    },
    "enrichment_parts": {
     "origins": 0.818,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.455
+    "walter": 0.545
    },
    "weak": false
   },
@@ -1389,18 +1387,18 @@
    "counted": true,
    "dishes": 23,
    "covered": true,
-   "representation": 78.3,
-   "enrichment": 64.1,
+   "representation": 82.6,
+   "enrichment": 67.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.783,
+    "families": 0.913,
     "stories": 0.565
    },
    "enrichment_parts": {
     "origins": 0.696,
     "variants": 0.174,
     "related": 1.0,
-    "walter": 0.696
+    "walter": 0.826
    },
    "weak": false
   },
@@ -1499,18 +1497,18 @@
    "counted": true,
    "dishes": 26,
    "covered": true,
-   "representation": 76.9,
-   "enrichment": 55.8,
+   "representation": 80.8,
+   "enrichment": 57.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.577,
+    "families": 0.692,
     "stories": 0.731
    },
    "enrichment_parts": {
     "origins": 0.731,
     "variants": 0.038,
     "related": 1.0,
-    "walter": 0.462
+    "walter": 0.538
    },
    "weak": false
   },
@@ -1741,18 +1739,18 @@
    "counted": true,
    "dishes": 31,
    "covered": true,
-   "representation": 74.2,
-   "enrichment": 55.6,
+   "representation": 82.8,
+   "enrichment": 62.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.613,
+    "families": 0.871,
     "stories": 0.613
    },
    "enrichment_parts": {
     "origins": 0.677,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.548
+    "walter": 0.806
    },
    "weak": false
   },
@@ -1763,18 +1761,18 @@
    "counted": true,
    "dishes": 138,
    "covered": true,
-   "representation": 82.4,
-   "enrichment": 68.7,
+   "representation": 84.1,
+   "enrichment": 69.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.783,
+    "families": 0.833,
     "stories": 0.688
    },
    "enrichment_parts": {
     "origins": 0.935,
     "variants": 0.116,
     "related": 1.0,
-    "walter": 0.696
+    "walter": 0.725
    },
    "weak": false
   },
@@ -1895,18 +1893,18 @@
    "counted": true,
    "dishes": 110,
    "covered": true,
-   "representation": 79.7,
-   "enrichment": 63.0,
+   "representation": 81.2,
+   "enrichment": 63.2,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.791,
+    "families": 0.836,
     "stories": 0.6
    },
    "enrichment_parts": {
     "origins": 0.7,
     "variants": 0.109,
     "related": 1.0,
-    "walter": 0.709
+    "walter": 0.718
    },
    "weak": false
   },
@@ -1917,18 +1915,18 @@
    "counted": true,
    "dishes": 9,
    "covered": true,
-   "representation": 55.6,
-   "enrichment": 58.3,
+   "representation": 63.0,
+   "enrichment": 63.9,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.444,
+    "families": 0.667,
     "stories": 0.222
    },
    "enrichment_parts": {
     "origins": 0.889,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.444
+    "walter": 0.667
    },
    "weak": false
   },
@@ -1961,18 +1959,18 @@
    "counted": true,
    "dishes": 90,
    "covered": true,
-   "representation": 74.1,
-   "enrichment": 63.6,
+   "representation": 77.8,
+   "enrichment": 65.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.733,
+    "families": 0.844,
     "stories": 0.489
    },
    "enrichment_parts": {
     "origins": 0.733,
     "variants": 0.133,
     "related": 1.0,
-    "walter": 0.678
+    "walter": 0.767
    },
    "weak": false
   },
@@ -2269,18 +2267,18 @@
    "counted": true,
    "dishes": 45,
    "covered": true,
-   "representation": 80.0,
-   "enrichment": 67.8,
+   "representation": 80.7,
+   "enrichment": 68.3,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.822,
+    "families": 0.844,
     "stories": 0.578
    },
    "enrichment_parts": {
     "origins": 0.911,
     "variants": 0.044,
     "related": 1.0,
-    "walter": 0.756
+    "walter": 0.778
    },
    "weak": false
   },
@@ -2291,18 +2289,18 @@
    "counted": true,
    "dishes": 7,
    "covered": true,
-   "representation": 81.0,
-   "enrichment": 60.7,
+   "representation": 85.7,
+   "enrichment": 64.3,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.714,
+    "families": 0.857,
     "stories": 0.714
    },
    "enrichment_parts": {
     "origins": 0.857,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.571
+    "walter": 0.714
    },
    "weak": false
   },
@@ -2313,18 +2311,18 @@
    "counted": true,
    "dishes": 117,
    "covered": true,
-   "representation": 80.9,
-   "enrichment": 62.8,
+   "representation": 83.5,
+   "enrichment": 63.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.752,
+    "families": 0.829,
     "stories": 0.675
    },
    "enrichment_parts": {
     "origins": 0.778,
     "variants": 0.111,
     "related": 1.0,
-    "walter": 0.624
+    "walter": 0.658
    },
    "weak": false
   },
@@ -2335,18 +2333,18 @@
    "counted": true,
    "dishes": 265,
    "covered": true,
-   "representation": 78.1,
-   "enrichment": 62.7,
+   "representation": 78.7,
+   "enrichment": 63.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.777,
+    "families": 0.796,
     "stories": 0.566
    },
    "enrichment_parts": {
     "origins": 0.921,
     "variants": 0.042,
     "related": 1.0,
-    "walter": 0.547
+    "walter": 0.562
    },
    "weak": false
   },
@@ -2357,18 +2355,18 @@
    "counted": true,
    "dishes": 32,
    "covered": true,
-   "representation": 77.1,
-   "enrichment": 67.2,
+   "representation": 79.2,
+   "enrichment": 68.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.719,
+    "families": 0.781,
     "stories": 0.594
    },
    "enrichment_parts": {
     "origins": 0.938,
     "variants": 0.062,
     "related": 1.0,
-    "walter": 0.688
+    "walter": 0.719
    },
    "weak": false
   },
@@ -2379,18 +2377,18 @@
    "counted": true,
    "dishes": 15,
    "covered": true,
-   "representation": 82.2,
-   "enrichment": 60.0,
+   "representation": 88.9,
+   "enrichment": 61.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.733,
+    "families": 0.933,
     "stories": 0.733
    },
    "enrichment_parts": {
     "origins": 0.8,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.6
+    "walter": 0.667
    },
    "weak": false
   },
@@ -2401,18 +2399,18 @@
    "counted": true,
    "dishes": 23,
    "covered": true,
-   "representation": 85.5,
-   "enrichment": 58.7,
+   "representation": 87.0,
+   "enrichment": 60.9,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.957,
+    "families": 1.0,
     "stories": 0.609
    },
    "enrichment_parts": {
     "origins": 0.696,
     "variants": 0.087,
     "related": 1.0,
-    "walter": 0.565
+    "walter": 0.652
    },
    "weak": false
   },
@@ -2445,18 +2443,18 @@
    "counted": true,
    "dishes": 16,
    "covered": true,
-   "representation": 72.9,
-   "enrichment": 57.8,
+   "representation": 75.0,
+   "enrichment": 59.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.625,
+    "families": 0.688,
     "stories": 0.562
    },
    "enrichment_parts": {
     "origins": 0.75,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.562
+    "walter": 0.625
    },
    "weak": false
   },
@@ -2467,18 +2465,18 @@
    "counted": true,
    "dishes": 350,
    "covered": true,
-   "representation": 78.2,
-   "enrichment": 68.1,
+   "representation": 79.7,
+   "enrichment": 69.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.806,
+    "families": 0.851,
     "stories": 0.54
    },
    "enrichment_parts": {
     "origins": 0.946,
     "variants": 0.077,
     "related": 1.0,
-    "walter": 0.703
+    "walter": 0.743
    },
    "weak": false
   },
@@ -2511,18 +2509,18 @@
    "counted": true,
    "dishes": 51,
    "covered": true,
-   "representation": 78.4,
-   "enrichment": 61.3,
+   "representation": 81.0,
+   "enrichment": 61.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.804,
+    "families": 0.882,
     "stories": 0.549
    },
    "enrichment_parts": {
     "origins": 0.627,
     "variants": 0.137,
     "related": 1.0,
-    "walter": 0.686
+    "walter": 0.706
    },
    "weak": false
   },
@@ -2533,18 +2531,18 @@
    "counted": true,
    "dishes": 115,
    "covered": true,
-   "representation": 83.2,
-   "enrichment": 69.1,
+   "representation": 83.8,
+   "enrichment": 69.6,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.896,
+    "families": 0.913,
     "stories": 0.6
    },
    "enrichment_parts": {
     "origins": 0.878,
     "variants": 0.157,
     "related": 1.0,
-    "walter": 0.73
+    "walter": 0.748
    },
    "weak": false
   },
@@ -2731,18 +2729,18 @@
    "counted": true,
    "dishes": 9,
    "covered": true,
-   "representation": 81.5,
-   "enrichment": 61.1,
+   "representation": 85.2,
+   "enrichment": 63.9,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.889,
+    "families": 1.0,
     "stories": 0.556
    },
    "enrichment_parts": {
     "origins": 0.778,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.667
+    "walter": 0.778
    },
    "weak": false
   },
@@ -2775,18 +2773,18 @@
    "counted": true,
    "dishes": 31,
    "covered": true,
-   "representation": 82.8,
-   "enrichment": 58.9,
+   "representation": 87.1,
+   "enrichment": 60.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.677,
+    "families": 0.806,
     "stories": 0.806
    },
    "enrichment_parts": {
     "origins": 0.774,
     "variants": 0.065,
     "related": 1.0,
-    "walter": 0.516
+    "walter": 0.581
    },
    "weak": false
   },
@@ -2841,18 +2839,18 @@
    "counted": true,
    "dishes": 4,
    "covered": true,
-   "representation": 58.3,
-   "enrichment": 62.5,
+   "representation": 66.7,
+   "enrichment": 68.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.5,
+    "families": 0.75,
     "stories": 0.25
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.5
+    "walter": 0.75
    },
    "weak": false
   },
@@ -2907,18 +2905,18 @@
    "counted": true,
    "dishes": 5,
    "covered": true,
-   "representation": 73.3,
-   "enrichment": 50.0,
+   "representation": 80.0,
+   "enrichment": 55.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.8,
+    "families": 1.0,
     "stories": 0.4
    },
    "enrichment_parts": {
     "origins": 0.4,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.6
+    "walter": 0.8
    },
    "weak": false
   },
@@ -2995,18 +2993,18 @@
    "counted": true,
    "dishes": 55,
    "covered": true,
-   "representation": 78.8,
-   "enrichment": 60.0,
+   "representation": 81.2,
+   "enrichment": 60.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.782,
+    "families": 0.855,
     "stories": 0.582
    },
    "enrichment_parts": {
     "origins": 0.873,
     "variants": 0.036,
     "related": 1.0,
-    "walter": 0.491
+    "walter": 0.509
    },
    "weak": false
   },
@@ -3017,11 +3015,11 @@
    "counted": true,
    "dishes": 9,
    "covered": true,
-   "representation": 66.7,
+   "representation": 70.4,
    "enrichment": 52.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.889,
+    "families": 1.0,
     "stories": 0.111
    },
    "enrichment_parts": {
@@ -3039,18 +3037,18 @@
    "counted": true,
    "dishes": 2,
    "covered": true,
-   "representation": 55.6,
-   "enrichment": 62.5,
+   "representation": 72.2,
+   "enrichment": 75.0,
    "representation_parts": {
     "depth": 0.667,
-    "families": 0.5,
+    "families": 1.0,
     "stories": 0.5
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.5
+    "walter": 1.0
    },
    "weak": true
   },
@@ -3193,11 +3191,11 @@
    "counted": true,
    "dishes": 131,
    "covered": true,
-   "representation": 65.6,
-   "enrichment": 57.3,
+   "representation": 66.8,
+   "enrichment": 58.2,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.687,
+    "families": 0.733,
     "stories": 0.588,
     "regions": 0.351
    },
@@ -3205,7 +3203,7 @@
     "origins": 0.725,
     "variants": 0.092,
     "related": 1.0,
-    "walter": 0.473
+    "walter": 0.511
    },
    "weak": false
   },
@@ -3216,18 +3214,18 @@
    "counted": true,
    "dishes": 5,
    "covered": true,
-   "representation": 73.3,
-   "enrichment": 55.0,
+   "representation": 80.0,
+   "enrichment": 60.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.6,
+    "families": 0.8,
     "stories": 0.6
    },
    "enrichment_parts": {
     "origins": 0.8,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.4
+    "walter": 0.6
    },
    "weak": false
   },
@@ -3260,11 +3258,11 @@
    "counted": true,
    "dishes": 5,
    "covered": true,
-   "representation": 66.7,
+   "representation": 73.3,
    "enrichment": 55.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.6,
+    "families": 0.8,
     "stories": 0.4
    },
    "enrichment_parts": {
@@ -3326,18 +3324,18 @@
    "counted": true,
    "dishes": 22,
    "covered": true,
-   "representation": 72.7,
-   "enrichment": 60.2,
+   "representation": 77.3,
+   "enrichment": 63.6,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.682,
+    "families": 0.818,
     "stories": 0.5
    },
    "enrichment_parts": {
     "origins": 0.818,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.591
+    "walter": 0.727
    },
    "weak": false
   },
@@ -3370,18 +3368,18 @@
    "counted": true,
    "dishes": 20,
    "covered": true,
-   "representation": 68.3,
-   "enrichment": 62.5,
+   "representation": 70.0,
+   "enrichment": 63.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.75,
+    "families": 0.8,
     "stories": 0.3
    },
    "enrichment_parts": {
     "origins": 0.8,
     "variants": 0.1,
     "related": 1.0,
-    "walter": 0.6
+    "walter": 0.65
    },
    "weak": false
   },
@@ -3436,18 +3434,18 @@
    "counted": true,
    "dishes": 14,
    "covered": true,
-   "representation": 57.1,
-   "enrichment": 44.6,
+   "representation": 64.3,
+   "enrichment": 50.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.429,
+    "families": 0.643,
     "stories": 0.286
    },
    "enrichment_parts": {
     "origins": 0.5,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.286
+    "walter": 0.5
    },
    "weak": false
   },
@@ -3458,18 +3456,18 @@
    "counted": true,
    "dishes": 38,
    "covered": true,
-   "representation": 78.9,
-   "enrichment": 65.1,
+   "representation": 79.8,
+   "enrichment": 65.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.842,
+    "families": 0.868,
     "stories": 0.526
    },
    "enrichment_parts": {
     "origins": 0.868,
     "variants": 0.026,
     "related": 1.0,
-    "walter": 0.711
+    "walter": 0.737
    },
    "weak": false
   },
@@ -3524,11 +3522,11 @@
    "counted": true,
    "dishes": 8,
    "covered": true,
-   "representation": 54.2,
+   "representation": 58.3,
    "enrichment": 43.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.375,
+    "families": 0.5,
     "stories": 0.25
    },
    "enrichment_parts": {
@@ -3568,18 +3566,18 @@
    "counted": true,
    "dishes": 53,
    "covered": true,
-   "representation": 59.1,
-   "enrichment": 56.6,
+   "representation": 63.5,
+   "enrichment": 59.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.434,
+    "families": 0.566,
     "stories": 0.34
    },
    "enrichment_parts": {
     "origins": 0.868,
     "variants": 0.019,
     "related": 1.0,
-    "walter": 0.377
+    "walter": 0.491
    },
    "weak": false
   },
@@ -3700,18 +3698,18 @@
    "counted": true,
    "dishes": 54,
    "covered": true,
-   "representation": 75.3,
-   "enrichment": 56.9,
+   "representation": 75.9,
+   "enrichment": 57.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.833,
+    "families": 0.852,
     "stories": 0.426
    },
    "enrichment_parts": {
     "origins": 0.481,
     "variants": 0.111,
     "related": 1.0,
-    "walter": 0.685
+    "walter": 0.704
    },
    "weak": false
   },
@@ -3810,11 +3808,11 @@
    "counted": true,
    "dishes": 1,
    "covered": true,
-   "representation": 44.4,
+   "representation": 77.8,
    "enrichment": 50.0,
    "representation_parts": {
     "depth": 0.333,
-    "families": 0.0,
+    "families": 1.0,
     "stories": 1.0
    },
    "enrichment_parts": {
@@ -3854,18 +3852,18 @@
    "counted": true,
    "dishes": 9,
    "covered": true,
-   "representation": 85.2,
-   "enrichment": 61.1,
+   "representation": 88.9,
+   "enrichment": 63.9,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.778,
+    "families": 0.889,
     "stories": 0.778
    },
    "enrichment_parts": {
     "origins": 0.667,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.778
+    "walter": 0.889
    },
    "weak": false
   },
@@ -3876,18 +3874,18 @@
    "counted": true,
    "dishes": 24,
    "covered": true,
-   "representation": 75.0,
-   "enrichment": 61.5,
+   "representation": 79.2,
+   "enrichment": 62.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.792,
+    "families": 0.917,
     "stories": 0.458
    },
    "enrichment_parts": {
     "origins": 0.792,
     "variants": 0.083,
     "related": 1.0,
-    "walter": 0.583
+    "walter": 0.625
    },
    "weak": false
   },
@@ -3898,18 +3896,18 @@
    "counted": true,
    "dishes": 92,
    "covered": true,
-   "representation": 76.8,
-   "enrichment": 62.0,
+   "representation": 79.3,
+   "enrichment": 63.6,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.772,
+    "families": 0.848,
     "stories": 0.533
    },
    "enrichment_parts": {
     "origins": 0.87,
     "variants": 0.054,
     "related": 1.0,
-    "walter": 0.554
+    "walter": 0.62
    },
    "weak": false
   },
@@ -3942,18 +3940,18 @@
    "counted": true,
    "dishes": 73,
    "covered": true,
-   "representation": 79.9,
-   "enrichment": 64.7,
+   "representation": 81.3,
+   "enrichment": 65.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.863,
+    "families": 0.904,
     "stories": 0.534
    },
    "enrichment_parts": {
     "origins": 0.685,
     "variants": 0.11,
     "related": 1.0,
-    "walter": 0.795
+    "walter": 0.836
    },
    "weak": false
   },
@@ -3964,18 +3962,18 @@
    "counted": true,
    "dishes": 79,
    "covered": true,
-   "representation": 67.5,
-   "enrichment": 57.6,
+   "representation": 73.4,
+   "enrichment": 58.2,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.62,
+    "families": 0.797,
     "stories": 0.405
    },
    "enrichment_parts": {
     "origins": 0.861,
     "variants": 0.025,
     "related": 1.0,
-    "walter": 0.418
+    "walter": 0.443
    },
    "weak": false
   },
@@ -4030,18 +4028,18 @@
    "counted": true,
    "dishes": 24,
    "covered": true,
-   "representation": 68.1,
-   "enrichment": 61.5,
+   "representation": 70.8,
+   "enrichment": 63.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.792,
+    "families": 0.875,
     "stories": 0.25
    },
    "enrichment_parts": {
     "origins": 0.833,
     "variants": 0.042,
     "related": 1.0,
-    "walter": 0.583
+    "walter": 0.667
    },
    "weak": false
   },
@@ -4052,18 +4050,18 @@
    "counted": true,
    "dishes": 54,
    "covered": true,
-   "representation": 77.8,
-   "enrichment": 67.1,
+   "representation": 81.5,
+   "enrichment": 69.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.778,
+    "families": 0.889,
     "stories": 0.556
    },
    "enrichment_parts": {
     "origins": 0.815,
     "variants": 0.148,
     "related": 1.0,
-    "walter": 0.722
+    "walter": 0.815
    },
    "weak": false
   },
@@ -4361,7 +4359,7 @@
    "dishes": 10,
    "covered": true,
    "representation": 66.7,
-   "enrichment": 52.5,
+   "enrichment": 55.0,
    "representation_parts": {
     "depth": 1.0,
     "families": 0.6,
@@ -4371,7 +4369,7 @@
     "origins": 0.7,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.4
+    "walter": 0.5
    },
    "weak": false
   },
@@ -4492,18 +4490,18 @@
    "counted": true,
    "dishes": 11,
    "covered": true,
-   "representation": 57.6,
-   "enrichment": 50.0,
+   "representation": 66.7,
+   "enrichment": 54.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.455,
+    "families": 0.727,
     "stories": 0.273
    },
    "enrichment_parts": {
     "origins": 0.545,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.455
+    "walter": 0.636
    },
    "weak": false
   },
@@ -4558,11 +4556,11 @@
    "counted": true,
    "dishes": 4,
    "covered": true,
-   "representation": 58.3,
+   "representation": 66.7,
    "enrichment": 68.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.75,
+    "families": 1.0,
     "stories": 0.0
    },
    "enrichment_parts": {
@@ -4580,18 +4578,18 @@
    "counted": true,
    "dishes": 28,
    "covered": true,
-   "representation": 71.4,
-   "enrichment": 62.5,
+   "representation": 75.0,
+   "enrichment": 66.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.679,
+    "families": 0.786,
     "stories": 0.464
    },
    "enrichment_parts": {
     "origins": 0.857,
     "variants": 0.071,
     "related": 1.0,
-    "walter": 0.571
+    "walter": 0.714
    },
    "weak": false
   },
@@ -4624,11 +4622,11 @@
    "counted": true,
    "dishes": 79,
    "covered": true,
-   "representation": 79.7,
+   "representation": 81.9,
    "enrichment": 65.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.785,
+    "families": 0.848,
     "stories": 0.608
    },
    "enrichment_parts": {
@@ -4668,18 +4666,18 @@
    "counted": true,
    "dishes": 80,
    "covered": true,
-   "representation": 73.8,
-   "enrichment": 64.4,
+   "representation": 75.8,
+   "enrichment": 65.3,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.787,
+    "families": 0.85,
     "stories": 0.425
    },
    "enrichment_parts": {
     "origins": 0.912,
     "variants": 0.075,
     "related": 1.0,
-    "walter": 0.588
+    "walter": 0.625
    },
    "weak": false
   },
@@ -4778,18 +4776,18 @@
    "counted": true,
    "dishes": 48,
    "covered": true,
-   "representation": 75.0,
-   "enrichment": 63.0,
+   "representation": 77.8,
+   "enrichment": 64.6,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.792,
+    "families": 0.875,
     "stories": 0.458
    },
    "enrichment_parts": {
     "origins": 0.833,
     "variants": 0.042,
     "related": 1.0,
-    "walter": 0.646
+    "walter": 0.708
    },
    "weak": false
   },
@@ -4800,11 +4798,11 @@
    "counted": true,
    "dishes": 34,
    "covered": true,
-   "representation": 84.3,
+   "representation": 87.3,
    "enrichment": 61.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.735,
+    "families": 0.824,
     "stories": 0.794
    },
    "enrichment_parts": {
@@ -4822,11 +4820,11 @@
    "counted": true,
    "dishes": 12,
    "covered": true,
-   "representation": 75.0,
+   "representation": 77.8,
    "enrichment": 60.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.5,
+    "families": 0.583,
     "stories": 0.75
    },
    "enrichment_parts": {
@@ -4866,11 +4864,11 @@
    "counted": true,
    "dishes": 31,
    "covered": true,
-   "representation": 77.4,
+   "representation": 78.5,
    "enrichment": 56.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.677,
+    "families": 0.71,
     "stories": 0.645
    },
    "enrichment_parts": {
@@ -4910,20 +4908,20 @@
    "counted": true,
    "dishes": 3,
    "covered": true,
-   "representation": 44.4,
-   "enrichment": 50.0,
+   "representation": 55.6,
+   "enrichment": 58.3,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.0,
+    "families": 0.333,
     "stories": 0.333
    },
    "enrichment_parts": {
     "origins": 1.0,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.0
+    "walter": 0.333
    },
-   "weak": true
+   "weak": false
   },
   {
    "country": "Thailand",
@@ -4932,18 +4930,18 @@
    "counted": true,
    "dishes": 79,
    "covered": true,
-   "representation": 75.5,
-   "enrichment": 58.9,
+   "representation": 77.6,
+   "enrichment": 59.8,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.734,
+    "families": 0.797,
     "stories": 0.532
    },
    "enrichment_parts": {
     "origins": 0.759,
     "variants": 0.076,
     "related": 1.0,
-    "walter": 0.519
+    "walter": 0.557
    },
    "weak": false
   },
@@ -5108,18 +5106,18 @@
    "counted": true,
    "dishes": 8,
    "covered": true,
-   "representation": 62.5,
-   "enrichment": 59.4,
+   "representation": 66.7,
+   "enrichment": 62.5,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.5,
+    "families": 0.625,
     "stories": 0.375
    },
    "enrichment_parts": {
     "origins": 0.875,
     "variants": 0.0,
     "related": 1.0,
-    "walter": 0.5
+    "walter": 0.625
    },
    "weak": false
   },
@@ -5130,18 +5128,18 @@
    "counted": true,
    "dishes": 85,
    "covered": true,
-   "representation": 74.9,
-   "enrichment": 67.1,
+   "representation": 76.1,
+   "enrichment": 68.2,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.765,
+    "families": 0.8,
     "stories": 0.482
    },
    "enrichment_parts": {
     "origins": 0.894,
     "variants": 0.106,
     "related": 1.0,
-    "walter": 0.682
+    "walter": 0.729
    },
    "weak": false
   },
@@ -5240,18 +5238,18 @@
    "counted": true,
    "dishes": 22,
    "covered": true,
-   "representation": 74.2,
-   "enrichment": 63.6,
+   "representation": 80.3,
+   "enrichment": 67.0,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.591,
+    "families": 0.773,
     "stories": 0.636
    },
    "enrichment_parts": {
     "origins": 0.955,
     "variants": 0.045,
     "related": 1.0,
-    "walter": 0.545
+    "walter": 0.682
    },
    "weak": false
   },
@@ -5284,11 +5282,11 @@
    "counted": true,
    "dishes": 86,
    "covered": true,
-   "representation": 80.8,
-   "enrichment": 67.2,
+   "representation": 82.3,
+   "enrichment": 67.7,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.837,
+    "families": 0.895,
     "stories": 0.605,
     "regions": 0.791
    },
@@ -5296,7 +5294,7 @@
     "origins": 0.86,
     "variants": 0.116,
     "related": 1.0,
-    "walter": 0.709
+    "walter": 0.733
    },
    "weak": false
   },
@@ -5307,11 +5305,11 @@
    "counted": true,
    "dishes": 395,
    "covered": true,
-   "representation": 73.0,
-   "enrichment": 64.2,
+   "representation": 73.9,
+   "enrichment": 65.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.861,
+    "families": 0.896,
     "stories": 0.722,
     "regions": 0.339
    },
@@ -5319,7 +5317,7 @@
     "origins": 0.787,
     "variants": 0.099,
     "related": 1.0,
-    "walter": 0.684
+    "walter": 0.716
    },
    "weak": false
   },
@@ -5462,11 +5460,11 @@
    "counted": true,
    "dishes": 11,
    "covered": true,
-   "representation": 81.8,
+   "representation": 84.8,
    "enrichment": 61.4,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.818,
+    "families": 0.909,
     "stories": 0.636
    },
    "enrichment_parts": {
@@ -5484,11 +5482,11 @@
    "counted": true,
    "dishes": 74,
    "covered": true,
-   "representation": 77.9,
+   "representation": 78.4,
    "enrichment": 60.1,
    "representation_parts": {
     "depth": 1.0,
-    "families": 0.892,
+    "families": 0.905,
     "stories": 0.446
    },
    "enrichment_parts": {

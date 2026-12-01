@@ -36,23 +36,23 @@
  "story_count": 102,
  "representative_dishes": [
   "Ceviche",
-  "Pão de queijo",
   "Kuchen",
+  "Anticucho",
+  "Ajiaco",
   "Brigadeiro",
+  "Pão de queijo",
   "Sprinkles",
-  "Arepa",
-  "Ají de gallina",
-  "Cachapa"
+  "Arepa"
  ],
  "dish_families": [
   "soup",
-  "confectionery",
   "bread",
+  "confectionery",
   "sandwich",
-  "stew",
   "potato dish",
+  "stew",
   "beef dish",
-  "rice dish"
+  "sauce"
  ],
  "indigenous_traditions": [
   {
@@ -80,6 +80,6 @@
   }
  ],
  "human_reviewed": false,
- "built_on": "2026-11-25",
+ "built_on": "2026-11-30",
  "by": "scripts/knowledge/region_pages.py"
 }
