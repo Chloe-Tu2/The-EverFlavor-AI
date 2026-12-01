@@ -105,6 +105,9 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
 - `review/dish_photo_numbers.csv`: the dish photo review (0.8.0), one row per numbered photo of the passed contact
   sheets (`fetch_approved.py numbered`); a person writes `keep` no and a `reason` for a wrong photo and their name in
   `reviewer` on every row checked. Answers are kept on rerun; see `docs/governance/how_to_review.md`.
+- `review/photo_source_numbers.csv`: the Q3 photo review, one row per numbered photo for the "no photo" countries
+  (`scripts/dish_photos/review_photo_sources.py pages`, from Wikimedia Commons); answered like
+  `dish_photo_numbers.csv`, with `photo_check` as the automatic check's hint only.
 - `review/cuisine_page_picks.csv`: campaign G's pick sheets, the dish and food articles the cuisine pages of the
   UN members without a dish link, with Wikidata's origin and whether the intro names the country; a person writes
   `verdict` (add or skip) and `note`, kept on rerun (`scripts/knowledge/cuisine_page_picks.py`, review item 38).
