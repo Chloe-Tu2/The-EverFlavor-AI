@@ -28,7 +28,10 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   router answers recipe ideas, checks, swaps, calories and stores. Every answer is guarded; "halal" and "kosher"
   alone become "-friendly"; medical questions get a fixed line; a message cannot change the profile; recipe cards
   come from tool rows checked again by the gate; only the chef's own replies count as history. 14 tests in
-  `tests/test_chat.py`, the plan's red-team cases among them. No page yet: the bubble is step 2.
+  `tests/test_chat.py`, the plan's red-team cases among them.
+- **Chat with the chef, the bubble** (step 2, 2026-12-02): a round chef button above Walter's opens the chat: the
+  AI and privacy line, "Local AI" or "Rules only", five suggested questions built from the profile, simple recipe
+  cards marked "Checked for you", and "Clear chat". The chat lives only in the open tab.
 
 - **Walter debt, phase 0** (2026-11-30): `scripts/knowledge/version_sources.py` measures how many dishes
   without a version have a Variations-type section in their own Wikipedia article (769 of 3,619, from the cached
