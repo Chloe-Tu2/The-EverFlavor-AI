@@ -401,20 +401,10 @@ body:has([data-testid="stDialog"]) [data-testid="stPopoverBody"] {{ display: non
   box-shadow: var(--shadow-2); image-rendering: pixelated; }}
 .st-key-walter-corner [data-testid="stPopover"] button p, .st-key-walter-corner [data-testid="stPopover"] button svg {{
   font-size: 0; width: 0; height: 0; overflow: hidden; }}
-/* The kitchen's chef waits just above him: "Chat with the chef" (docs/plans/CHEF_CHAT.md) */
-.st-key-chef-corner {{ position: fixed; right: 1.25rem; bottom: calc(1.25rem + 92px + 0.75rem); z-index: 990;
-  width: auto !important; }}
-.st-key-chef-corner [data-testid="stPopover"] button {{ width: 76px; height: 76px; border-radius: 50%; padding: 0;
-  background: var(--panel) url('{art("chef_" + theme.get("chef", DEFAULT_CHEF) + "happy")}') center 75% / 92%
-  no-repeat; border: 3px solid var(--border); box-shadow: var(--shadow-2); image-rendering: pixelated; }}
-.st-key-chef-corner [data-testid="stPopover"] button p, .st-key-chef-corner [data-testid="stPopover"] button svg {{
-  font-size: 0; width: 0; height: 0; overflow: hidden; }}
-.st-key-chef-chat-ai {{ font-size: var(--fs-1); color: var(--muted, inherit); }}
+.st-key-waiter-chat-ai {{ font-size: var(--fs-1); color: var(--muted, inherit); }}
 @media (max-width: 640px) {{   /* smaller on a phone, so he covers less of the page */
   .st-key-walter-corner {{ right: 0.6rem; bottom: 0.6rem; }}
   .st-key-walter-corner [data-testid="stPopover"] button {{ width: 60px; height: 60px; }}
-  .st-key-chef-corner {{ right: 0.6rem; bottom: calc(0.6rem + 60px + 0.5rem); }}
-  .st-key-chef-corner [data-testid="stPopover"] button {{ width: 52px; height: 52px; }}
 }}
 html[data-ef-news="1"] .st-key-whats-new button::after {{
   content: ''; position: absolute; top: -7px; right: -7px; width: 12px; height: 12px;
@@ -2467,7 +2457,7 @@ with map_tab:
 # ---------- Chat with the chef (docs/plans/CHEF_CHAT.md step 2): a button above Walter's ----------
 # The back end (everflavor.chat) decides everything: the page only draws its replies. The chat lives in this tab's
 # session only: nothing is saved, and "Clear chat" or a reload empties it.
-CHEF_AI_LINE = ("AI chef: it can be wrong. Your profile and the safety check decide what is safe. "
+CHEF_AI_LINE = ("AI waiter: he can be wrong. Your profile and the safety check decide what is safe. "
                 "Nothing you type is saved.")
 
 
@@ -2518,44 +2508,42 @@ def chef_reply(reply: ChatReply) -> None:
 def chef_panel() -> None:
     """The chat panel: the AI line, the history, suggested questions until the first message, the typing box."""
     mode = f"Local AI ({ai['model']})" if ai["kind"] == "ollama" else "Rules only"
-    st.markdown(f"**Chat with the chef** · {mode}")
-    with st.container(key="chef-chat-ai"):
+    st.markdown(f"**Chat with {WAITER}** · {mode}")
+    with st.container(key="waiter-chat-ai"):
         st.caption(CHEF_AI_LINE)
     history = st.session_state.setdefault("chef_chat", [])
     if not history:
-        st.markdown(html.escape("Hi! I can find recipes that fit your profile, check a recipe, suggest swaps and "
-                                "find stores. What are we cooking?"))
+        st.markdown(html.escape(f"Hi, I'm {WAITER}, your waiter. I can find recipes that fit your profile, check a "
+                                "recipe, suggest swaps and find stores. What would you like?"))
         families = set(recipes["cuisine_family"].dropna().unique())
         for k, question in enumerate(suggested_questions(
                 profile, kitchen_cuisine=theme_name if theme_name in families else "")):
             st.button(question, key=f"chef-suggest-{k}", width="stretch", on_click=chef_ask, args=(question,))
     for turn in history:
         if isinstance(turn, ChatReply):
-            with st.chat_message("assistant", avatar=art("chef_" + CHEF + "happy") or None):
+            with st.chat_message("assistant", avatar=art(WAITER_ART + "_happy") or None):
                 chef_reply(turn)
         else:
             with st.chat_message("user"):
                 st.markdown(html.escape(str(turn.get("content", ""))))
-    st.chat_input("Ask the chef (Shift+Enter for a new line)", key="chef-chat-input", max_chars=MAX_QUESTION_CHARS,
+    st.chat_input(f"Ask {WAITER} (Shift+Enter for a new line)", key="chef-chat-input", max_chars=MAX_QUESTION_CHARS,
                   on_submit=chef_ask)
     if history:
         st.button("Clear chat", key="chef-chat-clear", width="stretch",
                   on_click=st.session_state.update, kwargs={"chef_chat": []})
 
 
-with st.container(key="chef-corner"), st.popover("Chat with the chef"):
-    chef_panel()
-
-# ---------- Walter, the AI waiter: a button in the page's corner; his bubble is about the dish last opened ----------
+# ---------- The waiter: one button in the page's corner (med27-coder, 2026-12-02: the waiter talks to the guest, so
+# the chat is his; one bubble, not two). The story of the dish last opened sits above the chat ----------
 with st.container(key="walter-corner"), st.popover(f"Ask {WAITER}, your waiter"):
     st.markdown('<span class="walter-bubble"></span>', unsafe_allow_html=True)   # gives the bubble his colours
     picked = st.session_state.get("walter_dish")
     if picked is None:
         walter_face(st)
-        st.markdown(f"**{WAITER}, your waiter**  \nOpen a dish (*About this dish*) and I'll tell you where it comes "
-                    "from and the story behind it.")
     else:
-        walter_panel(*picked)
+        with st.expander(f"About {picked[1]}", expanded=True):
+            walter_panel(*picked)
+    chef_panel()
     st.button("Change how I tell my stories", key="walter-corner-setup", width="stretch",
               on_click=st.session_state.update, kwargs={"walter_setup_open": True})
 

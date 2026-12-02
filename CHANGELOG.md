@@ -38,6 +38,9 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 - **Chat with the chef, the bubble** (step 2, 2026-12-02): a round chef button above Walter's opens the chat: the
   AI and privacy line, "Local AI" or "Rules only", five suggested questions built from the profile, simple recipe
   cards marked "Checked for you", and "Clear chat". The chat lives only in the open tab.
+- **One bubble: the waiter** (med27-coder, 2026-12-02): the chat moved into the waiter's own bubble (Walter or
+  Nathalie), since the waiter is who talks to the guest; the chef's separate button is gone, so there is one bubble,
+  not two. The story of the dish last opened sits above the chat.
 
 - **Walter debt, phase 0** (2026-11-30): `scripts/knowledge/version_sources.py` measures how many dishes
   without a version have a Variations-type section in their own Wikipedia article (769 of 3,619, from the cached
