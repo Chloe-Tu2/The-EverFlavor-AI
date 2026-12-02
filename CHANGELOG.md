@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Recipe levels and validation flags** (2026-12-02, med27-coder's recipe validation rules): the recipe debt audit
+  now gives each dish's best recipe a level from 0 (no recipe) to 6 (reviewed source) and a score (the share of
+  ingredients, measurements, steps, servings, prep time and cook time it has), and flags duplicate ingredients and
+  servings or times out of range (prep under 48 h, cook under 72 h, 1 to 50 servings). Only levels 5 and 6 are
+  complete: today 1,137 dishes reach level 4 and none go further, because no source keeps measurements.
+
 - **One world tree for the World Explorer** (2026-12-02, the M49 and Food Taxonomy merge):
   `data/reference/world_tree.csv` puts 250 countries and territories under the UN's M49 regions (region,
   sub-region, intermediate region) with the Food Taxonomy's food zone and food region under them. The 42 places the
