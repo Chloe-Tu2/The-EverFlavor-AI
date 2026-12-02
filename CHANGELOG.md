@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Recipe debt, phase 0** (recipe completion campaign, proposed 2026-12-02): `scripts/knowledge/recipe_debt.py`
+  checks, for every atlas dish, whether one linked recipe has ingredients, measurements, steps, servings, a source
+  time and a source link. 1,649 of 3,869 dishes have a recipe and none is complete: no source in our tables keeps
+  usable measurements, and Food.com has no links. Review item 44 asks which source may complete recipes. Audit only
+  ([recipe_debt.md](docs/audits/recipe_debt.md)).
+
 - **Chat with the chef, the back end** (0.9, [CHEF_CHAT.md](docs/plans/CHEF_CHAT.md) step 1, 2026-11-30):
   `src/everflavor/chat.py`. One entry point, `chat()`, answers with the project's own tools: a pasted recipe always
   goes through the safety gate in code; with a local model other questions go to `ask_agent`, without one a rules

@@ -27,6 +27,9 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
   `docs/audits/graph_assets.md`).
 - `recipe_quality.json`: what the recipes have and lack, by source (counts only), from
   `scripts/knowledge/recipe_quality_audit.py` (`docs/audits/recipe_quality.md`).
+- `quality/recipe_debt.json`: recipe debt per atlas dish (recipe completion, phase 0): the gaps of its best linked
+  recipe (ingredients, measurements, steps, servings, source time, source link), from
+  `scripts/knowledge/recipe_debt.py` (`docs/audits/recipe_debt.md`). Counts and dish ids only, no recipe text.
 - `media/cuisine_image_queue.json`: per country, the photo Wikidata names for its cuisine article and whether its
   Commons file passes the photo rules (`cuisine_images.py`; nothing downloaded); the app shows one, labelled "a photo
   of Kenyan cuisine, not this dish", only after a person's `keep` in `review/cuisine_images.csv`.
