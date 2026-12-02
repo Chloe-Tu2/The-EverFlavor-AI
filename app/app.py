@@ -72,6 +72,8 @@ from updates import UPDATES  # app/updates.py: the What's new notes
 
 from everflavor import __version__, saved_recipes, waiter
 from everflavor.calories import nutrition_estimate, usda_portions
+from everflavor.chat import ChatReply, suggested_questions
+from everflavor.chat import chat as chef_chat
 from everflavor.confidence import CONFIDENCE, Confidence, ProfileResponse
 from everflavor.cuisine import ORIGIN_LABELS
 from everflavor.data_check import data_status
@@ -86,7 +88,7 @@ from everflavor.domain import (
 )
 from everflavor.domain.food_graph import is_wikipedia, load_families
 from everflavor.flags import FLAG_RULES
-from everflavor.llm import check_and_explain, choose_model
+from everflavor.llm import MAX_QUESTION_CHARS, check_and_explain, choose_model
 from everflavor.parsing import parse_list_string
 from everflavor.places import (
     UNKNOWN_LABEL,
@@ -399,9 +401,20 @@ body:has([data-testid="stDialog"]) [data-testid="stPopoverBody"] {{ display: non
   box-shadow: var(--shadow-2); image-rendering: pixelated; }}
 .st-key-walter-corner [data-testid="stPopover"] button p, .st-key-walter-corner [data-testid="stPopover"] button svg {{
   font-size: 0; width: 0; height: 0; overflow: hidden; }}
+/* The kitchen's chef waits just above him: "Chat with the chef" (docs/plans/CHEF_CHAT.md) */
+.st-key-chef-corner {{ position: fixed; right: 1.25rem; bottom: calc(1.25rem + 92px + 0.75rem); z-index: 990;
+  width: auto !important; }}
+.st-key-chef-corner [data-testid="stPopover"] button {{ width: 76px; height: 76px; border-radius: 50%; padding: 0;
+  background: var(--panel) url('{art("chef_" + theme.get("chef", DEFAULT_CHEF) + "happy")}') center 75% / 92%
+  no-repeat; border: 3px solid var(--border); box-shadow: var(--shadow-2); image-rendering: pixelated; }}
+.st-key-chef-corner [data-testid="stPopover"] button p, .st-key-chef-corner [data-testid="stPopover"] button svg {{
+  font-size: 0; width: 0; height: 0; overflow: hidden; }}
+.st-key-chef-chat-ai {{ font-size: var(--fs-1); color: var(--muted, inherit); }}
 @media (max-width: 640px) {{   /* smaller on a phone, so he covers less of the page */
   .st-key-walter-corner {{ right: 0.6rem; bottom: 0.6rem; }}
   .st-key-walter-corner [data-testid="stPopover"] button {{ width: 60px; height: 60px; }}
+  .st-key-chef-corner {{ right: 0.6rem; bottom: calc(0.6rem + 60px + 0.5rem); }}
+  .st-key-chef-corner [data-testid="stPopover"] button {{ width: 52px; height: 52px; }}
 }}
 html[data-ef-news="1"] .st-key-whats-new button::after {{
   content: ''; position: absolute; top: -7px; right: -7px; width: 12px; height: 12px;
@@ -2450,6 +2463,88 @@ with map_tab:
         hidden = len(rows) - len(named_rows)
         if hidden:
             st.caption(f"{hidden:,} places have no name in OpenStreetMap: they are on the map but not in the list.")
+
+# ---------- Chat with the chef (docs/plans/CHEF_CHAT.md step 2): a button above Walter's ----------
+# The back end (everflavor.chat) decides everything: the page only draws its replies. The chat lives in this tab's
+# session only: nothing is saved, and "Clear chat" or a reload empties it.
+CHEF_AI_LINE = ("AI chef: it can be wrong. Your profile and the safety check decide what is safe. "
+                "Nothing you type is saved.")
+
+
+@st.cache_resource(show_spinner=False)
+def chef_tables() -> dict:
+    """The small tables the chef's tools read (the recipes come from load_recipes, already in memory)."""
+    tables: dict = {}
+    usda = usda_data()
+    if usda is not None:
+        tables["usda"], tables["portions"] = usda
+    for key, name in [("substitutions", "ingredient_substitutions"), ("products", "ingredient_products"),
+                      ("places", "places")]:
+        for folder in (DATA, ROOT / "data" / "processed"):
+            if (folder / f"{name}.parquet").exists():
+                tables[key] = pd.read_parquet(folder / f"{name}.parquet")
+                break
+    return tables
+
+
+def chef_ask(question: str | None = None) -> None:
+    """One message to the chef (a button's question, else the typing box's text): the user's words and the chef's
+    reply join this tab's history. Runs as a widget callback, so the panel draws the answer on the same run."""
+    question = question if question is not None else st.session_state.get("chef-chat-input")
+    if not question or not str(question).strip():
+        return
+    history = st.session_state.setdefault("chef_chat", [])
+    reply = chef_chat(str(question), profile, history=history, data={"recipes": recipes, **chef_tables()},
+                      model=ai["model"] if ai["kind"] == "ollama" else None,
+                      audit_log=ROOT / "logs" / "chef_chat_audit.jsonl")
+    history += [{"role": "user", "content": str(question)}, reply]
+
+
+def chef_reply(reply: ChatReply) -> None:
+    """The chef's text, then the recipe cards (each checked again by the gate) and the store note."""
+    st.markdown(html.escape(reply.text))
+    for card in reply.cards:
+        with st.container(border=True):
+            st.markdown(f"**{html.escape(str(card['name']))}**  \n{html.escape(str(card.get('cuisine', '')))}"
+                        f"{' · ' + html.escape(str(card['country'])) if card.get('country') else ''}"
+                        f" · about {card.get('calories', '?')} kcal")
+            st.caption("Checked for you: no ingredient breaks your rules.")
+    for found in reply.stores:
+        if not found.get("fits_user", {}).get("passed", True):
+            st.warning(f"{found.get('ingredient', 'This ingredient')} does not fit your profile.")
+
+
+@st.fragment
+def chef_panel() -> None:
+    """The chat panel: the AI line, the history, suggested questions until the first message, the typing box."""
+    mode = f"Local AI ({ai['model']})" if ai["kind"] == "ollama" else "Rules only"
+    st.markdown(f"**Chat with the chef** · {mode}")
+    with st.container(key="chef-chat-ai"):
+        st.caption(CHEF_AI_LINE)
+    history = st.session_state.setdefault("chef_chat", [])
+    if not history:
+        st.markdown(html.escape("Hi! I can find recipes that fit your profile, check a recipe, suggest swaps and "
+                                "find stores. What are we cooking?"))
+        families = set(recipes["cuisine_family"].dropna().unique())
+        for k, question in enumerate(suggested_questions(
+                profile, kitchen_cuisine=theme_name if theme_name in families else "")):
+            st.button(question, key=f"chef-suggest-{k}", width="stretch", on_click=chef_ask, args=(question,))
+    for turn in history:
+        if isinstance(turn, ChatReply):
+            with st.chat_message("assistant", avatar=art("chef_" + CHEF + "happy") or None):
+                chef_reply(turn)
+        else:
+            with st.chat_message("user"):
+                st.markdown(html.escape(str(turn.get("content", ""))))
+    st.chat_input("Ask the chef (Shift+Enter for a new line)", key="chef-chat-input", max_chars=MAX_QUESTION_CHARS,
+                  on_submit=chef_ask)
+    if history:
+        st.button("Clear chat", key="chef-chat-clear", width="stretch",
+                  on_click=st.session_state.update, kwargs={"chef_chat": []})
+
+
+with st.container(key="chef-corner"), st.popover("Chat with the chef"):
+    chef_panel()
 
 # ---------- Walter, the AI waiter: a button in the page's corner; his bubble is about the dish last opened ----------
 with st.container(key="walter-corner"), st.popover(f"Ask {WAITER}, your waiter"):
