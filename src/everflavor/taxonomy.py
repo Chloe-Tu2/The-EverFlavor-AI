@@ -13,6 +13,10 @@ and `origin_region` values, so the tree points straight into the data; nothing i
     >>> tax = load_taxonomy()
     >>> [n.name for n in tax.path("cn_sichuan")]   # World, Asia, East Asia, China, Sichuan
     >>> tax.mask(recipes, "east_asia")            # recipes from China, Japan, South Korea
+
+The World Explorer uses a second tree beside it, `data/reference/world_tree.csv`: the UN's M49 regions on top
+(region, sub-region, intermediate region) and this taxonomy's food regions under them, with the places the
+taxonomy lacks kept with no food region (`load_world_tree`, `world_picker`; policy proposed 2026-12-02).
 """
 from __future__ import annotations
 
@@ -21,9 +25,11 @@ from pathlib import Path
 
 import pandas as pd
 
-__all__ = ["LEVELS", "TAXONOMY_FILE", "Node", "Taxonomy", "load_taxonomy"]
+__all__ = ["LEVELS", "TAXONOMY_FILE", "WORLD_TREE_FILE", "Node", "Taxonomy", "WorldPlace", "load_taxonomy",
+           "load_world_tree", "world_picker"]
 
 TAXONOMY_FILE = Path(__file__).resolve().parents[2] / "data" / "reference" / "food_taxonomy.csv"
+WORLD_TREE_FILE = TAXONOMY_FILE.with_name("world_tree.csv")
 LEVELS = ("world", "zone", "region", "country", "division", "state", "culinary_region")
 _BELOW_COUNTRY = set(LEVELS[LEVELS.index("country") + 1:])
 
@@ -181,3 +187,37 @@ def _check_no_cycles(nodes: dict[str, Node], problems: list[str]) -> None:
             seen.add(current)
             current = nodes[current].parent
 
+
+
+# -------------------------------------------------------------------- the World Explorer's tree (M49 + food regions)
+@dataclass(frozen=True)
+class WorldPlace:
+    """One country or territory in `world_tree.csv`: its UN M49 path, then its food region if the taxonomy has it."""
+    iso: str
+    name: str
+    region: str             # M49 region: Africa, Americas, Asia, Europe, Oceania
+    subregion: str          # M49 sub-region: Sub-Saharan Africa, Western Asia...
+    intermediate: str       # M49 intermediate region (Western Africa, Caribbean...) or ""
+    food_zone: str          # the Food Taxonomy's zone, or "" for a place it does not have yet
+    food_region: str        # the Food Taxonomy's food region (Levant...), or ""
+    slug: str               # the place's taxonomy slug, or ""
+    note: str = ""          # where its placement comes from, when that is not the UN's M49 list
+
+
+def load_world_tree(path: str | Path = WORLD_TREE_FILE) -> list[WorldPlace]:
+    """Every place of `world_tree.csv` (built by `scripts/knowledge/build_world_tree.py`), in ISO order."""
+    table = pd.read_csv(path, dtype=str, keep_default_na=False)
+    columns = ("iso", "place", "m49_region", "m49_subregion", "m49_intermediate", "food_zone", "food_region",
+               "taxonomy_slug", "note")
+    return [WorldPlace(*(str(row[c]) for c in columns)) for row in table.to_dict("records")]
+
+
+def world_picker(places: list[WorldPlace]) -> dict[str, dict[str, dict[str, dict[str, list[WorldPlace]]]]]:
+    """The picker's steps: M49 region -> sub-region -> intermediate region ("" when M49 has none) -> food region
+    ("" for places without one) -> places, each level sorted by name. A food region that crosses M49 areas
+    (Mediterranean Europe) shows up under each of them with only its own places there."""
+    tree: dict[str, dict[str, dict[str, dict[str, list[WorldPlace]]]]] = {}
+    for p in sorted(places, key=lambda p: (p.region, p.subregion, p.intermediate, p.food_region, p.name)):
+        level = tree.setdefault(p.region, {}).setdefault(p.subregion, {}).setdefault(p.intermediate, {})
+        level.setdefault(p.food_region, []).append(p)
+    return tree

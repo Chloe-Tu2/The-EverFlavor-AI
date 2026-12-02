@@ -18,8 +18,10 @@ def test_each_country_gets_its_continent_and_smallest_region() -> None:
     names = {"150": "Europe", "155": "Western Europe", "039": "Southern Europe", "019": "Americas",
              "419": "Latin America", "005": "South America"}
     found = fetch_regions.regions(tree, names)
-    assert found["FR"] == {"continent": "Europe", "subregion": "Western Europe"}
-    assert found["BR"] == {"continent": "Americas", "subregion": "South America"}   # the smallest, not Latin America
+    assert found["FR"] == {"continent": "Europe", "subregion": "Western Europe",
+                           "continent_m49": "150", "subregion_m49": "155"}
+    assert found["BR"] == {"continent": "Americas", "subregion": "South America",   # the smallest, not Latin America
+                           "continent_m49": "019", "subregion_m49": "005"}
 
 
 def test_the_score_is_breadth_and_depth() -> None:
