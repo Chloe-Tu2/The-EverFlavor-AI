@@ -4,1020 +4,1526 @@
   "version": "49",
   "url": "https://github.com/unicode-org/cldr-json",
   "licence": "Unicode License V3; Copyright (c) 2015-2024 Unicode, Inc.",
-  "retrieved": "2026-11-22"
+  "retrieved": "2026-12-02"
  },
  "countries": {
   "AD": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "AE": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "AF": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "AG": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "AI": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "AL": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "AM": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "AO": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "AR": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "AS": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "AT": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "AU": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "AW": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "AX": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "AZ": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "BA": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "BB": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "BD": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "BE": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "BF": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "BG": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "BH": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "BI": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "BJ": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "BL": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "BM": {
    "continent": "Americas",
-   "subregion": "Northern America"
+   "subregion": "Northern America",
+   "continent_m49": "019",
+   "subregion_m49": "021"
   },
   "BN": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "BO": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "BQ": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "BR": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "BS": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "BT": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "BV": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "BW": {
    "continent": "Africa",
-   "subregion": "Southern Africa"
+   "subregion": "Southern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "018"
   },
   "BY": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "BZ": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "CA": {
    "continent": "Americas",
-   "subregion": "Northern America"
+   "subregion": "Northern America",
+   "continent_m49": "019",
+   "subregion_m49": "021"
   },
   "CC": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "CD": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "CF": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "CG": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "CH": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "CI": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "CK": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "CL": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "CM": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "CN": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "CO": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "CQ": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "CR": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "CU": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "CV": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "CW": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "CX": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "CY": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "CZ": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "DE": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "DJ": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "DK": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "DM": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "DO": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "DZ": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "EA": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "EC": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "EE": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "EG": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "EH": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "ER": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "ES": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "ET": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "FI": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "FJ": {
    "continent": "Oceania",
-   "subregion": "Melanesia"
+   "subregion": "Melanesia",
+   "continent_m49": "009",
+   "subregion_m49": "054"
   },
   "FK": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "FM": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "FO": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "FR": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "GA": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "GB": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "GD": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "GE": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "GF": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "GG": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "GH": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "GI": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "GL": {
    "continent": "Americas",
-   "subregion": "Northern America"
+   "subregion": "Northern America",
+   "continent_m49": "019",
+   "subregion_m49": "021"
   },
   "GM": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "GN": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "GP": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "GQ": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "GR": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "GS": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "GT": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "GU": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "GW": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "GY": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "HK": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "HM": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "HN": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "HR": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "HT": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "HU": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "IC": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "ID": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "IE": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "IL": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "IM": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "IN": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "IO": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "IQ": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "IR": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "IS": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "IT": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "JE": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "JM": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "JO": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "JP": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "KE": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "KG": {
    "continent": "Asia",
-   "subregion": "Central Asia"
+   "subregion": "Central Asia",
+   "continent_m49": "142",
+   "subregion_m49": "143"
   },
   "KH": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "KI": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "KM": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "KN": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "KP": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "KR": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "KW": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "KY": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "KZ": {
    "continent": "Asia",
-   "subregion": "Central Asia"
+   "subregion": "Central Asia",
+   "continent_m49": "142",
+   "subregion_m49": "143"
   },
   "LA": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "LB": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "LC": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "LI": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "LK": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "LR": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "LS": {
    "continent": "Africa",
-   "subregion": "Southern Africa"
+   "subregion": "Southern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "018"
   },
   "LT": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "LU": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "LV": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "LY": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "MA": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "MC": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "MD": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "ME": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "MF": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "MG": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "MH": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "MK": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "ML": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "MM": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "MN": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "MO": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "MP": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "MQ": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "MR": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "MS": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "MT": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "MU": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "MV": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "MW": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "MX": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "MY": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "MZ": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "NA": {
    "continent": "Africa",
-   "subregion": "Southern Africa"
+   "subregion": "Southern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "018"
   },
   "NC": {
    "continent": "Oceania",
-   "subregion": "Melanesia"
+   "subregion": "Melanesia",
+   "continent_m49": "009",
+   "subregion_m49": "054"
   },
   "NE": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "NF": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "NG": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "NI": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "NL": {
    "continent": "Europe",
-   "subregion": "Western Europe"
+   "subregion": "Western Europe",
+   "continent_m49": "150",
+   "subregion_m49": "155"
   },
   "NO": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "NP": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "NR": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "NU": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "NZ": {
    "continent": "Oceania",
-   "subregion": "Australasia"
+   "subregion": "Australasia",
+   "continent_m49": "009",
+   "subregion_m49": "053"
   },
   "OM": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "PA": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "PE": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "PF": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "PG": {
    "continent": "Oceania",
-   "subregion": "Melanesia"
+   "subregion": "Melanesia",
+   "continent_m49": "009",
+   "subregion_m49": "054"
   },
   "PH": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "PK": {
    "continent": "Asia",
-   "subregion": "Southern Asia"
+   "subregion": "Southern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "034"
   },
   "PL": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "PM": {
    "continent": "Americas",
-   "subregion": "Northern America"
+   "subregion": "Northern America",
+   "continent_m49": "019",
+   "subregion_m49": "021"
   },
   "PN": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "PR": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "PS": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "PT": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "PW": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "PY": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "QA": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "QO": {
    "continent": "Oceania",
-   "subregion": "Oceania"
+   "subregion": "Oceania",
+   "continent_m49": "009",
+   "subregion_m49": "009"
   },
   "RE": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "RO": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "RS": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "RU": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "RW": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "SA": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "SB": {
    "continent": "Oceania",
-   "subregion": "Melanesia"
+   "subregion": "Melanesia",
+   "continent_m49": "009",
+   "subregion_m49": "054"
   },
   "SC": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "SD": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "SE": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "SG": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "SH": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "SI": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "SJ": {
    "continent": "Europe",
-   "subregion": "Northern Europe"
+   "subregion": "Northern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "154"
   },
   "SK": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "SL": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "SM": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "SN": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "SO": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "SR": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "SS": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "ST": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "SV": {
    "continent": "Americas",
-   "subregion": "Central America"
+   "subregion": "Central America",
+   "continent_m49": "019",
+   "subregion_m49": "013"
   },
   "SX": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "SY": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "SZ": {
    "continent": "Africa",
-   "subregion": "Southern Africa"
+   "subregion": "Southern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "018"
   },
   "TC": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "TD": {
    "continent": "Africa",
-   "subregion": "Middle Africa"
+   "subregion": "Middle Africa",
+   "continent_m49": "002",
+   "subregion_m49": "017"
   },
   "TF": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "TG": {
    "continent": "Africa",
-   "subregion": "Western Africa"
+   "subregion": "Western Africa",
+   "continent_m49": "002",
+   "subregion_m49": "011"
   },
   "TH": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "TJ": {
    "continent": "Asia",
-   "subregion": "Central Asia"
+   "subregion": "Central Asia",
+   "continent_m49": "142",
+   "subregion_m49": "143"
   },
   "TK": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "TL": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "TM": {
    "continent": "Asia",
-   "subregion": "Central Asia"
+   "subregion": "Central Asia",
+   "continent_m49": "142",
+   "subregion_m49": "143"
   },
   "TN": {
    "continent": "Africa",
-   "subregion": "Northern Africa"
+   "subregion": "Northern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "015"
   },
   "TO": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "TR": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "TT": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "TV": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "TW": {
    "continent": "Asia",
-   "subregion": "Eastern Asia"
+   "subregion": "Eastern Asia",
+   "continent_m49": "142",
+   "subregion_m49": "030"
   },
   "TZ": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "UA": {
    "continent": "Europe",
-   "subregion": "Eastern Europe"
+   "subregion": "Eastern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "151"
   },
   "UG": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "UM": {
    "continent": "Oceania",
-   "subregion": "Micronesian Region"
+   "subregion": "Micronesian Region",
+   "continent_m49": "009",
+   "subregion_m49": "057"
   },
   "US": {
    "continent": "Americas",
-   "subregion": "Northern America"
+   "subregion": "Northern America",
+   "continent_m49": "019",
+   "subregion_m49": "021"
   },
   "UY": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "UZ": {
    "continent": "Asia",
-   "subregion": "Central Asia"
+   "subregion": "Central Asia",
+   "continent_m49": "142",
+   "subregion_m49": "143"
   },
   "VA": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "VC": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "VE": {
    "continent": "Americas",
-   "subregion": "South America"
+   "subregion": "South America",
+   "continent_m49": "019",
+   "subregion_m49": "005"
   },
   "VG": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "VI": {
    "continent": "Americas",
-   "subregion": "Caribbean"
+   "subregion": "Caribbean",
+   "continent_m49": "019",
+   "subregion_m49": "029"
   },
   "VN": {
    "continent": "Asia",
-   "subregion": "Southeast Asia"
+   "subregion": "Southeast Asia",
+   "continent_m49": "142",
+   "subregion_m49": "035"
   },
   "VU": {
    "continent": "Oceania",
-   "subregion": "Melanesia"
+   "subregion": "Melanesia",
+   "continent_m49": "009",
+   "subregion_m49": "054"
   },
   "WF": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "WS": {
    "continent": "Oceania",
-   "subregion": "Polynesia"
+   "subregion": "Polynesia",
+   "continent_m49": "009",
+   "subregion_m49": "061"
   },
   "XK": {
    "continent": "Europe",
-   "subregion": "Southern Europe"
+   "subregion": "Southern Europe",
+   "continent_m49": "150",
+   "subregion_m49": "039"
   },
   "YE": {
    "continent": "Asia",
-   "subregion": "Western Asia"
+   "subregion": "Western Asia",
+   "continent_m49": "142",
+   "subregion_m49": "145"
   },
   "YT": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "ZA": {
    "continent": "Africa",
-   "subregion": "Southern Africa"
+   "subregion": "Southern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "018"
   },
   "ZM": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   },
   "ZW": {
    "continent": "Africa",
-   "subregion": "Eastern Africa"
+   "subregion": "Eastern Africa",
+   "continent_m49": "002",
+   "subregion_m49": "014"
   }
  }
 }

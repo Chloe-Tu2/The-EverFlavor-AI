@@ -26,13 +26,15 @@ def get(path: str) -> dict:
 
 
 def regions(tree: dict[str, list[str]], names: dict[str, str]) -> dict[str, dict[str, str]]:
-    """ISO code -> its continent and the smallest region holding it ("Western Europe", "Caribbean")."""
+    """ISO code -> its continent and the smallest region holding it ("Western Europe", "Caribbean"), with their
+    M49 codes ("150", "029")."""
     out: dict[str, dict[str, str]] = {}
 
     def walk(code: str, continent: str, parent: str) -> None:
         for child in tree.get(code, []):
             if child.isalpha():                                  # a country or territory (two letters)
-                out[child] = {"continent": names[continent], "subregion": names[parent]}
+                out[child] = {"continent": names[continent], "subregion": names[parent],
+                              "continent_m49": continent, "subregion_m49": parent}
             else:                                                # a region (three digits)
                 walk(child, continent, child)
 

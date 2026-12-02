@@ -16,6 +16,13 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **One world tree for the World Explorer** (2026-12-02, the M49 and Food Taxonomy merge):
+  `data/reference/world_tree.csv` puts 250 countries and territories under the UN's M49 regions (region,
+  sub-region, intermediate region) with the Food Taxonomy's food zone and food region under them. The 42 places the
+  taxonomy lacks (Greenland, Hong Kong, Reunion...) are kept with no food region yet; Kosovo and Taiwan carry a note
+  that CLDR, not the UN's M49 list, places them. `taxonomy.load_world_tree` and `world_picker` give the picker its
+  steps; `scripts/knowledge/build_world_tree.py` rebuilds the file; the Food Taxonomy itself is unchanged.
+
 - **Atlas geography schema for 1.0** (2026-12-02, World Explorer proposal): `database/`, six PostgreSQL migrations
   with rollback scripts (sources with tiers, the UN M49 region tree, places with political status kept apart from
   placement, culinary regions, reviews with an append-only history and citations, multi-origin dishes) and a seed of
