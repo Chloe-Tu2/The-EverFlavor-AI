@@ -404,6 +404,7 @@ is now a first-class objective next to coverage: 227 points on 2026-11-24, aimin
 | Q4. Family recovery | no dish family | 14 (2026-11-30; 17 before item 43) | Wikidata families or new family nodes, never guessed; item 43 added *instance of* links to known families |
 | Walter debt | weak Walter coverage | 7 | the weakest countries in [walter_five_questions.md](../audits/walter_five_questions.md) become enrichment targets |
 | Q5. Multi-origin normalization (later) | shared dishes | see [multi_origin_dishes.md](../audits/multi_origin_dishes.md) | record every sourced origin, link related countries, feed region pages; builds on the [multi-origin dish policy](../governance/multi_origin_dish_policy.md) |
+| R. Recipe completion (proposed 2026-12-02) | recipe debt: no complete recipe | 3,869 dishes (2026-12-02: 1,649 with a recipe, 0 complete) | a dish gets a complete recipe (ingredients, measurements, steps, servings, source time, source link) only from a sourced, licensed recipe, never written by a model; otherwise it is "recipe incomplete" and queued. Blocked by source (review item 44); [recipe_debt.md](../audits/recipe_debt.md) |
 
 **Order of all campaigns (med27-coder, 2026-11-25):** first finish the 0.8 reviews and release 0.8.0,
 then 1. Q1 Regional source discovery, 2. F Southern Africa 50%, 3. Q2b New story sources (Q2a is largely
