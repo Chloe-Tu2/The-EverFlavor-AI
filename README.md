@@ -181,8 +181,10 @@ The system returns:
 ## Architecture
 
 The system today, layer by layer (app, Walter, discovery, safety engine, Food Graph, domain, knowledge
-assets, pipelines): [docs/architecture/](docs/architecture/README.md). Below is the original agent design from
-the proposal.
+assets, pipelines): [docs/architecture/](docs/architecture/README.md). The PostgreSQL schema planned for 1.0's
+World Explorer (UN M49 place tree, sources, citations, reviews that are never overwritten, multi-origin dishes) is in
+[database/](database/README.md), with rollback scripts and a check on a throwaway database; the app does not use it
+yet. Below is the original agent design from the proposal.
 
 ```mermaid
 flowchart LR

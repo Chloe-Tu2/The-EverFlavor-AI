@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Atlas geography schema for 1.0** (2026-12-02, World Explorer proposal): `database/`, six PostgreSQL migrations
+  with rollback scripts (sources with tiers, the UN M49 region tree, places with political status kept apart from
+  placement, culinary regions, reviews with an append-only history and citations, multi-origin dishes) and a seed of
+  the 30 M49 regions. `database/check_migrations.py` applies it on a throwaway PostgreSQL, checks 15 rules, rolls it
+  back and applies it again. Not used by the app yet.
+
 - **Recipe debt, phase 0** (recipe completion campaign, proposed 2026-12-02): `scripts/knowledge/recipe_debt.py`
   checks, for every atlas dish, whether one linked recipe has ingredients, measurements, steps, servings, a source
   time and a source link. 1,649 of 3,869 dishes have a recipe and none is complete: no source in our tables keeps
