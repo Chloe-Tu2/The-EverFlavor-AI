@@ -1,0 +1,50 @@
+"""Recipe debt (scripts/knowledge/recipe_debt.py): each part checked on its own, the levels 0-6, the score, the
+flags for out-of-range values, and only levels 5 and 6 counting as complete."""
+import json
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "knowledge"))
+
+import recipe_debt
+
+STEPS = "Wash the rice, fry the onions and tomato base, then simmer everything until tender."
+
+
+def frame(**overrides: list) -> pd.DataFrame:
+    row = {"source": ["foodcom"], "ingredient_list": [["rice", "tomato", "onion"]], "instructions": [STEPS],
+           "servings": [4.0], "servings_listed": [None], "prep_minutes": [15.0], "cook_minutes": [45.0],
+           "url": ["https://example.org/r/1"]}
+    row.update(overrides)
+    return pd.DataFrame(row)
+
+
+def test_a_full_recipe_without_measurements_stops_at_level_4() -> None:
+    g = recipe_debt.recipe_gaps(frame()).iloc[0]
+    assert g["level"] == 4 and g["missing measurements"] and g["score"] == 83     # 5 of the 6 parts
+
+
+def test_each_level_needs_the_ones_below() -> None:
+    assert recipe_debt.recipe_gaps(frame(ingredient_list=[[]])).iloc[0]["level"] == 0
+    assert recipe_debt.recipe_gaps(frame(instructions=[""])).iloc[0]["level"] == 1
+    assert recipe_debt.recipe_gaps(frame(servings=[None])).iloc[0]["level"] == 2
+    assert recipe_debt.recipe_gaps(frame(cook_minutes=[None])).iloc[0]["level"] == 3
+
+
+def test_out_of_range_values_count_as_missing_and_are_flagged() -> None:
+    g = recipe_debt.recipe_gaps(frame(servings=[500.0], prep_minutes=[0.0], cook_minutes=[80 * 60.0],
+                                      ingredient_list=[["rice", "Rice"]])).iloc[0]
+    assert g["servings out of range"] and g["prep time out of range"] and g["cook time out of range"]
+    assert g["missing servings"] and g["missing prep time"] and g["missing cook time"]
+    assert g["duplicate ingredients"]
+    assert not recipe_debt.recipe_gaps(frame(cook_minutes=[0.0])).iloc[0]["cook time out of range"]   # no-cook
+
+
+def test_the_committed_audit_follows_the_rule() -> None:
+    debt = json.loads((ROOT / "data" / "knowledge" / "quality" / "recipe_debt.json").read_text(encoding="utf-8"))
+    assert sum(debt["per_level"].values()) == debt["dishes"]
+    assert debt["recipe_complete"] == debt["per_level"]["5"] + debt["per_level"]["6"]
+    assert all((r["level"] >= 5) == (r["status"] == "recipe complete") for r in debt["rows"])
