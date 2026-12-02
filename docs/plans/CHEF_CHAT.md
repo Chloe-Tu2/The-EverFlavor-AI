@@ -8,7 +8,9 @@ English only (question 4). **Step 2 is built** (2026-12-02): the chef's round bu
 the bottom-right corner (Walter already had the corner); the panel is a popover with the AI line, the mode, five
 suggested questions, the chat, simple recipe cards ("Checked for you") and "Clear chat". Messages are handled in
 widget callbacks inside a fragment, so no full rerun is needed. Not yet: the app's full recipe cards with Open and
-Save, the "Open in Find recipes" hand-off and the keyboard check (step 6). Written 2026-10-26 (Claude, with med27-coder); the
+Save, the "Open in Find recipes" hand-off and the keyboard check (step 6). **Changed the same day (med27-coder):**
+the chat is the waiter's, in his one bubble (the waiter is who talks to the guest; two bubbles confused), with the
+story of the dish last opened above it; the chef's button is gone. Written 2026-10-26 (Claude, with med27-coder); the
 Streamlit, Ollama and accessibility facts were read on that day.
 
 ## In short

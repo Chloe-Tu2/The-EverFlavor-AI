@@ -35,7 +35,7 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 | **Find recipes**, Browse by region, Explore by place | `recommend`, `taxonomy` |
 | The dish page: name, steps, cookware, times, nutrition | `dish_names`, `dish_steps`, `cooking_time`, `calories` |
 | The waiter (Walter or Nathalie) | `waiter`, with the facts in `data/knowledge/` |
-| Chat with the chef (the round button above the waiter's) | `chat.chat`: the gate decides, the page only draws the reply; nothing is saved |
+| Chat with the waiter (his one bubble in the corner, below the dish story) | `chat.chat`: the gate decides, the page only draws the reply; nothing is saved |
 | **Check my recipe**: findings with a pixel sign and how sure we are; the nutrition estimate | `recipe_check`, `restrictions.assess`, `confidence`, `preparation`, `calories.nutrition_estimate` |
 | A local model's friendly words for a problem (only shown if they match the gate) | `llm.check_and_explain`, `llm.choose_model` (`llama3.2` with Ollama; plain sentences without it) |
 | **Map: Houston** and "Where to buy" | `places` (each claim with its evidence), `stores` |
