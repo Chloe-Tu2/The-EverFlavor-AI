@@ -136,17 +136,21 @@ def recipe_from_row(row: Mapping[Any, Any] | pd.Series) -> Recipe:
     """A Recipe from one row of the recipe tables (data/processed or data/demo). The dish is not linked here:
     `KnowledgeGraph.link_dish` does that, so a recipe whose dish is unknown keeps `dish_id` empty."""
     url = _text(row.get("url"))
+    recipe_id = url or _text(row.get("recipe_id"))   # CulinaryDB rows have no url: notebook 01's id instead
     title = _text(row.get("recipe_name"))
-    if not url or not title:
-        raise ValueError("a recipe needs a url (its id) and a name")
-    lines = tuple(recipe_line(str(t)) for t in parse_list_string(row.get("ingredient_lines")) if str(t).strip())
+    if not recipe_id or not title:
+        raise ValueError("a recipe needs a url or recipe_id (its id) and a name")
+    written = row.get("ingredient_lines")
+    if written is None or (isinstance(written, float) and math.isnan(written)):   # notebook 01's tables: the list
+        written = row.get("ingredient_list")
+    lines = tuple(recipe_line(str(t)) for t in parse_list_string(written) if str(t).strip())
     nutrition = Nutrition(calories=_number(row.get("calories_per_serving")), protein_g=_number(row.get("protein_g")),
                           carbs_g=_number(row.get("carbs_g")), fat_g=_number(row.get("fat_g")),
                           sodium_mg=_number(row.get("sodium_mg")),
                           estimated=row.get("calories_estimated") is True,
                           plausible=row.get("nutrition_plausible", True) is not False)
     country = _text(row.get("origin_country"))
-    return Recipe(recipe_id=url, title=title, source=_text(row.get("source")), url=url, lines=lines,
+    return Recipe(recipe_id=recipe_id, title=title, source=_text(row.get("source")), url=url, lines=lines,
                   steps=_text(row.get("instructions")), servings=_number(row.get("servings")),
                   minutes=_number(row.get("minutes")), prep_minutes=_number(row.get("prep_minutes")),
                   cook_minutes=_number(row.get("cook_minutes")), nutrition=nutrition,

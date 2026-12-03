@@ -625,7 +625,8 @@ streamlit run app/app.py
 The browser opens at `http://localhost:8501` on a short welcome page; **Find a safe recipe** opens the kitchen.
 
 **Which data it runs on.** With notebook 01's full data in `data/processed/` the app has all 291,755 recipes; on
-a fresh copy it falls back to the 3,000-recipe demo data in `data/demo/` (what the live site uses). Settings >
+a fresh copy it falls back to the shared data in `data/demo/` (what the live site uses: the 73,148 recipes we may
+share, from Hugging Face and CulinaryDB). Settings >
 **Data on this computer** says which one is running and names any missing file, with what it adds and how to make
 it (`src/everflavor/data_check.py`). To move the full data to another of the team's computers without rerunning
 the notebooks:

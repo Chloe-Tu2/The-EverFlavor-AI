@@ -3,7 +3,7 @@
 The live site (Streamlit Cloud) has only what is in git: `data/demo/`. This script adds, from the full data on a
 computer that ran the notebooks:
 
-1. `origin_country` and `origin_region` on the 3,000 demo recipes (Hugging Face rows, matched by name to the same
+1. (old 3,000-row demo only; `scripts/demo_recipes.py` rows already have them) `origin_country` and `origin_region` on the demo recipes (Hugging Face rows, matched by name to the same
    rows in `data/processed`; no match: "Unknown"), so Explore by place works;
 2. `places.parquet`: notebook 03's OpenStreetMap places for the map (ODbL: credited on the map);
 3. `usda_ingredient_nutrition.csv` (the columns the estimate reads) and `usda_portions.json` (household weights
@@ -61,6 +61,7 @@ def add_usda() -> None:
 
 
 if __name__ == "__main__":
-    add_origins()
+    if "origin_country" not in pd.read_parquet(DEMO / "recipes_test.parquet").columns:
+        add_origins()
     add_places()
     add_usda()
