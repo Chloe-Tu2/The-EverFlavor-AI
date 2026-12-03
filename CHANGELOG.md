@@ -16,6 +16,11 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **World Explorer tab** (2026-12-02): pick a region, sub-region, area and country from the UN's M49 regions (every
+  country and territory, those without dishes too, each with its food region), then a dish from that country,
+  grouped by family, then its recipes. Each recipe passes the same back-end check as Find recipes; a dish whose
+  recipes all clash with the profile says so. Columns on a computer, one under another on a phone.
+
 - **Recipe levels and validation flags** (2026-12-02, med27-coder's recipe validation rules): the recipe debt audit
   now gives each dish's best recipe a level from 0 (no recipe) to 6 (reviewed source) and a score (the share of
   ingredients, measurements, steps, servings, prep time and cook time it has), and flags duplicate ingredients and

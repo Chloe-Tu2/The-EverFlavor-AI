@@ -126,7 +126,7 @@ from everflavor.restrictions import (
 from everflavor.review_words import verdict
 from everflavor.safety import UserProfile
 from everflavor.stores import COUNTRY_CUISINES
-from everflavor.taxonomy import load_taxonomy
+from everflavor.taxonomy import WorldPlace, load_taxonomy, load_world_tree, world_picker
 
 ART = ROOT / "design" / "pixel-art" / "assets"   # drawn by design/pixel-art/make_pixel_art.py
 
@@ -2033,6 +2033,151 @@ said = line(theme_name, visit)
 said += "" if said.endswith((".", "!", "?")) else "."          # a quote ends with its source: close the sentence
 chef_says(chef, "happy", f"{greeting(theme_name)} {said} Find a recipe below, or check one of yours.")
 
+# ---------- World Explorer: the UN's M49 regions, then a country, its dishes and their recipes ----------
+# The tree is data/reference/world_tree.csv (M49 on top, the Food Taxonomy's food regions under it). Every place is
+# listed, those without dishes too; every recipe shown went through the same back-end check as Find recipes.
+WORLD_RECIPES = 8   # recipes shown for a dish
+
+
+@st.cache_resource(show_spinner=False)
+def world_tree() -> dict:
+    return world_picker(load_world_tree())
+
+
+@st.cache_data(show_spinner=False)
+def world_numbers() -> dict[str, dict]:
+    """ISO code -> the coverage audit's dishes and recipes for that country (empty when the file is missing)."""
+    path = ROOT / "data" / "knowledge" / "coverage" / "country_coverage.json"
+    if not path.exists():
+        return {}
+    return {c["iso"]: c for c in json.loads(path.read_text(encoding="utf-8"))["countries"] if c.get("iso")}
+
+
+@st.cache_data(show_spinner=False)
+def recipes_by_dish(country: str, dishes: tuple[tuple[str, str], ...]) -> dict[str, list[str]]:
+    """The country's recipes for each dish shown (QID, name): those whose dish name, or else whose title, holds the
+    dish's name as whole words ("Jollof rice" finds "Nigerian Jollof Rice"). Only the dishes on screen are looked for,
+    so a big country stays quick."""
+    table = load_recipes()
+    if "origin_country" not in table:
+        return {}
+    pool = table[table["origin_country"] == country]
+    titles = pool["dish_name"].fillna(pool["recipe_name"]) if "dish_name" in pool else pool["recipe_name"]
+    titles = " " + titles.astype(str).str.lower().str.replace(r"[^\w]+", " ", regex=True) + " "
+    out: dict[str, list[str]] = {}
+    for qid, name in dishes:
+        words = " " + re.sub(r"[^\w]+", " ", re.sub(r"\s*\(.*?\)", "", name).lower()).strip() + " "
+        if words.strip():
+            hit = pool.loc[titles.str.contains(words, regex=False), "recipe_id"]
+            if len(hit):
+                out[qid] = list(map(str, hit))
+    return out
+
+
+def plural(count: int, word: str) -> str:
+    return f"{count:,} {word}" + ("" if count == 1 else "es" if word.endswith("sh") else "s")
+
+
+def world_reset(*keys: str) -> None:
+    for key in keys:
+        st.session_state[key] = None
+
+
+def world_explorer() -> None:
+    """Region, sub-region, M49 area, country (columns on a computer, one under another on a phone), then the
+    country's dishes by family and a dish's recipes that pass the profile."""
+    tree = world_tree()
+    numbers = world_numbers()
+    st.caption("Pick a region, then narrow it down. Regions are the UN's (M49); food regions are ours, the Food "
+               "Taxonomy. Every country and territory is here, also those with no dishes yet.")
+    cols = st.columns(4)
+    region = cols[0].selectbox("Region", sorted(tree), index=None, key="we-region", placeholder="Pick a region",
+                               on_change=world_reset, args=("we-sub", "we-area", "we-country", "we-dish"))
+    subs = tree.get(region, {}) if region else {}
+    sub = cols[1].selectbox("Sub-region", sorted(subs), index=None, key="we-sub", disabled=not subs,
+                            placeholder="Pick a sub-region" if subs else "Pick a region first",
+                            on_change=world_reset, args=("we-area", "we-country", "we-dish"))
+    areas = subs.get(sub, {}) if sub else {}
+    named = sorted(a for a in areas if a)
+    if named:
+        area = cols[2].selectbox("Area", named, index=None, key="we-area", placeholder="Pick an area",
+                                 on_change=world_reset, args=("we-country", "we-dish"))
+    else:
+        area = ""
+        cols[2].selectbox("Area", ["No smaller area in M49"] if sub else [], index=None, key="we-area-muted",
+                          disabled=True, placeholder="No smaller area in M49" if sub else "Pick a sub-region first")
+    groups = areas.get(area, {}) if sub and (area or not named) else {}
+    in_area = sorted((p for ps in groups.values() for p in ps), key=lambda p: (p.food_region == "", p.food_region,
+                                                                                p.name))
+    by_iso = {p.iso: p for p in in_area}
+
+    def country_label(iso: str) -> str:
+        p, n = by_iso[iso], numbers.get(iso, {})
+        return f"{p.name} · {p.food_region or 'no food region yet'} · {plural(n.get('dishes', 0), 'dish')}"
+
+    iso = cols[3].selectbox("Country or territory", list(by_iso), index=None, key="we-country",
+                            format_func=country_label, disabled=not by_iso, on_change=world_reset, args=("we-dish",),
+                            placeholder="Pick a country" if by_iso else "Pick an area first")
+    if not iso or iso not in by_iso:
+        return
+    world_country(by_iso[iso], numbers.get(iso, {}))
+
+
+def world_country(place: WorldPlace, numbers: dict) -> None:
+    """The country picked: where it sits in both trees, its dishes by family, and one dish's recipes."""
+    path = [place.region, place.subregion, place.intermediate, place.name]
+    st.subheader(plain(place.name))
+    st.caption(" › ".join(p for p in path if p) + (f" · food region: {place.food_region} ({place.food_zone})"
+                                                   if place.food_region else ""))
+    if place.note:
+        st.caption(place.note + ".")
+    graph = food_graph()
+    groups = GraphRecommendationService(graph).dishes_at(f"place:{place.slug}", EXPLORE_DISHES) \
+        if graph is not None and place.slug and f"place:{place.slug}" in graph.nodes else {}
+    if not groups:
+        st.info(f"No dishes from {place.name} yet. It is listed so the map is whole; dishes come only from sourced "
+                "entries (Wikidata, Wikipedia), never invented.")
+        return
+    family_of = {n.id.removeprefix("dish:"): family for family, ns in groups.items() for n in ns}
+    names = {n.id.removeprefix("dish:"): n.name for ns in groups.values() for n in ns}
+    linked = recipes_by_dish(place.name, tuple(sorted(names.items())))
+    st.caption(f"{len(names):,} dishes shown, {sum(1 for q in names if q in linked):,} with a recipe here"
+               + (f" ({numbers['dishes']:,} dishes in the atlas)" if numbers.get("dishes") else ""))
+    qid = st.selectbox("Dish", sorted(names, key=lambda q: (q not in linked, names[q].lower())), index=None,
+                       key="we-dish", placeholder="Pick a dish",   # a selectbox shows plain text: no escaping
+                       format_func=lambda q: f"{names[q]} · {family_of[q]} · " + (
+                           plural(len(linked[q]), "recipe") if q in linked else "no recipe yet"))
+    if qid:
+        world_recipes(names[qid], linked.get(qid, []))
+
+
+def world_recipes(dish: str, recipe_ids: list[str]) -> None:
+    """A dish's recipes, checked by the back end against the whole profile, as Find recipes does."""
+    shown = plain(dish)
+    if not recipe_ids:
+        st.info(f"No recipe for {shown} yet. It waits for a sourced recipe (the recipe completion campaign).")
+        return
+    table = load_recipes()
+    pool = table[table["recipe_id"].astype(str).isin(recipe_ids)]
+    found = baseline_recommend(pool, calorie_target=calories, vegetarian_only=vegetarian, vegan_only=vegan,
+                               avoid=list(profile.avoid), diets=list(profile.diets), top_n=WORLD_RECIPES,
+                               skip=profile.skip)
+    if found.empty:
+        st.warning(f"None of the {plural(len(pool), 'recipe')} for {shown} fit your profile.")
+        return
+    fits = why_it_fits(avoid, diets, vegetarian, vegan)
+    st.caption(f"{len(found)} of {plural(len(pool), 'recipe')} for {shown}"
+               + (f" · {fits}." if fits else " · no profile set, so they are not checked for allergies or diets."))
+    for number, (_, row) in enumerate(found.iterrows()):
+        with st.container(border=True, key=f"we-recipe-{number}"):
+            name_col, open_col = st.columns([3, 1], vertical_alignment="center")
+            name_col.markdown(f"**{html.escape(str(row['recipe_name']).title())}**")
+            name_col.caption(f"{row['calories_per_serving']:.0f} kcal per serving"
+                             + (f" · {row['minutes']:.0f} min" if pd.notna(row.get("minutes")) else ""))
+            if open_col.button("Open", key=f"we-open-{number}", width="stretch"):
+                dish_page(row, dish)
+
+
 # ---------- Two tabs ----------
 # On a phone the sidebar is hidden: a button above the tabs says what the profile holds and opens it (the click is
 # passed to Streamlit's own sidebar button by app/kitchen_scene.html)
@@ -2040,7 +2185,8 @@ set_profile = [*map(nice, avoid), *map(nice_diet, diets), *(["vegetarian"] if ve
 st.markdown(f'<button class="open-profile" type="button">Your profile: '
             f'{html.escape(", ".join(set_profile)) if set_profile else "nothing set yet"} · edit</button>',
             unsafe_allow_html=True)
-find_tab, check_tab, map_tab = st.tabs(["Find recipes", "Check my recipe", "Map: Houston"])   # icons from the CSS
+find_tab, world_tab, check_tab, map_tab = st.tabs(["Find recipes", "World Explorer", "Check my recipe",
+                                                  "Map: Houston"])
 
 with find_tab:
     pool: pd.DataFrame = recipes
@@ -2207,6 +2353,9 @@ with find_tab:
         if more and st.button(f"Show {PAGE} more", key="more"):
             find(found[1] + PAGE)
             st.rerun()
+
+with world_tab:
+    world_explorer()
 
 with check_tab:
     # Check my recipe: paste anything, see what was read, get one of three
