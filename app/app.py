@@ -80,6 +80,7 @@ from everflavor.chat import ChatReply, suggested_questions
 from everflavor.chat import chat as chef_chat
 from everflavor.confidence import CONFIDENCE, Confidence, ProfileResponse
 from everflavor.cuisine import ORIGIN_LABELS
+from everflavor.data_check import RECIPES as RECIPE_FILES
 from everflavor.data_check import data_status
 from everflavor.diets import DIET_PROFILES
 from everflavor.dish_names import clean_title
@@ -1672,6 +1673,25 @@ def world_coverage() -> dict:
             "places": world["countries"], "places_with_a_dish": world["with_a_dish"]}
 
 
+@st.cache_data(show_spinner=False)
+def recipes_in_app() -> tuple[int, int]:
+    """(recipes, countries) in the recipe data this app runs on (DATA: the full data or the shared data in git), plus
+    the Wikibooks recipes. Counted from the files, so it follows every data run; (0, 0) when nothing is there."""
+    import pyarrow.parquet as pq
+    recipes, countries = 0, set()
+    for name in RECIPE_FILES:
+        path = DATA / name
+        if path.exists():
+            recipes += pq.ParquetFile(path).metadata.num_rows
+            if "origin_country" in pq.read_schema(path).names:
+                countries |= set(pd.read_parquet(path, columns=["origin_country"])["origin_country"].dropna())
+    wikibooks = ROOT / "data" / "knowledge" / "wikibooks_recipes.jsonl"
+    if wikibooks.exists():
+        with wikibooks.open(encoding="utf-8") as f:
+            recipes += sum(1 for line in f if line.strip())
+    return recipes, len(countries - {"Unknown"})
+
+
 def landing() -> None:
     """What people see first (docs/plans/LANDING_PAGE.md, option A): the promise, one button into the app, how it
     works and how we check, drawn before the recipes load. The chef's "catch" is a fixed, reviewed fact from the
@@ -1704,6 +1724,13 @@ def landing() -> None:
         if count := dishes_in_app():
             st.markdown(f"**Right now the app works with {count:,} dishes** from around the world, each with its "
                         "sources, so the chef can tell you what a dish is and where it comes from.")
+        recipes, countries = recipes_in_app()
+        if recipes:
+            shared = ((" Every one comes from a source we are free to share, credited in [our sources list]"
+                       "(https://github.com/Chloe-Tu2/The-EverFlavor-AI/blob/main/docs/sources.md).")
+                      if DATA_STATUS["edition"] == "demo" else "")
+            st.markdown(f"**{recipes:,} recipes from {countries} countries** are checked for you, ingredient by "
+                        f"ingredient.{shared}")
         if cov := world_coverage():
             st.markdown(f"**{cov['with_a_dish']} of {cov['members']} UN member states** have a dish in the app, with "
                         f"{cov['places_with_a_dish']} of the {cov['places']} countries and territories we count. "
@@ -1712,7 +1739,8 @@ def landing() -> None:
                               "family, a cuisine description and a food history, then regional styles and more."))
         with st.expander("How we check"):
             st.markdown(
-                "- **What we check:** about 290,000 recipes from open and research datasets, each checked ingredient "
+                f"- **What we check:** {recipes_in_app()[0]:,} recipes from open "
+                + ("" if DATA_STATUS["edition"] == "demo" else "and research ") + "datasets, each checked ingredient "
                 "by ingredient against allergen lists from the US, the EU and UK, Canada, Australia and New Zealand, "
                 "Japan and South Korea.\n"
                 "- **Safety is decided in the code, not by the AI.** The rules decide what is safe; the AI chef only "
