@@ -3,6 +3,7 @@ meat are always cooked through, a steak is cooked to the diner's liking with the
 a soup or stew is cooked through, a raw dish gets the higher-risk note, and broths or sauces are not raw meat."""
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
@@ -16,7 +17,7 @@ def kinds(name: str, ingredients: list[str]) -> list[str]:
 def test_values_come_from_the_fda_table() -> None:
     t = table()
     assert (t["poultry"]["min_f"], t["ground_meat"]["min_f"], t["whole_cut"]["min_f"]) == ("165", "160", "145")
-    assert t["whole_cut"]["rest_minutes"] == "3" and "fda.gov" in t["poultry"]["url"]
+    assert t["whole_cut"]["rest_minutes"] == "3" and urlparse(t["poultry"]["url"]).hostname == "www.fda.gov"
     assert (celsius(165), celsius(160), celsius(145)) == (74, 71, 63)
 
 

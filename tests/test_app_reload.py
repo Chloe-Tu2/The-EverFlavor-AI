@@ -5,6 +5,7 @@ second session deleted the everflavor modules while the first was still importin
 "these copies are fresh" was only set after all the imports. Now the check, the clean-up and the stamp happen
 under one lock, before any `from everflavor... import`.
 """
+import importlib
 import re
 import sys
 import threading
@@ -23,6 +24,7 @@ def test_the_stamp_is_set_under_the_lock_before_any_project_import():
     assert lock < purge < stamp < first_import.start()
     assert SOURCE.count("_app_stamp\"] = ") == 1   # set once, not again after the imports
     assert '.rglob("*.py")' in SOURCE              # files in subfolders (domain/) count too
+    assert purge < SOURCE.index("importlib.invalidate_caches()") < stamp   # a file new since the last load is found
 
 
 def test_the_reload_block_survives_sessions_running_at_once():
@@ -32,7 +34,7 @@ def test_the_reload_block_survives_sessions_running_at_once():
     errors: list[BaseException] = []
 
     def run_block(stamp_shift: float) -> None:
-        names = {"ROOT": ROOT, "sys": sys, "threading": threading}
+        names = {"ROOT": ROOT, "sys": sys, "threading": threading, "importlib": importlib}
         exec(block.replace("default=0.0)", f"default=0.0) + {stamp_shift}"), names)   # noqa: S102 - the app's own block
 
     def session() -> None:

@@ -18,6 +18,7 @@ import ast
 import base64
 import hashlib
 import html
+import importlib
 import json
 import random
 import re
@@ -48,6 +49,9 @@ with sys.__dict__.setdefault("_everflavor_import_lock", threading.Lock()):
     if sys.modules.get("everflavor") is not None and getattr(sys.modules["everflavor"], "_app_stamp", None) != _SRC_STAMP:
         for _name in [m for m in sys.modules if m == "everflavor" or m.startswith("everflavor.")]:
             del sys.modules[_name]
+        # Python remembers each folder's file list: without this, a module added by the deploy (a new file in
+        # src/everflavor) is not found (ModuleNotFoundError on the live site, 2026-12-03)
+        importlib.invalidate_caches()
     import everflavor as _everflavor_package  # the package itself, so the stamp goes on this fresh copy
 
     vars(_everflavor_package)["_app_stamp"] = _SRC_STAMP   # these copies match the files on disk now
@@ -70,7 +74,7 @@ from themes import (  # app/themes.py: each kitchen's page colors
 )
 from updates import UPDATES  # app/updates.py: the What's new notes
 
-from everflavor import __version__, saved_recipes, waiter
+from everflavor import __version__, ingredient_check, saved_recipes, waiter
 from everflavor.calories import nutrition_estimate, usda_portions
 from everflavor.chat import ChatReply, suggested_questions
 from everflavor.chat import chat as chef_chat
@@ -370,6 +374,7 @@ div[data-baseweb="input"] input, textarea, div[data-baseweb="select"] * {{ color
 [data-testid="stTab"][data-key="0"] p::before {{ background-image: url('{art("icon_find")}'); }}
 [data-testid="stTab"][data-key="1"] p::before {{ background-image: url('{art("icon_check")}'); }}
 [data-testid="stTab"][data-key="2"] p::before {{ background-image: url('{art("icon_map")}'); }}
+[data-testid="stTab"][data-key="3"] p::before {{ background-image: url('{art("icon_camera")}'); }}
 [data-testid="stTab"] p {{ font-size: var(--fs-3); }}
 /* The "I can't eat" tabs (Allergies, Foods I don't eat): plain and small, without the main tabs' icons and card */
 [class*="st-key-food-tabs"] [data-testid="stTabs"], .st-key-dish-tabs [data-testid="stTabs"] {{ background: none; border: none; box-shadow: none; padding: 0; }}
@@ -2185,7 +2190,7 @@ set_profile = [*map(nice, avoid), *map(nice_diet, diets), *(["vegetarian"] if ve
 st.markdown(f'<button class="open-profile" type="button">Your profile: '
             f'{html.escape(", ".join(set_profile)) if set_profile else "nothing set yet"} · edit</button>',
             unsafe_allow_html=True)
-find_tab, check_tab, map_tab = st.tabs(["Find recipes", "Check my recipe", "Map: Houston"])
+find_tab, check_tab, map_tab, fresh_tab = st.tabs(["Find recipes", "Check my recipe", "Map: Houston", "Ingredient check"])
 
 with find_tab:
     pool: pd.DataFrame = recipes
@@ -2603,6 +2608,62 @@ with map_tab:
         hidden = len(rows) - len(named_rows)
         if hidden:
             st.caption(f"{hidden:,} places have no name in OpenStreetMap: they are on the map but not in the list.")
+
+with fresh_tab:
+    # Ingredient check (testing): a photo -> what it shows (CLIP, a suggestion) -> how fresh it looks (notebook 05's
+    # models). everflavor.ingredient_check decides the verdict; the page only shows it. The photo stays in memory.
+    st.markdown("**Is this ingredient good to use?**")
+    st.warning("Testing phase: this check is still being tested. Its accuracy can vary and the AI can make mistakes. "
+               "It only judges how the food looks in the photo, never whether it is safe to eat.")
+    ok, why = ingredient_check.available()
+    if not ok:
+        st.info(f"The ingredient check is not available here: {why}. It runs on a computer with the full project.")
+    else:
+        st.caption("Take a photo or upload one: one item, close up, in good light. For fish, photograph its eye. "
+                   "Checks for now: " + ", ".join(i for i in ingredient_check.ITEMS if i != "fish eye")
+                   + " and fish. The photo is not saved or sent anywhere.")
+        shot = st.camera_input("Take a photo", key="fresh-camera")
+        upload = st.file_uploader("Or upload a photo", type=["jpg", "jpeg", "png", "webp"], key="fresh-upload")
+        photo = shot or upload
+        if photo is not None:
+            from PIL import Image, UnidentifiedImageError
+            try:
+                image = Image.open(photo)
+                image.thumbnail((1024, 1024))   # enough for both models; a huge upload stays small in memory
+            except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
+                st.error("That file could not be read as a photo.")
+                image = None
+            if image is not None:
+                picture, answer = st.columns([2, 3])
+                picture.image(image, width="stretch")
+                with answer:
+                    with st.spinner("Looking at the photo..."):
+                        guess = ingredient_check.guess_item(image)
+                    names = list(ingredient_check.ITEMS)
+                    first = guess[0][0] if guess else None
+                    if guess:
+                        st.caption("It looks like: " + ", ".join(f"{n} ({p:.0%})" for n, p in guess)
+                                   + ". A guess by AI: correct it below if it is wrong.")
+                    item = st.selectbox("What is it?", [*names, "something else"], key="fresh-item",
+                                        index=names.index(first) if first in names else len(names))
+                    if item == "something else":
+                        st.info("The check knows only the fruits, vegetables and fish listed above for now; meat "
+                                "and bread wait for their photo sets.")
+                    else:
+                        with st.spinner("Checking how fresh it looks..."):
+                            seen = ingredient_check.look(image, ingredient_check.ITEMS[item])
+                        severity = {"fresh": "clear", "aging": "moderate", "spoiled": "major", "unsure": "info"}
+                        badge(st, f"sign_{severity[seen.verdict]}", f"{seen.title}.",
+                              "safe" if seen.verdict == "fresh" else "warn")
+                        st.markdown(seen.advice)
+                        for state in ("fresh", "aging", "spoiled"):
+                            st.progress(seen.shares[state], text=f"{state.capitalize()}: {seen.shares[state]:.0%}")
+                        if not seen.seeds_agree:
+                            st.caption("The three models behind this check disagree on this photo.")
+                        st.caption(f"{seen.note} Tested on {seen.scores['photos']:,} {seen.group} photos from the "
+                                   f"training sets: {seen.scores['macro_f1']:.0%} macro F1, "
+                                   f"{seen.scores['spoiled_called_fresh']:.1%} of spoiled food called fresh. Your "
+                                   "kitchen photos may score lower.")
 
 # ---------- Chat with the chef (docs/plans/CHEF_CHAT.md step 2): a button above Walter's ----------
 # The back end (everflavor.chat) decides everything: the page only draws its replies. The chat lives in this tab's
