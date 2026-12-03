@@ -1,0 +1,380 @@
+{
+ "by": "scripts/knowledge/link_check.py",
+ "built_on": "2026-12-02",
+ "numbers": {
+  "dish_articles_checked": 3869,
+  "dish_articles": {
+   "ok": 3867,
+   "redirects elsewhere": 2
+  },
+  "dishes_without_an_article_link": 0,
+  "recipe_links_with_a_link": {
+   "huggingface": 37823,
+   "themealdb": 557
+  },
+  "recipe_links_sampled": {
+   "huggingface": {
+    "ok": 102,
+    "refused the check (403, 429)": 26,
+    "error or unreachable": 12,
+    "redirected away": 6,
+    "gone (404, 410)": 4
+   },
+   "themealdb": {
+    "ok": 131,
+    "refused the check (403, 429)": 4,
+    "gone (404, 410)": 7,
+    "error or unreachable": 2,
+    "redirected away": 6
+   }
+  }
+ },
+ "dead_dish_articles": [],
+ "redirects_elsewhere": [
+  {
+   "from": "Jerusalem bagel",
+   "to": "Jerusalem ka'ak"
+  },
+  {
+   "from": "Kati roll",
+   "to": "Kathi roll"
+  }
+ ],
+ "dead_or_away_recipe_links": [
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/jeff-mauro/corned-beef-hash-brown-muffaletta-11153921",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://food52.com/recipes/32736-pandan-sugar-cookies",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://tastykitchen.com/recipes/drinks/rosemary-citrus-spritzer/",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/chocolate-orange-hot-cross-buns-18774428",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.biggirlssmallkitchen.com/2010/12/baking-for-others-cookie-cake-for-j.html",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/grandma-maronis-meatballs-100-year-old-recipe-recipe-1950417",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.bigoven.com/recipe/Pork-Medallions-with-Rosemary-and-Mushrooms/159131",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://naturallyella.com/2010/03/01/616/",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.kraftrecipes.com/community/recipe-exchange/UserRecipeDisplay.aspx?group_id=1&user_recipe_id=314647",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.food52.com/recipes/6738_mint_chocolate_harbor_bars",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.ibreatheimhungry.com/2014/11/pork-tomato-soup-low-carb-gluten-free.html",
+   "state": "dead (404)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://mystircrazykitchen.com/recipe-low-carb-philly-cheesesteaks/",
+   "state": "dead (409)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.foodista.com/recipe/QFXJP8X7/double-boiled-winter-melon-soup",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://recipes.sparkpeople.com/recipe-detail.asp?recipe=1892033",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.foodrepublic.com/2012/08/08/15-for-a-canned-tuna-fish-sandwich-its-special-tuna-fish/",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.myrecipes.com/extracrispy/this-3-ingredient-banana-bread-recipe-is-almost-too-easy",
+   "state": "dead (404)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://hungrybynature.com/prosciutto-wrapped-cod/",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/fried-chicken-banh-mi-18315478",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://tasteofsunsugar.com/?p=190",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/ree-drummond/quinoa-with-buttery-roasted-vegetables-3294214",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://eatsmarter.com/recipes/swordfish-steaks-with-ratatouille",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/alton-brown/indian-rice-pudding-recipe-1943299",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/daisy-martinez/steamed-mussels-with-corn-and-tomatoes-chorros-a-la-chalaca-recipe-1948579",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://recipes.sparkpeople.com/recipe-detail.asp?recipe=2392346",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://mamamommymom.com/fried-italian-herb-macaroni-a-hearty-weeknightsupper-featuring-sauteexpress/",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://recipes.sparkpeople.com/recipe-detail.asp?recipe=2788367",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.bigoven.com/recipe/irish-steak-and-guinness-pie/1123241",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/pork-rub-recipe-2108636",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.dropthesugar.com/gluten-free-coconut-flour-bread/",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/farro-and-corn-salad-recipe-2119982",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.cookstr.com/recipes/italian-american-tomato-sauce",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://food52.com/recipes/26695-b-steeya-in-phyllo-cups",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.cookstr.com/recipes/chicken-in-saffron-stew",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.recipezazz.com/recipe/flatbread-appetizer-28796",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://food52.com/recipes/26955-detox-broccoli-bean-salad",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodandwine.com/recipes/miso-carrot-dressing",
+   "state": "dead (410)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.allysonkramer.com/2013/10/apple-pie-parfaits/",
+   "state": "redirected away"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://food52.com/recipes/34839-black-tea-cake-with-bramble-jam-and-lemon-buttercream",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://foodpair.com/recipes/honey-yogurt-waffles-1",
+   "state": "dead (502)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://food52.com/recipes/32789-dutch-baby-with-cranberry-orange-compote",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/tyler-florence/spinach-and-three-cheese-calzone-recipe-1938743",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.foodnetwork.com/recipes/caramelized-apple-flan-recipe2-1910668",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.busylizziecooks.com/moroccan-chicken-slow-cooker-recipe/",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://www.thekitchn.com/snookumss-okra-soup-recipe-23501770",
+   "state": "dead (403)"
+  },
+  {
+   "source": "huggingface",
+   "url": "https://kitchen.nine.com.au/recipes/mushroom-and-onion-sausage-buns/3d7b9e1c-2e5e-4a95-95d3-b32bee84005b",
+   "state": "dead (404)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.foodista.com/recipe/2BMH4VWN/poached-pear-halves",
+   "state": "dead (429)"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.bigoven.com/recipe/No-Bake-Energy-Bites/368240",
+   "state": "unreachable"
+  },
+  {
+   "source": "huggingface",
+   "url": "http://www.lemonsandlaughs.com/paleo-pollock-montreal/",
+   "state": "unreachable"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://realfood.tesco.com/recipes/cajun-spiced-fish-tacos.html",
+   "state": "dead (403)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.recipesfromcostarica.com/recipes",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.recipesfromcostarica.com/recipes",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.recipesfromcostarica.com/recipes",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.munchery.com/blog/the-ten-iconic-dishes-of-argentina-and-how-to-cook-them-at-home/",
+   "state": "unreachable"
+  },
+  {
+   "source": "themealdb",
+   "url": "http://allrecipes.co.uk/recipe/29578/chicken-katsu-curry.aspx",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "http://allrecipes.co.uk/recipe/5392/jamaican-oxtail-with-broad-beans.aspx",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.delicious.com.au/recipes/finally-recipe-worlds-top-selling-burger-big-mac/5221ee4a-279e-4a0b-8629-f442dc46822e",
+   "state": "dead (403)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://cookpad.com/eng/recipes/16275721?ref=search&search_term=saudi+arabia",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "http://www.hemsleyandhemsley.com/recipe/chocolate-avocado-mousse/",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://sueandgambo.com/pages/chicken-congee",
+   "state": "unreachable"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.ourcayman.ky/en-us/about/more-about-cayman/recipes",
+   "state": "dead (403)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.ourcayman.ky/en-us/about/more-about-cayman/recipes",
+   "state": "dead (403)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.tastemade.com/videos/beavertails",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.recipesfromcostarica.com/recipes",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.recipesfromcostarica.com/recipes",
+   "state": "dead (404)"
+  },
+  {
+   "source": "themealdb",
+   "url": "http://allrecipes.co.uk/recipe/43723/keleya-zaara-tunisian-lamb-with-saffron.aspx",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "http://allrecipes.co.uk/recipe/16067/tunisian-orange-cake.aspx",
+   "state": "redirected away"
+  },
+  {
+   "source": "themealdb",
+   "url": "https://www.holland.com/global/tourism/information/traditional-dutch-food/bitterballen.htm",
+   "state": "dead (404)"
+  }
+ ]
+}

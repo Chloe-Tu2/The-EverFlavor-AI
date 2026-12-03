@@ -16,6 +16,11 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Link accuracy audit** (2026-12-02, recipe accuracy charter): all 3,869 dishes' main Wikipedia links checked
+  through the API (3,867 fine, 2 redirect to a renamed article for a person to judge), and a random sample of
+  150 recipe links per source, status only: Hugging Face 102 fine, 4 gone, 6 redirected away, 26 refused the
+  check; TheMealDB 131 fine, 7 gone, 6 redirected away. No link changed.
+
 - **Recipe provenance and stated temperatures** (2026-12-02, recipe accuracy charter): every one of our
   291,755 recipes is traced to a source row (licence, version, evidence tier, review status) in
   `data/reference/recipe_sources.csv`; 253,375 have no link of their own (Food.com and CulinaryDB give none),
