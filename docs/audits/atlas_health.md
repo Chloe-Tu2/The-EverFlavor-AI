@@ -1,4 +1,4 @@
-# Atlas health (2026-12-02)
+# Atlas health (2026-12-03)
 
 The five measures, the atlas debt and release readiness, from `scripts/knowledge/atlas_health.py` (metrics built 2026-11-30). **Audit only.** Start a session with [curator_handoff.md](curator_handoff.md); what to review first: [review_impact.md](review_impact.md).
 
@@ -8,7 +8,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 - UN members: 163 of 193
 - Atlas debt: 3.1 per country
 - Story debt: 26 countries
-- Recipe debt: 19,908 parts; 0 complete recipes
+- Recipe debt: 19,572 parts; 12 complete recipes
 - Campaign: Q1. Regional source discovery
 - Blocked by: source (a second free regional source (Wikidata links few dishes, item 36))
 
@@ -35,7 +35,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 
 ## Recipe debt
 
-From [recipe_debt.md](recipe_debt.md): 19,908 missing recipe parts of 27,083 (seven per dish; a dish with no recipe owes all seven). 1,649 of 3,869 dishes have a recipe, 0 are complete (level 5 or 6); average score 71.0%, 0 dishes at 90% or more, 272 under 50%. Under the recipe accuracy charter (2026-12-02) lowering it comes before adding dishes.
+From [recipe_debt.md](recipe_debt.md): 19,572 missing recipe parts of 27,083 (seven per dish; a dish with no recipe owes all seven). 1,712 of 3,869 dishes have a recipe, 12 are complete (level 5 or 6); average score 63.1%, 14 dishes at 90% or more, 211 under 50%. Under the recipe accuracy charter (2026-12-02) lowering it comes before adding dishes.
 
 ### Regions with the most debt per country
 

@@ -30,6 +30,7 @@ Writes data/knowledge/quality/recipe_debt.json (per dish: the gaps of its best r
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from datetime import date
@@ -43,6 +44,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from quality_reports import save_md, table
 from recipe_dish_links import match_recipes
+from wikibooks_cookbook import minutes
 
 KNOW = ROOT / "data" / "knowledge"
 DATA = ROOT / "data" / "processed"
@@ -57,7 +59,11 @@ MAX_SERVINGS = 50
 MAX_PREP_MINUTES = 48 * 60
 MAX_COOK_MINUTES = 72 * 60
 REVIEWED_SOURCES: set[str] = set()   # recipe sources a person has reviewed (level 6): none yet, review item 44
-BANDS = [(90, 100, "90-100%"), (70, 89, "70-89%"), (50, 69, "50-69%"), (0, 49, "under 50%")]
+WEIGHTS = {"missing ingredients": 20, "missing measurements": 20, "missing steps": 20, "missing servings": 10,
+           "missing prep time": 10, "missing cook time": 10, "missing source link": 10}   # foundation-first brief
+BANDS = [(90, 100, "Complete (90-100)"), (70, 89, "Strong (70-89)"), (50, 69, "Partial (50-69)"),
+         (30, 49, "Weak (30-49)"), (0, 29, "Stub (0-29)")]
+WIKIBOOKS = KNOW / "wikibooks_recipes.jsonl"   # wikibooks_cookbook.py: adopted under review item 44
 
 
 def dish_debt(gaps: list[str]) -> int:
@@ -106,13 +112,18 @@ def recipe_gaps(df: pd.DataFrame) -> pd.DataFrame:
     servings_bad = servings.notna() & ((servings <= 0) | (servings > MAX_SERVINGS))
     prep_bad = prep.notna() & ((prep <= 0) | (prep >= MAX_PREP_MINUTES))
     cook_bad = cook.notna() & ((cook < 0) | (cook >= MAX_COOK_MINUTES))
+    measured = df["measured"].fillna(False).astype(bool) if "measured" in df else pd.Series(False, index=df.index)
+    # Review item 44 (med27-coder, 2026-12-03): a total time the source gives counts for prep and cook when the
+    # source does not split it; the split is never worked out
+    minutes = pd.to_numeric(df["minutes"], errors="coerce") if "minutes" in df else pd.Series(float("nan"), index=df.index)
+    total = minutes.between(1, MAX_PREP_MINUTES + MAX_COOK_MINUTES) & prep.isna() & cook.isna()
     out = pd.DataFrame({
         "missing ingredients": names.map(len) == 0,
-        "missing measurements": ~df.source.isin(MEASURED_SOURCES),
+        "missing measurements": ~(df.source.isin(MEASURED_SOURCES) | measured),
         "missing steps": df.instructions.fillna("").astype(str).str.strip().str.len() < 40,
         "missing servings": servings.isna() | servings_bad,
-        "missing prep time": prep.isna() | prep_bad,
-        "missing cook time": cook.isna() | cook_bad,
+        "missing prep time": (prep.isna() & ~total) | prep_bad,
+        "missing cook time": (cook.isna() & ~total) | cook_bad,
         "missing source link": df.url.isna() | (df.url.astype(str).str.strip() == ""),
         "duplicate ingredients": names.map(lambda n: len(n) != len(set(n))),
         "servings out of range": servings_bad,
@@ -120,7 +131,7 @@ def recipe_gaps(df: pd.DataFrame) -> pd.DataFrame:
         "cook time out of range": cook_bad,
     }, index=df.index)
     out["level"] = [recipe_level(r, src) for r, src in zip(out.to_dict("records"), df.source, strict=True)]
-    out["score"] = (100 * (1 - out[PARTS].mean(axis=1))).round(0).astype(int)
+    out["score"] = (100 - sum(out[g].astype(int) * w for g, w in WEIGHTS.items())).astype(int)
     return out
 
 
@@ -136,6 +147,29 @@ def recipe_level(gaps: dict, source: str) -> int:
     return 6 if source in REVIEWED_SOURCES and not gaps["missing source link"] else level
 
 
+def wikibooks_rows() -> pd.DataFrame:
+    """The adopted Wikibooks recipes (review item 44) as rows like ours, one per page and atlas dish. Servings and
+    times stay as written in the recipe file; here a range is checked against the limits by the number it starts
+    with (servings) or the one the page states last (times), only to see that it is a real value."""
+    if not WIKIBOOKS.exists():
+        return pd.DataFrame()
+    rows = []
+    with WIKIBOOKS.open(encoding="utf-8") as f:
+        for r in map(json.loads, f):
+            serves = re.search(r"\d+", r["servings"] or "")
+            written = r["time_written"]
+            for qid in r["qids"]:
+                rows.append({"recipe_id": "wikibooks:" + r["title"], "qid": qid, "source": "wikibooks",
+                             "recipe_name": r["name"], "cuisine_family": None, "ingredient_list": r["ingredients"],
+                             "instructions": " ".join(r["steps"]),
+                             "servings": float(serves.group()) if serves else None, "servings_listed": None,
+                             "minutes": minutes(written["total"]) if written["total"] else None,
+                             "prep_minutes": minutes(written["prep"]) if written["prep"] else None,
+                             "cook_minutes": minutes(written["cook"]) if written["cook"] else None,
+                             "url": r["url"], "measured": r["measured"]})
+    return pd.DataFrame(rows)
+
+
 def main() -> None:
     dishes = {d["qid"]: d for d in (json.loads(line) for line in (KNOW / "dishes.jsonl").open(encoding="utf-8"))
               if d.get("kind") == "dish"}
@@ -148,6 +182,11 @@ def main() -> None:
                                                                         "prep_minutes", "cook_minutes"])
     recipes = recipes.merge(details, on="recipe_id", how="left")
     recipes = recipes[recipes.recipe_id.isin(set(links.recipe_id))].reset_index(drop=True)
+    wb = wikibooks_rows()
+    if not wb.empty:
+        wb = wb[wb.qid.isin(dishes)]
+        links = pd.concat([links[["recipe_id", "qid"]], wb[["recipe_id", "qid"]]], ignore_index=True)
+        recipes = pd.concat([recipes, wb.drop(columns="qid").drop_duplicates("recipe_id")], ignore_index=True)
     gaps = recipe_gaps(recipes)
     recipes["n_gaps"] = gaps[GAPS].sum(axis=1)
     recipes = pd.concat([recipes, gaps], axis=1).merge(links[["recipe_id", "qid"]], on="recipe_id")

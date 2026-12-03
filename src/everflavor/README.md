@@ -30,6 +30,7 @@ add `src/` to the path for you.
 | | `nutrition_quality.py` | Macro labels, nutrient-rich ingredients (notebook 07) |
 | | `calories.py` | Calorie calculator: ingredient lines to grams to calories |
 | | `cooking.py` | Cooking methods and fats (notebook 02) |
+| | `doneness.py` | Safe cooking temperatures (`cautions`): which raw meat, fish or shellfish a recipe holds and the FDA's safe minimum for it (`data/reference/safe_temperatures.csv`): poultry and ground meat always cooked through, a steak cooked to taste with the minimum beside it, red meat in a soup or stew cooked through, a raw dish with the higher-risk note; cautions only, nothing hidden |
 | | `cooking_time.py` | Cook-time estimates for recipes without a time (`estimate_minutes`, `time_label`): gradient boosting on the times in the steps and similar Food.com names; `minutes_source` says "recipe" or which estimate, real times are never replaced |
 | | `knowledge.py` | Pairings, substitutions, shelf life, names (notebook 04) |
 | | `dish_knowledge.py` | The waiter's dish knowledge (0.6.3): tidies the collected facts (sources' words only), sorts them by topic, writes one page per country (notebook 11) |

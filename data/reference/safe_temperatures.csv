@@ -1,0 +1,7 @@
+kind,food,min_f,rest_minutes,sign_without_thermometer,source,url
+poultry,"Poultry (ground, parts, whole, and stuffing)",165,0,,FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+ground_meat,Ground meat,160,0,,FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+whole_cut,"Beef, pork, veal and lamb (chops, roasts, steaks)",145,3,,FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+fish,Fin fish,145,0,flesh is opaque and separates easily with a fork,FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+shellfish,"Shrimp, lobster, crabs, clams, oysters, mussels, scallops",,0,"shrimp, lobster and crab flesh is pearly and opaque, clam, oyster and mussel shells open, and scallops are milky white or opaque and firm",FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+leftovers,Leftovers and casseroles,165,0,,FDA Safe Food Handling (2024-03-05),https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
