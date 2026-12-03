@@ -19,7 +19,7 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 
 | File | What is in it |
 |---|---|
-| [app.py](app.py) | The page: welcome, sidebar profile, Find recipes, World Explorer, the dish page, Check my recipe, Map: Houston, Settings, the bell |
+| [app.py](app.py) | The page: welcome, sidebar profile, Find recipes (with the World Explorer pickers), the dish page, Check my recipe, Map: Houston, Settings, the bell |
 | [kitchen_scene.html](kitchen_scene.html) | The living kitchen behind the page: light by the hour, taps, leaves, steam |
 | `static/` | Files Streamlit serves at `app/static/`; the app copies the kitchen scenes into `static/scenes/` (not committed) so the browser fetches each kitchen once |
 | [chef_lines.py](chef_lines.py) | What the chefs say: greetings, small talk and quotes, each with its source |
@@ -32,15 +32,15 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 | Part | Back end (`src/everflavor`) |
 |---|---|
 | Sidebar profile, in four groups, each rule strict, avoid, warn or ignore | `restrictions`, `confidence.ProfileResponse`, `safety.UserProfile` |
-| **Find recipes**, Browse by region, Explore by place | `recommend`, `taxonomy` |
+| **Find recipes**: the search box | `recommend`, `taxonomy` |
 | The dish page: name, steps, cookware, times, nutrition | `dish_names`, `dish_steps`, `cooking_time`, `calories` |
-| **World Explorer**: region, sub-region, area, country (UN M49, with our food regions), then the country's dishes by family and a dish's recipes | `taxonomy.load_world_tree` and `world_picker` (`data/reference/world_tree.csv`), `domain.GraphRecommendationService.dishes_at`; each recipe through `recommend.baseline_recommend` with the whole profile, as in Find recipes |
+| **World Explorer pickers** in Find recipes: region, sub-region, area, country (UN M49, with our food regions), then one of the country's dishes by family; the pick narrows Find recipes | `taxonomy.load_world_tree` and `world_picker` (`data/reference/world_tree.csv`), `domain.GraphRecommendationService.dishes_at`; each recipe through `recommend.baseline_recommend` with the whole profile, as in Find recipes |
 | The waiter (Walter or Nathalie) | `waiter`, with the facts in `data/knowledge/` |
 | Chat with the waiter (his one bubble in the corner, below the dish story) | `chat.chat`: the gate decides, the page only draws the reply; nothing is saved |
 | **Check my recipe**: findings with a pixel sign and how sure we are; the nutrition estimate | `recipe_check`, `restrictions.assess`, `confidence`, `preparation`, `calories.nutrition_estimate` |
 | A local model's friendly words for a problem (only shown if they match the gate) | `llm.check_and_explain`, `llm.choose_model` (`llama3.2` with Ollama; plain sentences without it) |
 | **Map: Houston** and "Where to buy" | `places` (each claim with its evidence), `stores` |
-| Dish family, Versions, More like this (About this dish); the family line on each search result; "Dishes from ..." in Explore by place | `domain.FoodGraph`, `domain.GraphRecommendationService` (notebook 15's Wikidata families, the Food Taxonomy) |
+| Dish family, Versions, More like this (About this dish); the family line on each search result; the Dish picker (a country's dishes by family) | `domain.FoodGraph`, `domain.GraphRecommendationService` (notebook 15's Wikidata families, the Food Taxonomy) |
 | My Cookbook (saved recipes) | `saved_recipes` (this browser only) |
 
 The severity signs are pixel art from `design/pixel-art/make_pixel_art.py` (`sign_*.png`), not emoji.
