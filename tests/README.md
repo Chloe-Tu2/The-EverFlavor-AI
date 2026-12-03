@@ -31,6 +31,7 @@ are (about 30 seconds) and is skipped on GitHub. Run it after rerunning a notebo
 | `test_world_tree.py` | The World Explorer's tree: every taxonomy country placed once, the M49 names match the database seed, places the taxonomy lacks kept with no food region, food regions nested under M49 in the picker |
 | `test_recipe_debt.py` | The recipe debt audit: each part checked on its own, levels 0 to 6 each needing the ones below, the score, out-of-range servings and times counted as missing and flagged, only levels 5 and 6 complete |
 | `test_wikibooks_cookbook.py` | The Wikibooks Cookbook audit: a page read as written, a range of servings kept as a range, two disagreeing templates listed as a conflict, the measured rule |
+| `test_walter_recipe_gaps.py` | Walter's recipe knowledge audit: each recipe question answered only from the best recipe's sourced fields; no recipe, no answer |
 | `test_graph_services.py` | The services on the Food Graph: every suggestion with its reason and evidence; a place's dishes by origin, never a food or drink, never a dish whose origin is elsewhere; the waiter's sentences only repeat the graph; cookbook groups; map places by cuisine tag and kind of shop |
 | `test_domain.py` | The phase 1 entities: dish ids, a recipe owns its lines but no flags, ingredient risks with their confidence, place claims, dish families and related dishes, every table loads |
 | `test_safety.py` | User profile, the gate, same answer as the dataset filter |

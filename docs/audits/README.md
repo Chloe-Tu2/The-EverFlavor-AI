@@ -13,6 +13,7 @@ the app; any change it suggests is a separate step with its own tests and, where
 | [culinary_regions.md](culinary_regions.md) | Regions below a country, and indigenous foodways |
 | [recipe_debt.md](recipe_debt.md) | Recipe completion phase 0: per atlas dish, whether one linked recipe has ingredients, measurements, steps, servings, a source time and a link (review item 44) |
 | [wikibooks_cookbook.md](wikibooks_cookbook.md) | Review item 44 evidence: what the official Wikibooks Cookbook dump (CC BY-SA) could add to our recipes: measured pages, steps, servings, times, temperatures, matches to atlas dishes, pages that contradict themselves. Nothing adopted |
+| [walter_recipe_gap_report.md](walter_recipe_gap_report.md) | Walter's recipe knowledge: per atlas dish, can he answer from sourced data the ingredients, how much of each, servings, how long, variations, similar dishes and the region that cooks it; the countries he knows least about and the queue to fill |
 | [recipe_quality.md](recipe_quality.md) | What each recipe has and lacks (steps, servings, time, nutrition, country, photo, link), by source |
 | [graph_assets.md](graph_assets.md) | The waiter's context, discovery paths and map preparation read off the Food Graph |
 | [dish_completeness_report.md](dish_completeness_report.md) | Rich, fair and thin dishes today, how many move up once the approved images are fetched, and what keeps the rest from rich |

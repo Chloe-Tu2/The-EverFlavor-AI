@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Walter's recipe knowledge audit and recipe debt in atlas health** (2026-12-02, recipe accuracy charter):
+  for each atlas dish, which of seven cook's questions Walter can answer from sourced data (ingredients 1,649
+  dishes, servings 1,286, how long 1,377, how much of each 0, variations 944), the countries he knows least
+  about, and the queue to fill. Atlas health now reports the recipe debt, complete recipes and the average
+  score in its headline and history; the scoreboard lists campaign R, Recipe completion.
+
 - **Recipe debt in numbers and the Wikibooks Cookbook audit** (2026-12-02, recipe accuracy charter): the recipe
   debt audit now gives one total (19,908 missing parts over 3,869 dishes, seven parts each), the average score
   (71% for the 1,649 dishes with a recipe), score bands, and the debt per country and per cuisine family. A new

@@ -41,7 +41,7 @@ DEBTS = list(WEIGHTS)
 CLAUDE_GAPS = ["no story", "weak Walter", "no family", "one dish only"]   # photos need a person; regions a source
 LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")   # a Markdown link, kept as its text
 TARGETS_1_0 = {"world culinary coverage (%)": 60, "Africa coverage (%)": 50, "Oceania coverage (%)": 35}
-LOWER_IS_BETTER = ("atlas debt", "debt per country", "debt: ", "review items open")
+LOWER_IS_BETTER = ("atlas debt", "debt per country", "debt: ", "review items open", "recipe debt")
 
 
 def git(*args: str) -> str:
@@ -187,6 +187,8 @@ def main() -> None:
         by_region[f"{r['continent']} / {r['subregion']}"].append(r["debt"])
     regions = sorted(((k, len(v), sum(v), sum(v) / len(v)) for k, v in by_region.items()), key=lambda x: -x[3])
     logged, answered, answered_ids = review_counts()
+    recipes = read(KNOW / "quality" / "recipe_debt.json")   # recipe_debt.py (the recipe accuracy charter)
+    recipe = recipes.get("summary", {})
     tags, tags_done = sheet_counts("indigenous_tags.csv")
     _, facts_done = sheet_counts("focus_review.csv")
     (KNOW / "atlas" / "atlas_debt.json").write_text(json.dumps(
@@ -215,6 +217,15 @@ def main() -> None:
                "few regions within countries yet; that gap needs a source first (Q1 phase 0)."), ""]
     lines += table(["Gap", "Weight", "Countries", "Points"], [[g, WEIGHTS[g], per_gap[g], WEIGHTS[g] * per_gap[g]]
                                                               for g in DEBTS])
+    if recipe:
+        lines += ["", "## Recipe debt", "",
+                  (f"From [recipe_debt.md](recipe_debt.md): {recipe['total_debt']:,} missing recipe parts of "
+                   f"{recipe['debt_if_nothing']:,} (seven per dish; a dish with no recipe owes all seven). "
+                   f"{recipes['with_a_recipe']:,} of {recipes['dishes']:,} dishes have a recipe, "
+                   f"{recipes['recipe_complete']:,} are complete (level 5 or 6); average score "
+                   f"{recipe['average_dish_score']}%, {recipe['at_least_90']:,} dishes at 90% or more, "
+                   f"{recipe['under_50']:,} under 50%. Under the recipe accuracy charter (2026-12-02) lowering it "
+                   "comes before adding dishes.")]
     lines += ["", "### Regions with the most debt per country", ""]
     lines += table(["Region", "Countries", "Debt", "Per country"],
                    [[k, n, s, f"{a:.1f}"] for k, n, s, a in regions[:12]])
@@ -273,12 +284,17 @@ def main() -> None:
                 "Indigenous candidates": tags, "Indigenous candidates reviewed": tags_done,
                 "reviewed cultural facts": facts_done, "review items logged": logged,
                 "review items answered": answered, "review items open": logged - answered,
-                "atlas debt": total, "debt per country": per_country, **{f"debt: {g}": per_gap[g] for g in DEBTS}}
+                "atlas debt": total, "debt per country": per_country, **{f"debt: {g}": per_gap[g] for g in DEBTS},
+                **({"recipe debt": recipe["total_debt"], "dishes with a recipe": recipes["with_a_recipe"],
+                    "recipes complete": recipes["recipe_complete"], "average recipe score": recipe["average_dish_score"]}
+                   if recipe else {})}
     before = record(snapshot)
     campaign, kind, blocker = scoreboard(snapshot, before, per_gap, debt)
     lines[4:4] = ["## Headline", "", f"- Coverage: {snapshot['world culinary coverage (%)']}%",
                   f"- UN members: {snapshot['UN members with a dish']} of 193",
                   f"- Atlas debt: {per_country} per country", f"- Story debt: {per_gap['no story']} countries",
+                  *([f"- Recipe debt: {recipe['total_debt']:,} parts; {recipes['recipe_complete']:,} complete recipes"]
+                    if recipe else []),
                   f"- Campaign: {campaign}", f"- Blocked by: {kind} ({blocker})", ""]
     save_md("atlas_health.md", lines)
     handoff(snapshot, before, now_t, done_of, waiting, debt, per_gap, regions, answered_ids)
@@ -287,6 +303,7 @@ def main() -> None:
 
 # campaign health (med27-coder, 2026-11-25): status, the kind of blocker, Claude's estimate of the gain and confidence
 HEALTH: dict[str, tuple[str, str, str, str]] = {
+    "R. Recipe completion": ("active (charter 2026-12-02)", "review (item 44: the recipe source)", "high", "medium"),
     "Q1. Regional source discovery": ("active", "source", "high", "medium"),
     "F. Southern Africa 50%": ("active", "review (3 empty countries need a person's picks, item 38)", "medium", "medium"),
     "C. Oceania 35%": ("complete (2026-11-25), maintenance", "none; keep above 35%", "none", "high"),
