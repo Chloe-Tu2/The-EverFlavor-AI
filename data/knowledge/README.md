@@ -27,6 +27,13 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
   `docs/audits/graph_assets.md`).
 - `recipe_quality.json`: what the recipes have and lack, by source (counts only), from
   `scripts/knowledge/recipe_quality_audit.py` (`docs/audits/recipe_quality.md`).
+- `mpichi_recipes.parquet`, `myplate_recipes.parquet`, `foodcom_cc0_recipes.parquet`: recipe collections that
+  notebook 01 does not read, with notebook 01's columns and flags, which `scripts/demo_recipes.py` adds to the live
+  site's data (2026-12-03). Mpichi: 157 Congolese recipes, CC BY 4.0 (`scripts/knowledge/mpichi_recipes.py`).
+  USDA MyPlate Kitchen: public domain, read from the Internet Archive (`scripts/knowledge/myplate_recipes.py`).
+  Food.com from the Kaggle set labelled CC0: 124,968 recipes, facts only, no instructions
+  (`scripts/knowledge/kaggle_cc0_recipes.py`). Sources and decisions: `docs/sources.md`,
+  `docs/governance/public_data_policy.md`.
 - `quality/recipe_debt.json`: recipe debt per atlas dish (recipe completion, phase 0): the gaps of its best linked
   recipe (ingredients, measurements, steps, servings, source time, source link), from
   `scripts/knowledge/recipe_debt.py` (`docs/audits/recipe_debt.md`). Counts and dish ids only, no recipe text.

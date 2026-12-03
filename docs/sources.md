@@ -13,11 +13,13 @@ Every dataset the pipeline uses, with its license and how it is accessed. The no
 | US Census Bureau: 2025 ZCTA Gazetteer | <https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html> | Public domain (US government work) | One download; `data/reference/houston_zcta.csv` keeps the 163 ZIP areas in the Greater Houston box (GEOID and centre) | 2025 national file, downloaded 2026-11-23 | the map (store locator) |
 | CulinaryDB (Complex Systems Lab, IIIT-Delhi) | <https://cosylab.iiitd.edu.in/culinarydb/> | CC BY-NC-SA 3.0 (non-commercial, with credit) | Official zip download | `CulinaryDB.zip` as downloaded | 2.4.5 |
 | Mpichi dataset (Congolese recipes, Mpichi / Likeur) | <https://github.com/Likeur/mpichi-dataset> | CC BY 4.0 (with credit: "Mpichi / Likeur", <https://mpichi.likeur.xyz>) | `data/recipes.jsonl` downloaded from the repository (photos not used: each has its own licence) | Version 1.6.0, updated 2026-11-04; read 2026-12-03 | `scripts/knowledge/mpichi_recipes.py` |
+| Food.com - Recipes and Reviews (Kaggle, uploader irkaal; recipes from Food.com) | <https://www.kaggle.com/datasets/irkaal/foodcom-recipes-and-reviews> | CC0-1.0 as labelled by the uploader; Food.com's own terms not checked, so facts only (decided 2026-12-03, docs/governance/public_data_policy.md) | `kaggle datasets download`, `recipes.parquet` | Uploaded 2020-12-28; read 2026-12-03 | `scripts/knowledge/kaggle_cc0_recipes.py` |
+| USDA MyPlate Kitchen (retired January 2026) | <https://web.archive.org/web/2025/https://www.myplate.gov/myplate-kitchen> | Public domain (U.S. government work, 17 U.S.C. 105); each recipe's own Source credit kept, directions only where it is federal | Internet Archive copies, read slowly once (an exception to the no-scraping rule, decided 2026-12-03) | Archived 2025 copies; read 2026-12-03 | `scripts/knowledge/myplate_recipes.py` |
 | TheMealDB | <https://www.themealdb.com> | See the site's terms | Public JSON API (free test key `1`), paced requests | As collected | 2.4.6 |
 
-The live site (`data/demo/`, public in git) carries only the recipes we may share: Hugging Face, CulinaryDB and Mpichi
-(73,305 rows, `scripts/demo_recipes.py`). CulinaryDB's rows there stay under CC BY-NC-SA 3.0, credited to the
-Complex Systems Lab, IIIT-Delhi, for non-commercial use. Food.com and TheMealDB stay off the live site.
+The live site (`data/demo/`, public in git) carries only the recipes we may publish: Hugging Face, CulinaryDB, Mpichi,
+USDA MyPlate Kitchen and the Kaggle CC0 copy of Food.com (facts only), at most 200,000 (`scripts/demo_recipes.py`). CulinaryDB's rows there stay under CC BY-NC-SA 3.0, credited to the
+Complex Systems Lab, IIIT-Delhi, for non-commercial use. Notebook 01's Food.com tables (research use) and TheMealDB stay off the live site.
 
 ## Nutrition and product data
 

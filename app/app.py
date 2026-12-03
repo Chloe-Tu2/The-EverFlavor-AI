@@ -1726,7 +1726,7 @@ def landing() -> None:
                         "sources, so the chef can tell you what a dish is and where it comes from.")
         recipes, countries = recipes_in_app()
         if recipes:
-            shared = ((" Every one comes from a source we are free to share, credited in [our sources list]"
+            shared = ((" Every one comes from a source we may publish, credited in [our sources list]"
                        "(https://github.com/Chloe-Tu2/The-EverFlavor-AI/blob/main/docs/sources.md).")
                       if DATA_STATUS["edition"] == "demo" else "")
             st.markdown(f"**{recipes:,} recipes from {countries} countries** are checked for you, ingredient by "
@@ -1883,7 +1883,7 @@ with settings_spot.container(key="settings"), st.popover("Settings"):
     idea_col.link_button("Suggest a feature", FEEDBACK["idea"], width="stretch")
     with st.expander("Data on this computer"):
         edition = {"full": "the full recipe data (notebook 01)",
-                   "demo": "the shared recipe data (73,305 freely licensed recipes, as on the live site)"}.get(DATA_STATUS["edition"], "none")
+                   "demo": "the shared recipe data (the recipes we may publish, as on the live site)"}.get(DATA_STATUS["edition"], "none")
         st.caption(f"Running on {edition}.")
         for name, adds, how in DATA_STATUS["missing"]:
             st.caption(f"Missing `{name}`: no {adds} ({how}).")
