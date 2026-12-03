@@ -117,6 +117,92 @@ with psycopg.connect(srv.get_uri(), autocommit=True) as conn:
               "update dish_origins set culinary_region_id = (select id from culinary_regions where code = "
               "'ng_north') where place_id = %s", (ghana,))
 
+    print("recipe rules (007-010):")
+    recipe = one(conn, "insert into recipes (dish_id, name) values (%s, 'Jollof rice') returning id", (dish,))
+    other = one(conn, "insert into recipes (name) values ('Fufu') returning id")
+    wikibooks = one(conn, "insert into recipe_sources (recipe_id, source_type, source_tier, source_name, source_url, "
+                          "citation, licence, retrieved_at) values (%s, 'community_recipes', 4, 'Wikibooks Cookbook', "
+                          "'https://en.wikibooks.org/wiki/Cookbook:Jollof_Rice', 'Cookbook:Jollof Rice', "
+                          "'CC BY-SA 4.0', now()) returning id", (recipe,))
+    print("  a Wikibooks source at tier 4: accepted")
+    must_fail(conn, "a recipe site filed as tier 1",
+              "insert into recipe_sources (recipe_id, source_type, source_tier, source_name, retrieved_at) "
+              "values (%s, 'recipe_site', 1, 'x', now())", (recipe,))
+    must_fail(conn, "a recipe source with no retrieval date",
+              "insert into recipe_sources (recipe_id, source_type, source_tier, source_name) "
+              "values (%s, 'community_recipes', 4, 'x')", (recipe,))
+    must_fail(conn, "a recipe value with no source",
+              "insert into recipe_field_sources (recipe_id, field_name, field_value) values (%s, 'servings', '4')",
+              (recipe,))
+    must_fail(conn, "a recipe value citing another recipe's source",
+              "insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+              "values (%s, 'servings', '4', %s)", (other, wikibooks))
+    value = one(conn, "insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+                      "values (%s, 'total_time', '30 minutes', %s) returning id", (recipe, wikibooks))
+    must_fail(conn, "editing a recipe value", "update recipe_field_sources set field_value = '45 minutes' "
+                                              "where id = %s", (value,))
+    must_fail(conn, "deleting a recipe value", "delete from recipe_field_sources where id = %s", (value,))
+    must_fail(conn, "a second current value from the same source",
+              "insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+              "values (%s, 'total_time', '40 minutes', %s)", (recipe, wikibooks))
+    conn.execute("update recipe_field_sources set review_status = 'superseded' where id = %s", (value,))
+    conn.execute("insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+                 "values (%s, 'total_time', '35 minutes', %s)", (recipe, wikibooks))
+    print("  a newer reading beside the superseded one: accepted")
+    ai = one(conn, "insert into recipe_sources (recipe_id, source_type, source_tier, source_name, retrieved_at) "
+                   "values (%s, 'ai_output', 5, 'a model', now()) returning id", (recipe,))
+    conn.execute("insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+                 "values (%s, 'servings', '4', %s)", (recipe, ai))
+    print("  a tier-5 value stored for review: accepted")
+    must_fail(conn, "accepting a tier-5 value",
+              "update recipe_field_sources set review_status = 'accepted' where source_id = %s", (ai,))
+    official = one(conn, "insert into recipe_sources (recipe_id, source_type, source_tier, source_name, "
+                         "retrieved_at) values (%s, 'culinary_institution', 1, 'An institute', now()) returning id",
+                   (recipe,))
+    conn.execute("insert into recipe_field_sources (recipe_id, field_name, field_value, source_id) "
+                 "values (%s, 'total_time', '55 minutes', %s)", (recipe, official))
+    top = conn.execute("select field_value, source_tier from recipe_field_ranked where recipe_id = %s and "
+                       "field_name = 'total_time' order by tier_rank", (recipe,)).fetchall()
+    print("  ranked total times:", top)
+    if top != [("55 minutes", 1), ("35 minutes", 4)]:
+        failures.append("the ranked view should show the tier-1 time first, the tier-4 time kept")
+    if one(conn, "select count(*) from recipe_field_ranked where source_tier = 5"):
+        failures.append("the ranked view must leave out tier-5 values")
+    conflict = one(conn, "insert into recipe_conflicts (recipe_id, field_name, conflict_kind, source_a, source_b, "
+                         "value_a, value_b, minutes_a, minutes_b) values (%s, 'total_time', 'time', %s, %s, "
+                         "'35 minutes', '55 minutes', 35, 55) returning id", (recipe, wikibooks, official))
+    if not one(conn, "select needs_review from recipe_conflicts where id = %s", (conflict,)):
+        failures.append("35 vs 55 minutes (over 50%) should need a review")
+    must_fail(conn, "a conflict needing review closed as kept_both without one",
+              "update recipe_conflicts set status = 'kept_both', resolved_at = now() where id = %s", (conflict,))
+    must_fail(conn, "a conflict resolved with no person's review",
+              "update recipe_conflicts set status = 'resolved', resolved_at = now() where id = %s", (conflict,))
+    must_fail(conn, "a conflict between a source and itself",
+              "insert into recipe_conflicts (recipe_id, field_name, conflict_kind, source_a, source_b, value_a, "
+              "value_b) values (%s, 'servings', 'servings', %s, %s, '4', '6')", (recipe, wikibooks, wikibooks))
+    must_fail(conn, "deleting a conflict", "delete from recipe_conflicts where id = %s", (conflict,))
+    conn.execute("insert into recipe_scores (recipe_id, completeness_score, level) values (%s, 80, 4)", (recipe,))
+    grade = one(conn, "select grade from recipe_scores where recipe_id = %s", (recipe,))
+    print("  a recipe scored 80 at level 4: grade", grade)
+    if grade != "Strong":
+        failures.append(f"a score of 80 should grade Strong, got {grade}")
+    must_fail(conn, "level 5 with a score under 90",
+              "update recipe_scores set level = 5 where recipe_id = %s", (recipe,))
+    must_fail(conn, "level 6 with no review",
+              "update recipe_scores set level = 6, completeness_score = 100 where recipe_id = %s", (recipe,))
+    approval = one(conn, "insert into reviews (review_type, entity_type, entity_id, review_item) values "
+                         "('recipe', 'recipe', %s, 44) returning id", (recipe,))
+    conn.execute("update reviews set status = 'approved', decided_at = now(), reviewer = 'med27-coder' "
+                 "where id = %s", (approval,))
+    must_fail(conn, "level 6 with an open conflict",
+              "update recipe_scores set level = 6, completeness_score = 100, review_id = %s where recipe_id = %s",
+              (approval, recipe))
+    conn.execute("update recipe_conflicts set status = 'resolved', resolved_at = now(), review_id = %s "
+                 "where id = %s", (approval, conflict))
+    conn.execute("update recipe_scores set level = 6, completeness_score = 100, review_id = %s where recipe_id = %s",
+                 (approval, recipe))
+    print("  level 6 after an approved review and the conflict resolved by a person: accepted")
+
     print("down (with data in every table):")
     run_files(conn, DOWNS)
     left = one(conn, "select count(*) from information_schema.tables where table_schema = 'public'")
