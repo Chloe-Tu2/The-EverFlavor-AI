@@ -1,0 +1,66 @@
+{
+ "by": "scripts/knowledge/recipe_provenance.py",
+ "built_on": "2026-12-02",
+ "numbers": {
+  "recipes": 291755,
+  "provenance_missing": 0,
+  "without_own_link": 253375,
+  "with_temperature": 76645,
+  "animal_recipes": 181669,
+  "animal_with_doneness": 2523,
+  "by_tier": {
+   "C": 256430,
+   "D": 35325
+  }
+ },
+ "sources": [
+  {
+   "source": "culinarydb",
+   "name": "CulinaryDB (Complex Systems Lab IIIT-Delhi)",
+   "licence": "CC BY-NC-SA 3.0 (non-commercial with credit)",
+   "tier": "D",
+   "review_status": "not reviewed",
+   "recipes": 35325,
+   "with_link": 0,
+   "with_temperature": 0,
+   "animal_recipes": 21942,
+   "animal_with_doneness": 0
+  },
+  {
+   "source": "foodcom",
+   "name": "Food.com Recipes and User Interactions (Kaggle)",
+   "licence": "See the dataset page (research use)",
+   "tier": "C",
+   "review_status": "not reviewed",
+   "recipes": 218024,
+   "with_link": 0,
+   "with_temperature": 76438,
+   "animal_recipes": 139153,
+   "animal_with_doneness": 2512
+  },
+  {
+   "source": "huggingface",
+   "name": "Hugging Face: recipes-with-nutrition",
+   "licence": "See the dataset page",
+   "tier": "C",
+   "review_status": "not reviewed",
+   "recipes": 37823,
+   "with_link": 37823,
+   "with_temperature": 0,
+   "animal_recipes": 20155,
+   "animal_with_doneness": 0
+  },
+  {
+   "source": "themealdb",
+   "name": "TheMealDB",
+   "licence": "See the site's terms",
+   "tier": "C",
+   "review_status": "not reviewed",
+   "recipes": 583,
+   "with_link": 557,
+   "with_temperature": 207,
+   "animal_recipes": 419,
+   "animal_with_doneness": 11
+  }
+ ]
+}
