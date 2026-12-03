@@ -19,7 +19,7 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 
 | File | What is in it |
 |---|---|
-| [app.py](app.py) | The page: welcome, sidebar profile, Find recipes (with the World Explorer pickers), the dish page, Check my recipe, Map: Houston, Settings, the bell |
+| [app.py](app.py) | The page: welcome, sidebar profile, Find recipes (with the World Explorer pickers), the dish page, Check my recipe, Map: Houston, Ingredient check (testing), Settings, the bell |
 | [kitchen_scene.html](kitchen_scene.html) | The living kitchen behind the page: light by the hour, taps, leaves, steam |
 | `static/` | Files Streamlit serves at `app/static/`; the app copies the kitchen scenes into `static/scenes/` (not committed) so the browser fetches each kitchen once |
 | [chef_lines.py](chef_lines.py) | What the chefs say: greetings, small talk and quotes, each with its source |
@@ -40,6 +40,7 @@ The browser opens at `http://localhost:8501`. Save the file and the page reloads
 | **Check my recipe**: findings with a pixel sign and how sure we are; the nutrition estimate | `recipe_check`, `restrictions.assess`, `confidence`, `preparation`, `calories.nutrition_estimate` |
 | A local model's friendly words for a problem (only shown if they match the gate) | `llm.check_and_explain`, `llm.choose_model` (`llama3.2` with Ollama; plain sentences without it) |
 | **Map: Houston** and "Where to buy" | `places` (each claim with its evidence), `stores` |
+| **Ingredient check** | `ingredient_check` (what the photo shows, how fresh it looks, the verdict), `freshness` (the models' training and safety note) |
 | Dish family, Versions, More like this (About this dish); the family line on each search result; the Dish picker (a country's dishes by family) | `domain.FoodGraph`, `domain.GraphRecommendationService` (notebook 15's Wikidata families, the Food Taxonomy) |
 | My Cookbook (saved recipes) | `saved_recipes` (this browser only) |
 

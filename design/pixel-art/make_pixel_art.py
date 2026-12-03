@@ -500,7 +500,22 @@ def no_photo() -> Image.Image:
     return img
 
 
-ICONS = {"bell": icon_bell, "cloche": icon_cloche, "find": icon_find, "check": icon_check, "map": icon_map, "settings": icon_settings, "timer": icon_timer,
+def icon_camera() -> Image.Image:
+    """Ingredient check: a camera with a tomato in its lens."""
+    img, d = _canvas()
+    d.rectangle([6, 3, 12, 6], fill=STEEL_DARK, outline=INK)            # the top, with the shutter
+    d.rectangle([14, 4, 16, 6], fill=YELLOW, outline=INK)               # the flash
+    d.rectangle([1, 6, 18, 17], fill=STEEL, outline=INK)                # the body
+    d.line([(2, 7), (17, 7)], fill=PLATE)                               # its shine
+    d.ellipse([4, 7, 15, 17], fill=STEEL_DARK, outline=INK)             # the lens
+    d.ellipse([6, 9, 13, 16], fill=RED, outline=RED_DARK)               # a tomato in it
+    d.line([(9, 8), (10, 10)], fill=GREEN_DARK)                         # its stem
+    d.point([(8, 10), (11, 10)], fill=GREEN)                            # its leaves
+    d.point((8, 12), fill=PLATE)                                        # a glint
+    return img
+
+
+ICONS = {"camera": icon_camera, "bell": icon_bell, "cloche": icon_cloche, "find": icon_find, "check": icon_check, "map": icon_map, "settings": icon_settings, "timer": icon_timer,
          "flame": icon_flame, "protein": icon_protein, "safe": icon_safe, "alert": icon_alert, "empty": icon_empty}
 
 
