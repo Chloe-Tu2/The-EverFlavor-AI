@@ -14,6 +14,10 @@ Every dataset the pipeline uses, with its license and how it is accessed. The no
 | CulinaryDB (Complex Systems Lab, IIIT-Delhi) | <https://cosylab.iiitd.edu.in/culinarydb/> | CC BY-NC-SA 3.0 (non-commercial, with credit) | Official zip download | `CulinaryDB.zip` as downloaded | 2.4.5 |
 | TheMealDB | <https://www.themealdb.com> | See the site's terms | Public JSON API (free test key `1`), paced requests | As collected | 2.4.6 |
 
+The live site (`data/demo/`, public in git) carries only the recipes we may share: Hugging Face and CulinaryDB
+(73,148 rows, `scripts/demo_recipes.py`). CulinaryDB's rows there stay under CC BY-NC-SA 3.0, credited to the
+Complex Systems Lab, IIIT-Delhi, for non-commercial use. Food.com and TheMealDB stay off the live site.
+
 ## Nutrition and product data
 
 | Source | URL | License | Access method | Version / notes | Notebook |
