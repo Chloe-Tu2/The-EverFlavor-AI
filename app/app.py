@@ -2161,11 +2161,12 @@ def wikibooks_recipe(page: dict) -> None:
     if page["conflicts"]:
         st.caption("The page contradicts itself (" + "; ".join(plain(c) for c in page["conflicts"])
                    + "), so that value is not shown.")
-    st.markdown("**Ingredients**\n\n" + "\n".join(f"- {html.escape(line)}" for line in lines))
+    # Community text: plain() shows every Markdown and HTML sign as itself, so nothing becomes a link or an image
+    st.markdown("**Ingredients**\n\n" + "\n".join(f"- {plain(line)}" for line in lines))
     st.markdown("**Steps**")
     for i, (step, details) in enumerate(zip(page["steps"], page["step_details"], strict=True), 1):
         notes = [*details["times"], *details["temperatures"]]
-        st.markdown(f"**{i}.** {html.escape(str(step))}"
+        st.markdown(f"**{i}.** {plain(step)}"
                     + (f"  \n<small>{html.escape(' · '.join(notes))}</small>" if notes else ""),
                     unsafe_allow_html=True)
     safe = cautions(page["name"], lines)
