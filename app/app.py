@@ -2645,8 +2645,11 @@ with fresh_tab:
                         st.caption("It looks like: " + ", ".join(f"{n} ({p:.0%})" for n, p in guess)
                                    + ". A guess by AI: correct it below if it is wrong.")
                     item = st.selectbox("What is it?", [*names, "something else"], key="fresh-item",
-                                        index=names.index(first) if first in names else len(names))
-                    if item == "something else":
+                                        index=names.index(first) if first in names else None,
+                                        placeholder="Pick what is in the photo")
+                    if item is None:
+                        st.caption("Pick the ingredient above to check how fresh it looks.")
+                    elif item == "something else":
                         st.info("The check knows only the fruits, vegetables and fish listed above for now; meat "
                                 "and bread wait for their photo sets.")
                     else:
