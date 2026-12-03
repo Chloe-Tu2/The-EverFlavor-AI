@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Recipe provenance and stated temperatures** (2026-12-02, recipe accuracy charter): every one of our
+  291,755 recipes is traced to a source row (licence, version, evidence tier, review status) in
+  `data/reference/recipe_sources.csv`; 253,375 have no link of their own (Food.com and CulinaryDB give none),
+  and no source is tier A or B yet. 76,645 recipes state a temperature in their steps; of the 181,669 with
+  meat, poultry, fish or eggs only 2,523 give a doneness temperature or call for a thermometer. Audit only.
+
 - **Walter's recipe knowledge audit and recipe debt in atlas health** (2026-12-02, recipe accuracy charter):
   for each atlas dish, which of seven cook's questions Walter can answer from sourced data (ingredients 1,649
   dishes, servings 1,286, how long 1,377, how much of each 0, variations 944), the countries he knows least

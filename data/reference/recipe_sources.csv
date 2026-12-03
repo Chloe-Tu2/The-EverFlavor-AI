@@ -1,0 +1,5 @@
+source,name,url,licence,retrieved,evidence_tier,review_status,note
+foodcom,Food.com Recipes and User Interactions (Kaggle),https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions,See the dataset page (research use),Dataset version 2,C,not reviewed,No link per recipe; times and servings joined from the CC0 irkaal Food.com set by recipe number and name
+huggingface,Hugging Face: recipes-with-nutrition,https://huggingface.co/datasets/datahiveai/recipes-with-nutrition,See the dataset page,Revision 33ff70ba3dc1a1a77395fc477934b4ffb18a347d,C,not reviewed,Each recipe links to its original publisher's page
+culinarydb,CulinaryDB (Complex Systems Lab IIIT-Delhi),https://cosylab.iiitd.edu.in/culinarydb/,CC BY-NC-SA 3.0 (non-commercial with credit),CulinaryDB.zip as downloaded,D,not reviewed,Non-commercial licence: not used to complete recipes; no link per recipe
+themealdb,TheMealDB,https://www.themealdb.com,See the site's terms,As collected,C,not reviewed,Most recipes link to their original publisher's page
