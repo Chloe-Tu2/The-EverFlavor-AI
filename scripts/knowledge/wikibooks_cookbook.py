@@ -1,10 +1,10 @@
-"""Wikibooks Cookbook audit (review item 44 evidence): what the official Wikibooks dump could add to our recipes.
+"""Wikibooks Cookbook (review item 44): recipes from the official Wikibooks dump, kept as written, with their credit.
 
 The English Wikibooks Cookbook is CC BY-SA (credit: "Wikibooks contributors" and the page link). Its recipe pages
 write amounts with units ("1 cup (240 ml) bulgur"), servings, a time and numbered steps, which is what our recipes
 lack (no source we hold keeps measurements). This script reads the official dump (no scraping), parses each recipe
-page and measures how complete it is, then matches page titles to our atlas dishes. **Audit only:** no recipe is
-added to the app and no source is adopted; that is review item 44, the team's decision.
+page and measures how complete it is, then matches page titles to our atlas dishes. Review item 44 was answered by
+med27-coder (2026-12-03): matched recipes are adopted with their credit (adopt(), wikibooks_recipes.jsonl).
 
     python -I scripts/knowledge/wikibooks_cookbook.py data/raw/wikibooks/enwikibooks-<date>-pages-articles.xml.bz2
 
@@ -48,6 +48,15 @@ UNITS = (r"cups?|c\.|tablespoons?|tbsps?|tbs|tsps?|teaspoons?|t\.|ml|millilit(?:
 NUMBER = r"(?:\d+(?:[.,]\d+)?(?:\s*[-–/]\s*\d+(?:[.,]\d+)?)?|[¼-¾⅐-⅞])"
 AMOUNT = re.compile(rf"(?:^|\W){NUMBER}\s*(?:{UNITS})?(?:\W|$)", re.IGNORECASE)
 TEMP = re.compile(r"(\d{2,3})\s*(?:°|\s?degrees?)\s*(F|C|Fahrenheit|Celsius)\b", re.IGNORECASE)
+STEP_TEMP = re.compile(r"\b\d{2,3}\s*(?:°\s*|degrees?\s*)(?:F|C|Fahrenheit|Celsius)?\b|\b\d{3}\s*[FC]\b|"
+                       r"\bgas mark\s*\d+", re.IGNORECASE)   # as a step writes it: "180 °C", "350F", "gas mark 4"
+DURATION = re.compile(r"\b\d+(?:[.,]\d+)?(?:\s*(?:-|–|to)\s*\d+(?:[.,]\d+)?)?\s*(?:minutes?|mins?|hours?|hrs?|"
+                      r"seconds?|secs?)\b", re.IGNORECASE)   # "20 minutes", "1-2 hours"
+RANGE = re.compile(r"\d\s*(?:-|–|to)\s*\d")
+PREP_KEYS = ("prep_time", "prep", "preparation time", "preparation")
+COOK_KEYS = ("cook_time", "cook", "cooking time", "cooking")
+ADOPTED = KNOW / "wikibooks_recipes.jsonl"
+CREDIT = "Wikibooks contributors, Cookbook"
 HEADING = re.compile(r"^(=+)\s*(.*?)\s*\1\s*$", re.MULTILINE)
 STEP_SECTIONS = ("procedure", "directions", "method", "preparation", "instructions", "steps")
 LINK = re.compile(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]")
@@ -107,6 +116,34 @@ def minutes(value: str) -> float | None:
     return total or None
 
 
+def single_minutes(value: str | None) -> float | None:
+    """Minutes of a time written as one value; None for a range ("3.5-4 h" stays as written, no end is picked)."""
+    return None if not value or RANGE.search(value) else minutes(value)
+
+
+def times_as_written(*templates: dict[str, str]) -> dict[str, str | None]:
+    """The total, prep and cook times as the page writes them, from the template fields ("prep_time", "cook") or a
+    labelled time ("Prep: 30 min; Cook: 3.5-4 h; Total: 4-5 h"). The first template that gives one wins; a time
+    the page does not give stays None (never worked out from the others)."""
+    out: dict[str, str | None] = {"total": None, "prep": None, "cook": None}
+    for p in templates:
+        time = plain(p.get("time", ""))
+        labelled = {k.lower(): v.strip() for k, v in re.findall(r"\b(prep|cook|total)\w*\s*:\s*([^;]+)", time, re.IGNORECASE)}
+        found = {"prep": next((plain(p[k]) for k in PREP_KEYS if p.get(k)), None) or labelled.get("prep"),
+                 "cook": next((plain(p[k]) for k in COOK_KEYS if p.get(k)), None) or labelled.get("cook"),
+                 "total": labelled.get("total") or (time if time and not labelled else None)}
+        for k, v in found.items():
+            if out[k] is None and v and re.search(r"\d", v):
+                out[k] = v
+    return out
+
+
+def step_details(steps: list[str]) -> list[dict[str, list[str]]]:
+    """Per step, the times and temperatures it writes ("simmer 20 minutes", "bake at 180 °C"), as written."""
+    return [{"times": [m.group(0) for m in DURATION.finditer(s)],
+             "temperatures": [m.group(0).strip() for m in STEP_TEMP.finditer(s)]} for s in steps]
+
+
 def servings(value: str) -> str | None:
     """Servings as written ("4", "4-6", "Serves 2-3"), or None without a number. A range stays a range: no end of
     it is picked."""
@@ -133,12 +170,16 @@ def parse(title: str, text: str) -> dict | None:
                  and vals["summary"] != vals["infobox"]]
     measured = sum(bool(AMOUNT.search(line)) for line in ingredients)
     name = re.sub(r"\s+(?:[IVX]+|\(.*\))$", "", title.removeprefix("Cookbook:")).strip()
+    written = times_as_written(summary, infobox)
+    per_step = step_details(steps)
     return {
         "title": title, "name": name, "url": "https://en.wikibooks.org/wiki/" + title.replace(" ", "_"),
         "licence": LICENCE, "ingredients": ingredients, "measured_lines": measured, "steps": steps,
+        "step_details": per_step,
         "servings": serves["summary"] or serves["infobox"], "yield": plain(summary.get("yield", "")) or None,
-        "minutes": times["summary"] or times["infobox"],
-        "temperatures": sorted({f"{n} {u[0].upper()}" for n, u in TEMP.findall(" ".join(steps))}),
+        "time_written": written, "minutes": single_minutes(written["total"]),
+        "prep_minutes": single_minutes(written["prep"]), "cook_minutes": single_minutes(written["cook"]),
+        "temperatures": list(dict.fromkeys(t for s in per_step for t in s["temperatures"])),
         "origin": plain(summary.get("origin", "") or infobox.get("region", "")),
         "categories": re.findall(r"\[\[Category:\s*([^\]|]+)", text), "conflicts": conflicts,
         "incomplete": bool(re.search(r"\{\{\s*incomplete recipe", text, re.IGNORECASE))}
@@ -186,6 +227,37 @@ def match_dishes(recipes: list[dict]) -> dict[str, list[str]]:
     return out
 
 
+def adopt(recipes: list[dict], matched: dict[str, list[str]]) -> list[dict]:
+    """Review item 44, answered by med27-coder (2026-12-03): Wikibooks recipes are shown with their credit. Kept: a
+    page matched to an atlas dish, with ingredients and numbered steps, not tagged "Incomplete recipe". Every value
+    is as the page writes it; a servings or time conflict inside the page empties that field and is listed, none
+    picked. Writes data/knowledge/wikibooks_recipes.jsonl (CC BY-SA 4.0, each row with its credit and link)."""
+    qids: dict[str, list[str]] = {}
+    for qid, titles in matched.items():
+        for t in titles:
+            qids.setdefault(t, []).append(qid)
+    rows = []
+    for r in recipes:
+        if r["title"] not in qids or r["incomplete"] or not r["ingredients"] or not r["steps"]:
+            continue
+        clash = " ".join(r["conflicts"])
+        timed = "time:" not in clash
+        rows.append({
+            "qids": sorted(qids[r["title"]]), "title": r["title"], "name": r["name"], "url": r["url"],
+            "licence": LICENCE, "credit": CREDIT, "ingredients": r["ingredients"], "measured": is_measured(r),
+            "steps": r["steps"], "step_details": r["step_details"],
+            "servings": r["servings"] if "servings:" not in clash else None, "yield": r["yield"],
+            "time_written": r["time_written"] if timed else {"total": None, "prep": None, "cook": None},
+            "minutes": r["minutes"] if timed else None, "prep_minutes": r["prep_minutes"] if timed else None,
+            "cook_minutes": r["cook_minutes"] if timed else None, "temperatures": r["temperatures"],
+            "conflicts": r["conflicts"], "origin": r["origin"]})
+    rows.sort(key=lambda x: x["title"])
+    with ADOPTED.open("w", encoding="utf-8", newline="\n") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    return rows
+
+
 def main(dump: str) -> None:
     recipes = read_dump(Path(dump))
     OUT_RAW.parent.mkdir(parents=True, exist_ok=True)
@@ -193,6 +265,8 @@ def main(dump: str) -> None:
         for r in recipes:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     matched = match_dishes(recipes)
+    adopted = adopt(recipes, matched)
+    adopted_dishes = {q for r in adopted for q in r["qids"]}
     debt = {r["qid"]: r for r in json.loads((KNOW / "quality" / "recipe_debt.json").read_text(encoding="utf-8"))["rows"]}
     by_title = {r["title"]: r for r in recipes}
     full = [r for r in recipes if is_measured(r) and r["steps"] and r["servings"] and not r["incomplete"]]
@@ -205,12 +279,16 @@ def main(dump: str) -> None:
         "measured": sum(is_measured(r) for r in recipes), "with_steps": sum(bool(r["steps"]) for r in recipes),
         "with_servings": sum(bool(r["servings"]) for r in recipes),
         "with_yield_only": sum(bool(r["yield"]) and not r["servings"] for r in recipes),
-        "with_time": sum(bool(r["minutes"]) for r in recipes),
+        "with_time": sum(any(r["time_written"].values()) for r in recipes),
+        "with_prep_or_cook_time": sum(bool(r["time_written"]["prep"] or r["time_written"]["cook"]) for r in recipes),
+        "with_step_times": sum(any(s["times"] for s in r["step_details"]) for r in recipes),
         "with_temperature": sum(bool(r["temperatures"]) for r in recipes),
         "tagged_incomplete": sum(r["incomplete"] for r in recipes),
         "with_conflicts": sum(bool(r["conflicts"]) for r in recipes),
         "measured_steps_servings": len(full), "atlas_dishes_matched": len(matched),
         "atlas_dishes_with_a_full_candidate": len(candidates),
+        "adopted_recipes": len(adopted), "adopted_dishes": len(adopted_dishes),
+        "adopted_measured": sum(r["measured"] for r in adopted),
         "candidates_by_current_level": {str(k): from_level[k] for k in sorted(from_level)}}
     OUT_JSON.write_text(json.dumps({
         "by": "scripts/knowledge/wikibooks_cookbook.py", "built_on": date.today().isoformat(),
@@ -221,17 +299,19 @@ def main(dump: str) -> None:
                         "level_now": debt.get(q, {}).get("level", 0), "pages": matched[q]} for q in candidates]},
         ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     n = numbers
-    lines = [f"# Wikibooks Cookbook: what it could add to our recipes ({date.today().isoformat()})", "",
+    lines = [f"# Wikibooks Cookbook: recipes for our atlas ({date.today().isoformat()})", "",
              (f"From the official dump `{Path(dump).name}` (no scraping), read by `scripts/knowledge/wikibooks_cookbook.py`. "
-              f"Licence {LICENCE}: each recipe would carry its page link and the credit. **Evidence for review item 44 "
-              "only:** nothing is added to the app; adopting the source is the team's decision."), "",
+              f"Licence {LICENCE}: each recipe carries its page link and the credit. **Review item 44 answered: adopted (below); "
+              "values as written, never filled in.**"), "",
              "## What the recipe pages hold", ""]
     lines += table(["Measure", "Pages"], [
         ["recipe pages", n["pages"]], ["with ingredients", n["with_ingredients"]],
         [f"measured ({MEASURED_SHARE:.0%} of the lines with an amount, {MIN_INGREDIENTS} lines or more)", n["measured"]],
         ["with numbered steps", n["with_steps"]], ["with servings (as written; a range stays a range)", n["with_servings"]],
         ["with a yield but no servings", n["with_yield_only"]],
-        ["with a time (one total time, not prep and cook apart)", n["with_time"]],
+        ["with a time (as written; a range stays a range)", n["with_time"]],
+        ["with a prep or a cook time of its own", n["with_prep_or_cook_time"]],
+        ["with a time written in at least one step", n["with_step_times"]],
         ["with an oven or frying temperature in the steps", n["with_temperature"]],
         ["tagged \"Incomplete recipe\" by Wikibooks editors", n["tagged_incomplete"]],
         ["with conflicting servings or times inside the page", n["with_conflicts"]],
@@ -242,8 +322,13 @@ def main(dump: str) -> None:
                "By the level of their best recipe today:"), ""]
     lines += table(["Level now", "Dishes with a full Wikibooks candidate"],
                    [[k, v] for k, v in n["candidates_by_current_level"].items()])
-    lines += ["", ("Level 5 also needs a prep and a cook time; Wikibooks pages give one total time, so a candidate "
-                   "reaches level 5 only with the team's rule on total time (a question for item 44)."), "",
+    lines += ["", "## Adopted (review item 44, med27-coder, 2026-12-03)", "",
+              (f"**{n['adopted_recipes']:,}** Wikibooks recipes ({n['adopted_measured']:,} measured) now give "
+               f"**{n['adopted_dishes']:,}** atlas dishes a recipe with its credit: pages matched to a dish, with "
+               "ingredients and numbered steps, not tagged incomplete. They are in `data/knowledge/wikibooks_recipes.jsonl` "
+               "(CC BY-SA 4.0). Every value is as the page writes it: the total, prep and cook times, each step's "
+               "times and temperatures. One total time counts for prep and cook when the page gives no split; the "
+               "split is never worked out. A conflict inside a page empties that field."), "",
               "## Conflicts inside a page (kept for review, none picked)", ""]
     lines += table(["Page", "Conflict"], [[f"[{c['title']}]({c['url']})", "; ".join(c["conflicts"])]
                                           for c in json.loads(OUT_JSON.read_text(encoding="utf-8"))["conflicts"][:25]])

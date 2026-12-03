@@ -87,6 +87,7 @@ from everflavor.domain import (
     dish_from_record,
 )
 from everflavor.domain.food_graph import is_wikipedia, load_families
+from everflavor.doneness import FDA_URL, THERMOMETER, cautions
 from everflavor.flags import FLAG_RULES
 from everflavor.llm import MAX_QUESTION_CHARS, check_and_explain, choose_model
 from everflavor.parsing import parse_list_string
@@ -239,6 +240,10 @@ def load_recipes() -> pd.DataFrame:
             refused = (r := pd.read_csv(review, dtype=str))[r["keep"].map(verdict) == "no"]["dish_qid"]
             dish_rows = dish_rows[~dish_rows["dish_qid"].isin(refused)]
         df = df.merge(dish_rows, on="recipe_id", how="left")
+    fixes = ROOT / "data" / "reference" / "link_fixes.csv"   # a gone page -> the Internet Archive's copy of it
+    if fixes.exists() and "url" in df:
+        moved = pd.read_csv(fixes, dtype=str).set_index("old_url")["new_url"]
+        df["url"] = df["url"].map(lambda u: moved.get(u, u) if isinstance(u, str) else u)
     return df
 
 
@@ -1021,6 +1026,12 @@ def dish_page(row: pd.Series, dish: str) -> None:
                            if details or goes_in else ""), unsafe_allow_html=True)
         if steps:
             st.caption("Times are the ones written in the steps; a step without one is not counted.")
+        safe = cautions(row.get("recipe_name"), ingredients)   # the back end's words (doneness.py), shown as given
+        if safe:
+            with st.container(border=True, key="cooking-safely"):
+                st.markdown("**Cooking safely**")
+                st.markdown("\n".join(f"- {html.escape(c.text)}" for c in safe))
+                st.caption(f"{THERMOMETER} Source: [FDA, Safe Food Handling]({FDA_URL}).")
     with food_tab:
         nutrition_tab(info)
 
@@ -2102,10 +2113,68 @@ def world_country(place: WorldPlace) -> tuple[list[str] | None, str]:
             plural(len(linked[q]), "recipe") if q in linked else "no recipe yet"))
     if not qid:
         return None, ""
-    if qid not in linked:
+    pages = wikibooks_recipes().get(qid, [])
+    for page in pages:   # review item 44: Wikibooks recipes, as written, with their credit
+        with st.expander(f"Recipe from Wikibooks: {page['name']}", expanded=qid not in linked):
+            wikibooks_recipe(page)
+    if qid not in linked and not pages:
         st.info(f"No recipe for {plain(names[qid])} yet. It waits for a sourced recipe (the recipe completion "
                 "campaign).")
     return linked.get(qid, []), names[qid]
+
+
+@st.cache_data(show_spinner=False)
+def wikibooks_recipes() -> dict[str, list[dict]]:
+    """Atlas dish QID -> its Wikibooks recipes (scripts/knowledge/wikibooks_cookbook.py)."""
+    path = ROOT / "data" / "knowledge" / "wikibooks_recipes.jsonl"
+    out: dict[str, list[dict]] = {}
+    if path.exists():
+        with path.open(encoding="utf-8") as f:
+            for page in map(json.loads, f):
+                for qid in page["qids"]:
+                    out.setdefault(qid, []).append(page)
+    return out
+
+
+def wikibooks_recipe(page: dict) -> None:
+    """One Wikibooks recipe exactly as the page writes it (amounts, servings, times, each step's times and
+    temperatures), checked by the safety gate against the profile first, with the safe-temperature cautions and
+    its credit. Nothing missing is filled in."""
+    lines = [str(i) for i in page["ingredients"]]
+    report = check_and_explain(lines, page["name"], profile, model=None)   # the back end decides
+    level = review(report, lines, watching=bool(rule_ids))
+    if level["level"] == "conflict":
+        badge(st, "sign_critical", "Conflicts with your profile: " + "; ".join(level["conflict_lines"]) + ".", "warn")
+    elif level["level"] == "review":
+        badge(st, "sign_moderate", "No rule broken, but check the label of: "
+              + ", ".join(t["word"] for t in level["to_check"]) + ".", "warn")
+    else:
+        badge(st, "sign_clear", "No conflicts found in these ingredient names.")
+    written = page["time_written"]
+    facts = [f"**{label}:** {plain(written[key])}" for label, key in (("Total", "total"), ("Prep", "prep"),
+                                                                      ("Cook", "cook")) if written[key]]
+    facts += [f"**Serves:** {plain(page['servings'])}"] if page["servings"] else []
+    facts += [f"**Makes:** {plain(page['yield'])}"] if page.get("yield") else []
+    st.markdown(" · ".join(facts) if facts else "The page gives no time or servings.")
+    if written["total"] and not (written["prep"] or written["cook"]):
+        st.caption("The page gives one total time; it does not say how much is preparation and how much is cooking.")
+    if page["conflicts"]:
+        st.caption("The page contradicts itself (" + "; ".join(plain(c) for c in page["conflicts"])
+                   + "), so that value is not shown.")
+    st.markdown("**Ingredients**\n\n" + "\n".join(f"- {html.escape(line)}" for line in lines))
+    st.markdown("**Steps**")
+    for i, (step, details) in enumerate(zip(page["steps"], page["step_details"], strict=True), 1):
+        notes = [*details["times"], *details["temperatures"]]
+        st.markdown(f"**{i}.** {html.escape(str(step))}"
+                    + (f"  \n<small>{html.escape(' · '.join(notes))}</small>" if notes else ""),
+                    unsafe_allow_html=True)
+    safe = cautions(page["name"], lines)
+    if safe:
+        with st.container(border=True):
+            st.markdown("**Cooking safely**\n\n" + "\n".join(f"- {html.escape(c.text)}" for c in safe))
+            st.caption(f"{THERMOMETER} Source: [FDA, Safe Food Handling]({FDA_URL}).")
+    st.caption(f"Recipe: [{plain(page['title'])}]({page['url']}), by Wikibooks contributors, {page['licence']}. "
+               "Shown as the page writes it; nothing is added or worked out.")
 
 
 # ---------- Two tabs ----------

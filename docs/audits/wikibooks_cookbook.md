@@ -1,6 +1,6 @@
-# Wikibooks Cookbook: what it could add to our recipes (2026-12-02)
+# Wikibooks Cookbook: recipes for our atlas (2026-12-03)
 
-From the official dump `enwikibooks-20261201-pages-articles.xml.bz2` (no scraping), read by `scripts/knowledge/wikibooks_cookbook.py`. Licence CC BY-SA 4.0 (Wikibooks contributors): each recipe would carry its page link and the credit. **Evidence for review item 44 only:** nothing is added to the app; adopting the source is the team's decision.
+From the official dump `enwikibooks-20261201-pages-articles.xml.bz2` (no scraping), read by `scripts/knowledge/wikibooks_cookbook.py`. Licence CC BY-SA 4.0 (Wikibooks contributors): each recipe carries its page link and the credit. **Review item 44 answered: adopted (below); values as written, never filled in.**
 
 ## What the recipe pages hold
 
@@ -12,8 +12,10 @@ From the official dump `enwikibooks-20261201-pages-articles.xml.bz2` (no scrapin
 | with numbered steps | 3385 |
 | with servings (as written; a range stays a range) | 459 |
 | with a yield but no servings | 164 |
-| with a time (one total time, not prep and cook apart) | 276 |
-| with an oven or frying temperature in the steps | 906 |
+| with a time (as written; a range stays a range) | 290 |
+| with a prep or a cook time of its own | 31 |
+| with a time written in at least one step | 2238 |
+| with an oven or frying temperature in the steps | 918 |
 | tagged "Incomplete recipe" by Wikibooks editors | 87 |
 | with conflicting servings or times inside the page | 3 |
 | measured, with steps and servings, not tagged incomplete | 252 |
@@ -30,7 +32,9 @@ From the official dump `enwikibooks-20261201-pages-articles.xml.bz2` (no scrapin
 | 3 | 1 |
 | 4 | 21 |
 
-Level 5 also needs a prep and a cook time; Wikibooks pages give one total time, so a candidate reaches level 5 only with the team's rule on total time (a question for item 44).
+## Adopted (review item 44, med27-coder, 2026-12-03)
+
+**334** Wikibooks recipes (225 measured) now give **289** atlas dishes a recipe with its credit: pages matched to a dish, with ingredients and numbered steps, not tagged incomplete. They are in `data/knowledge/wikibooks_recipes.jsonl` (CC BY-SA 4.0). Every value is as the page writes it: the total, prep and cook times, each step's times and temperatures. One total time counts for prep and cook when the page gives no split; the split is never worked out. A conflict inside a page empties that field.
 
 ## Conflicts inside a page (kept for review, none picked)
 

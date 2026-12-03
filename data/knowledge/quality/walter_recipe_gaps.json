@@ -1,6 +1,6 @@
 {
  "by": "scripts/knowledge/walter_recipe_gaps.py",
- "built_on": "2026-12-02",
+ "built_on": "2026-12-03",
  "questions": [
   "ingredients",
   "how much of each",
@@ -11,10 +11,10 @@
   "region that cooks it"
  ],
  "answered_per_question": {
-  "ingredients": 1649,
-  "how much of each": 0,
-  "servings": 1286,
-  "how long": 1377,
+  "ingredients": 1712,
+  "how much of each": 70,
+  "servings": 1288,
+  "how long": 1391,
   "variations": 944,
   "similar dishes": 3868,
   "region that cooks it": 3137
@@ -81,7 +81,7 @@
    "qid": "Q152964",
    "dish": "Potato salad",
    "country": "Germany",
-   "recipes": 1091,
+   "recipes": 1093,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -105,7 +105,7 @@
    "qid": "Q3807565",
    "dish": "Meatloaf",
    "country": "United States",
-   "recipes": 955,
+   "recipes": 960,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -217,7 +217,7 @@
    "qid": "Q208105",
    "dish": "Risotto",
    "country": "Italy",
-   "recipes": 667,
+   "recipes": 669,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -308,7 +308,7 @@
    "qid": "Q1108866",
    "dish": "Cornbread",
    "country": "Turkey",
-   "recipes": 541,
+   "recipes": 543,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -319,7 +319,7 @@
    "qid": "Q990900",
    "dish": "Bread pudding",
    "country": "Canada",
-   "recipes": 531,
+   "recipes": 532,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -364,7 +364,7 @@
    "qid": "Q378341",
    "dish": "Macaroni and cheese",
    "country": "Jamaica",
-   "recipes": 488,
+   "recipes": 492,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -375,7 +375,7 @@
    "qid": "Q945475",
    "dish": "Coleslaw",
    "country": "United States",
-   "recipes": 477,
+   "recipes": 479,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -386,7 +386,7 @@
    "qid": "Q806097",
    "dish": "Banana bread",
    "country": "Jamaica",
-   "recipes": 476,
+   "recipes": 478,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -397,7 +397,7 @@
    "qid": "Q1501244",
    "dish": "Vegetable soup",
    "country": "Poland",
-   "recipes": 471,
+   "recipes": 472,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -489,7 +489,7 @@
    "qid": "Q804297",
    "dish": "Baked beans",
    "country": "Canada",
-   "recipes": 407,
+   "recipes": 408,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -501,7 +501,7 @@
    "qid": "Q1076874",
    "dish": "Fried rice",
    "country": "China",
-   "recipes": 387,
+   "recipes": 388,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -525,7 +525,7 @@
    "qid": "Q1432535",
    "dish": "Chicken soup",
    "country": "Mexico",
-   "recipes": 377,
+   "recipes": 378,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -549,7 +549,7 @@
    "qid": "Q241987",
    "dish": "Hummus",
    "country": "Lebanon",
-   "recipes": 365,
+   "recipes": 368,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -595,7 +595,7 @@
    "qid": "Q2118270",
    "dish": "Pumpkin pie",
    "country": "United States",
-   "recipes": 349,
+   "recipes": 351,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -607,7 +607,7 @@
    "qid": "Q19029",
    "dish": "Rice pudding",
    "country": "United States",
-   "recipes": 348,
+   "recipes": 349,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -618,7 +618,7 @@
    "qid": "Q769635",
    "dish": "Biscotti",
    "country": "Italy",
-   "recipes": 345,
+   "recipes": 346,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -653,7 +653,7 @@
    "qid": "Q899640",
    "dish": "Roast chicken",
    "country": "Portugal",
-   "recipes": 333,
+   "recipes": 334,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -792,7 +792,7 @@
    "qid": "Q2884546",
    "dish": "Tuna salad",
    "country": "Belgium",
-   "recipes": 283,
+   "recipes": 284,
    "answered": 4,
    "missing": [
     "how much of each",
@@ -816,7 +816,7 @@
    "qid": "Q5171047",
    "dish": "Corn chowder",
    "country": "United States",
-   "recipes": 264,
+   "recipes": 265,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -889,11 +889,22 @@
    "qid": "Q5195229",
    "dish": "Chicken curry",
    "country": "Jamaica",
-   "recipes": 248,
+   "recipes": 249,
    "answered": 5,
    "missing": [
     "how much of each",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q616601",
+   "dish": "Trifle",
+   "country": "United Kingdom",
+   "recipes": 244,
+   "answered": 6,
+   "missing": [
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -910,17 +921,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q616601",
-   "dish": "Trifle",
-   "country": "United Kingdom",
-   "recipes": 243,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1479399",
    "dish": "Hash (food)",
    "country": "United States",
@@ -929,6 +929,17 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2303056",
+   "dish": "Shepherd's pie",
+   "country": "France",
+   "recipes": 235,
+   "answered": 6,
+   "missing": [
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -948,12 +959,25 @@
    "qid": "Q466430",
    "dish": "Nachos",
    "country": "United States",
-   "recipes": 233,
+   "recipes": 234,
    "answered": 6,
    "missing": [
     "how much of each"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3276353",
+   "dish": "Apple cake",
+   "country": "Germany",
+   "recipes": 233,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q625825",
@@ -976,30 +1000,6 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2303056",
-   "dish": "Shepherd's pie",
-   "country": "France",
-   "recipes": 232,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q3276353",
-   "dish": "Apple cake",
-   "country": "Germany",
-   "recipes": 232,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q3596097",
@@ -1075,7 +1075,7 @@
    "qid": "Q1710389",
    "dish": "Hash browns",
    "country": "United States",
-   "recipes": 211,
+   "recipes": 212,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -1096,6 +1096,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q652695",
+   "dish": "Shortbread",
+   "country": "United Kingdom",
+   "recipes": 208,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q131607",
    "dish": "Polenta",
    "country": "Italy",
@@ -1104,17 +1115,6 @@
    "missing": [
     "how much of each",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q652695",
-   "dish": "Shortbread",
-   "country": "United Kingdom",
-   "recipes": 207,
-   "answered": 6,
-   "missing": [
-    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -1158,12 +1158,23 @@
    "qid": "Q205762",
    "dish": "Goulash",
    "country": "United States",
-   "recipes": 195,
+   "recipes": 196,
    "answered": 6,
    "missing": [
     "how much of each"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1364509",
+   "dish": "Jambalaya",
+   "country": "United States",
+   "recipes": 195,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q181055",
@@ -1175,17 +1186,6 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1364509",
-   "dish": "Jambalaya",
-   "country": "United States",
-   "recipes": 193,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q860465",
@@ -1249,7 +1249,7 @@
    "qid": "Q11339918",
    "dish": "Macaroni salad",
    "country": "Indonesia",
-   "recipes": 176,
+   "recipes": 177,
    "answered": 4,
    "missing": [
     "how much of each",
@@ -1271,6 +1271,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q6663",
+   "dish": "Hamburger",
+   "country": "United States",
+   "recipes": 173,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7899264",
    "dish": "Upside-down cake",
    "country": "United States",
@@ -1280,17 +1291,6 @@
     "how much of each",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q6663",
-   "dish": "Hamburger",
-   "country": "United States",
-   "recipes": 172,
-   "answered": 6,
-   "missing": [
-    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -1376,22 +1376,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7673974",
-   "dish": "Taco salad",
-   "country": "United States",
-   "recipes": 155,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q17080719",
    "dish": "Carrot salad",
    "country": "Poland",
-   "recipes": 155,
+   "recipes": 156,
    "answered": 4,
    "missing": [
     "how much of each",
@@ -1404,12 +1392,24 @@
    "qid": "Q1797271",
    "dish": "Pumpkin soup",
    "country": "Jamaica",
-   "recipes": 155,
+   "recipes": 156,
    "answered": 4,
    "missing": [
     "how much of each",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7673974",
+   "dish": "Taco salad",
+   "country": "United States",
+   "recipes": 155,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -1462,17 +1462,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q832791",
-   "dish": "Focaccia",
-   "country": "Italy",
-   "recipes": 144,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q865004",
    "dish": "Tagine",
    "country": "Morocco",
@@ -1481,6 +1470,29 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q702104",
+   "dish": "Stuffed peppers",
+   "country": "Greece",
+   "recipes": 141,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1815560",
+   "dish": "Calzone",
+   "country": "Italy",
+   "recipes": 140,
+   "answered": 6,
+   "missing": [
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -1507,32 +1519,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1815560",
-   "dish": "Calzone",
-   "country": "Italy",
-   "recipes": 139,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q25039790",
    "dish": "Spice cake",
    "country": "Norway",
-   "recipes": 139,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q702104",
-   "dish": "Stuffed peppers",
-   "country": "Greece",
    "recipes": 139,
    "answered": 5,
    "missing": [
@@ -1651,7 +1640,7 @@
    "qid": "Q244617",
    "dish": "French onion soup",
    "country": "France",
-   "recipes": 129,
+   "recipes": 130,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -1662,7 +1651,7 @@
    "qid": "Q5096312",
    "dish": "Chicken parmesan",
    "country": "Australia",
-   "recipes": 129,
+   "recipes": 130,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -1674,13 +1663,25 @@
    "qid": "Q211340",
    "dish": "Pita",
    "country": "Italy",
-   "recipes": 129,
+   "recipes": 130,
    "answered": 5,
    "missing": [
     "how much of each",
     "region that cooks it"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q312839",
+   "dish": "Crème brûlée",
+   "country": "France",
+   "recipes": 129,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q3482613",
@@ -1696,16 +1697,17 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q312839",
-   "dish": "Crème brûlée",
-   "country": "France",
-   "recipes": 126,
-   "answered": 5,
+   "qid": "Q5171063",
+   "dish": "Corn soup",
+   "country": "Jamaica",
+   "recipes": 127,
+   "answered": 4,
    "missing": [
     "how much of each",
-    "variations"
+    "variations",
+    "region that cooks it"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q10662375",
@@ -1720,23 +1722,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5171063",
-   "dish": "Corn soup",
-   "country": "Jamaica",
-   "recipes": 126,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2336063",
    "dish": "Soda bread",
    "country": "United Kingdom",
-   "recipes": 124,
+   "recipes": 125,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -1747,7 +1736,7 @@
    "qid": "Q131582",
    "dish": "Tiramisu",
    "country": "Italy",
-   "recipes": 122,
+   "recipes": 123,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -1811,10 +1800,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q503129",
-   "dish": "Chocolate brownie",
-   "country": "Mexico",
-   "recipes": 110,
+   "qid": "Q240801",
+   "dish": "Greek salad",
+   "country": "Greece",
+   "recipes": 111,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -1823,9 +1812,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q240801",
-   "dish": "Greek salad",
-   "country": "Greece",
+   "qid": "Q503129",
+   "dish": "Chocolate brownie",
+   "country": "Mexico",
    "recipes": 110,
    "answered": 5,
    "missing": [
@@ -1977,13 +1966,24 @@
    "qid": "Q5946107",
    "dish": "Mexican rice",
    "country": "Mexico",
-   "recipes": 97,
+   "recipes": 99,
    "answered": 5,
    "missing": [
     "how much of each",
     "variations"
    ],
    "wikibooks_candidate": true
+  },
+  {
+   "qid": "Q152088",
+   "dish": "French fries",
+   "country": "Ireland",
+   "recipes": 97,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q272502",
@@ -1997,9 +1997,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3280441",
-   "dish": "Tostada (tortilla)",
-   "country": "Mexico",
+   "qid": "Q730298",
+   "dish": "Pad thai",
+   "country": "China",
    "recipes": 96,
    "answered": 5,
    "missing": [
@@ -2009,21 +2009,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q152088",
-   "dish": "French fries",
-   "country": "Ireland",
-   "recipes": 95,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q730298",
-   "dish": "Pad thai",
-   "country": "China",
-   "recipes": 95,
+   "qid": "Q3280441",
+   "dish": "Tostada (tortilla)",
+   "country": "Mexico",
+   "recipes": 96,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -2081,6 +2070,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q209464",
+   "dish": "Waldorf salad",
+   "country": "United States",
+   "recipes": 91,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q242003",
    "dish": "Galette",
    "country": "Belgium",
@@ -2115,21 +2115,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q209464",
-   "dish": "Waldorf salad",
-   "country": "United States",
-   "recipes": 90,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q178600",
    "dish": "Gingerbread",
    "country": "United States",
-   "recipes": 88,
+   "recipes": 89,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -2183,6 +2172,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3893120",
+   "dish": "Rye bread",
+   "country": "Norway",
+   "recipes": 85,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1012556",
    "dish": "Sweet potato soup",
    "country": "China",
@@ -2195,22 +2196,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3893120",
-   "dish": "Rye bread",
-   "country": "Norway",
-   "recipes": 84,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q477374",
    "dish": "Eggnog",
    "country": "Jamaica",
-   "recipes": 84,
+   "recipes": 85,
    "answered": 4,
    "missing": [
     "how much of each",
@@ -2235,13 +2224,25 @@
    "qid": "Q596215",
    "dish": "Refried beans",
    "country": "United States",
-   "recipes": 82,
+   "recipes": 83,
    "answered": 5,
    "missing": [
     "how much of each",
     "variations"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q183095",
+   "dish": "Ratatouille",
+   "country": "France",
+   "recipes": 82,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q123090891",
@@ -2301,6 +2302,29 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q59170",
+   "dish": "Strudel",
+   "country": "Italy",
+   "recipes": 80,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q25004446",
+   "dish": "Breakfast burrito",
+   "country": "United States",
+   "recipes": 80,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q2915859",
    "dish": "Fettuccine Alfredo",
    "country": "Italy",
@@ -2313,31 +2337,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q183095",
-   "dish": "Ratatouille",
-   "country": "France",
-   "recipes": 80,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
-   "qid": "Q59170",
-   "dish": "Strudel",
-   "country": "Italy",
-   "recipes": 79,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q25004446",
-   "dish": "Breakfast burrito",
+   "qid": "Q177564",
+   "dish": "Pico de gallo",
    "country": "United States",
    "recipes": 79,
    "answered": 5,
@@ -2345,7 +2346,7 @@
     "how much of each",
     "variations"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q675987",
@@ -2356,18 +2357,6 @@
    "missing": [
     "how much of each",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q177564",
-   "dish": "Pico de gallo",
-   "country": "United States",
-   "recipes": 78,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -2399,6 +2388,18 @@
    "qid": "Q1322549",
    "dish": "Butter chicken",
    "country": "India",
+   "recipes": 75,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q281385",
+   "dish": "Lo mein",
+   "country": "China",
    "recipes": 75,
    "answered": 5,
    "missing": [
@@ -2447,18 +2448,6 @@
    "qid": "Q827654",
    "dish": "Lassi",
    "country": "Pakistan",
-   "recipes": 74,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q281385",
-   "dish": "Lo mein",
-   "country": "China",
    "recipes": 74,
    "answered": 5,
    "missing": [
@@ -2573,6 +2562,40 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q607690",
+   "dish": "Tabbouleh",
+   "country": "Lebanon",
+   "recipes": 71,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
+   "qid": "Q188788",
+   "dish": "Falafel",
+   "country": "Lebanon",
+   "recipes": 70,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3039",
+   "dish": "Cassoulet",
+   "country": "France",
+   "recipes": 70,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q629345",
    "dish": "Green curry",
    "country": "Thailand",
@@ -2608,17 +2631,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q188788",
-   "dish": "Falafel",
-   "country": "Lebanon",
-   "recipes": 69,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1147853",
    "dish": "Tamale",
    "country": "Mexico",
@@ -2630,9 +2642,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3039",
-   "dish": "Cassoulet",
-   "country": "France",
+   "qid": "Q964107",
+   "dish": "Chow mein",
+   "country": "China",
    "recipes": 69,
    "answered": 5,
    "missing": [
@@ -2654,6 +2666,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q798414",
+   "dish": "Fried fish",
+   "country": "Jamaica",
+   "recipes": 69,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q46383",
    "dish": "Sushi",
    "country": "Japan",
@@ -2661,18 +2686,6 @@
    "answered": 6,
    "missing": [
     "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q964107",
-   "dish": "Chow mein",
-   "country": "China",
-   "recipes": 68,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -2689,19 +2702,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q798414",
-   "dish": "Fried fish",
-   "country": "Jamaica",
-   "recipes": 68,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q117072235",
    "dish": "Wafer",
    "country": "Australia",
@@ -2712,17 +2712,6 @@
     "region that cooks it"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q607690",
-   "dish": "Tabbouleh",
-   "country": "Lebanon",
-   "recipes": 66,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q2722559",
@@ -2749,6 +2738,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q491517",
+   "dish": "Samosa",
+   "country": "India",
+   "recipes": 66,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3436828",
    "dish": "Cube steak",
    "country": "Norway",
@@ -2762,9 +2763,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q491517",
-   "dish": "Samosa",
-   "country": "India",
+   "qid": "Q3776096",
+   "dish": "Scaloppine",
+   "country": "Italy",
    "recipes": 65,
    "answered": 5,
    "missing": [
@@ -2774,14 +2775,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3776096",
-   "dish": "Scaloppine",
-   "country": "Italy",
-   "recipes": 65,
+   "qid": "Q271555",
+   "dish": "Biryani",
+   "country": "India",
+   "recipes": 64,
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -2810,22 +2811,22 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q271555",
-   "dish": "Biryani",
-   "country": "India",
-   "recipes": 63,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q6126666",
    "dish": "Jalapeño popper",
    "country": "United States",
    "recipes": 63,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q206918",
+   "dish": "Moussaka",
+   "country": "Greece",
+   "recipes": 62,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -2841,18 +2842,6 @@
    "answered": 6,
    "missing": [
     "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q206918",
-   "dish": "Moussaka",
-   "country": "Greece",
-   "recipes": 61,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -3036,6 +3025,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5139863",
+   "dish": "Coconut rice",
+   "country": "Jamaica",
+   "recipes": 57,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q855956",
    "dish": "Potato bread",
    "country": "United States",
@@ -3059,10 +3060,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q11284032",
-   "dish": "Adobo (Filipino dish)",
-   "country": "Philippines",
-   "recipes": 55,
+   "qid": "Q920940",
+   "dish": "Dosa (food)",
+   "country": "India",
+   "recipes": 56,
    "answered": 6,
    "missing": [
     "how much of each"
@@ -3070,9 +3071,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q920940",
-   "dish": "Dosa (food)",
-   "country": "India",
+   "qid": "Q11284032",
+   "dish": "Adobo (Filipino dish)",
+   "country": "Philippines",
    "recipes": 55,
    "answered": 6,
    "missing": [
@@ -3127,9 +3128,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5139863",
-   "dish": "Coconut rice",
-   "country": "Jamaica",
+   "qid": "Q527323",
+   "dish": "Coq au vin",
+   "country": "France",
    "recipes": 54,
    "answered": 5,
    "missing": [
@@ -3223,6 +3224,29 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q4992018",
+   "dish": "Po' boy",
+   "country": "United States",
+   "recipes": 52,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q187495",
+   "dish": "Baklava",
+   "country": "Greece",
+   "recipes": 52,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1979684",
    "dish": "Korma",
    "country": "India",
@@ -3258,29 +3282,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4992018",
-   "dish": "Po' boy",
-   "country": "United States",
-   "recipes": 51,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q187495",
-   "dish": "Baklava",
-   "country": "Greece",
-   "recipes": 51,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5002850",
    "dish": "Butter tart",
    "country": "Canada",
@@ -3305,16 +3306,17 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q527323",
-   "dish": "Coq au vin",
-   "country": "France",
+   "qid": "Q6671090",
+   "dish": "London broil",
+   "country": "Canada",
    "recipes": 51,
-   "answered": 5,
+   "answered": 4,
    "missing": [
     "how much of each",
-    "variations"
+    "variations",
+    "region that cooks it"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q3309212",
@@ -3325,19 +3327,6 @@
    "missing": [
     "how much of each",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q6671090",
-   "dish": "London broil",
-   "country": "Canada",
-   "recipes": 50,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -3378,6 +3367,30 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q568364",
+   "dish": "Caprese salad",
+   "country": "Italy",
+   "recipes": 47,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1419824",
+   "dish": "Pavlova",
+   "country": "Australia",
+   "recipes": 47,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q105588044",
    "dish": "Sausage roll",
    "country": "Canada",
@@ -3390,14 +3403,13 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q568364",
-   "dish": "Caprese salad",
-   "country": "Italy",
+   "qid": "Q1228260",
+   "dish": "Dirty rice",
+   "country": "United States",
    "recipes": 46,
-   "answered": 5,
+   "answered": 6,
    "missing": [
-    "how much of each",
-    "variations"
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -3417,18 +3429,6 @@
    "qid": "Q2415718",
    "dish": "Panzanella",
    "country": "Italy",
-   "recipes": 46,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1419824",
-   "dish": "Pavlova",
-   "country": "Australia",
    "recipes": 46,
    "answered": 5,
    "missing": [
@@ -3463,15 +3463,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1228260",
-   "dish": "Dirty rice",
+   "qid": "Q2681008",
+   "dish": "Huevos rancheros",
    "country": "United States",
    "recipes": 45,
    "answered": 6,
    "missing": [
     "how much of each"
    ],
-   "wikibooks_candidate": false
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q10754476",
@@ -3529,17 +3529,6 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2681008",
-   "dish": "Huevos rancheros",
-   "country": "United States",
-   "recipes": 44,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q681596",
@@ -3636,6 +3625,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2904970",
+   "dish": "Fried green tomatoes",
+   "country": "United States",
+   "recipes": 42,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1057649",
    "dish": "Tandoori chicken",
    "country": "India",
@@ -3674,17 +3674,6 @@
    "qid": "Q13276",
    "dish": "Cake",
    "country": "Canada",
-   "recipes": 41,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2904970",
-   "dish": "Fried green tomatoes",
-   "country": "United States",
    "recipes": 41,
    "answered": 6,
    "missing": [
@@ -3762,6 +3751,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q471866",
+   "dish": "Miso soup",
+   "country": "Japan",
+   "recipes": 41,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q4304396",
    "dish": "Egg sandwich",
    "country": "Australia",
@@ -3798,9 +3799,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q471866",
-   "dish": "Miso soup",
-   "country": "Japan",
+   "qid": "Q240923",
+   "dish": "Souvlaki",
+   "country": "Canada",
    "recipes": 40,
    "answered": 5,
    "missing": [
@@ -3810,10 +3811,10 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q240923",
-   "dish": "Souvlaki",
-   "country": "Canada",
-   "recipes": 40,
+   "qid": "Q1162965",
+   "dish": "Bolognese sauce",
+   "country": "Italy",
+   "recipes": 39,
    "answered": 5,
    "missing": [
     "how much of each",
@@ -3831,18 +3832,6 @@
     "how much of each",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1162965",
-   "dish": "Bolognese sauce",
-   "country": "Italy",
-   "recipes": 38,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -3940,6 +3929,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q703836",
+   "dish": "Arroz con pollo",
+   "country": "Mexico",
+   "recipes": 36,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q272198",
    "dish": "Marshmallow",
    "country": "Sweden",
@@ -3997,9 +3998,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q703836",
-   "dish": "Arroz con pollo",
-   "country": "Mexico",
+   "qid": "Q5093340",
+   "dish": "Chess pie",
+   "country": "Canada",
    "recipes": 35,
    "answered": 5,
    "missing": [
@@ -4045,21 +4046,33 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q840392",
-   "dish": "Carpaccio",
-   "country": "Italy",
-   "recipes": 34,
-   "answered": 5,
+   "qid": "Q9696648",
+   "dish": "Shrimp curry",
+   "country": "Jamaica",
+   "recipes": 35,
+   "answered": 4,
    "missing": [
     "how much of each",
-    "variations"
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5093340",
-   "dish": "Chess pie",
-   "country": "Canada",
+   "qid": "Q689950",
+   "dish": "Naan",
+   "country": "India",
+   "recipes": 34,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q840392",
+   "dish": "Carpaccio",
+   "country": "Italy",
    "recipes": 34,
    "answered": 5,
    "missing": [
@@ -4108,22 +4121,20 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q9696648",
-   "dish": "Shrimp curry",
-   "country": "Jamaica",
-   "recipes": 34,
-   "answered": 4,
+   "qid": "Q5098941",
+   "dish": "Chili dog",
+   "country": "United States",
+   "recipes": 33,
+   "answered": 6,
    "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5098941",
-   "dish": "Chili dog",
-   "country": "United States",
+   "qid": "Q711494",
+   "dish": "Hot and sour soup",
+   "country": "China",
    "recipes": 33,
    "answered": 6,
    "missing": [
@@ -4156,6 +4167,18 @@
   {
    "qid": "Q5100723",
    "dish": "Chinese chicken salad",
+   "country": "United States",
+   "recipes": 33,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3104721",
+   "dish": "Cioppino",
    "country": "United States",
    "recipes": 33,
    "answered": 5,
@@ -4204,40 +4227,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q711494",
-   "dish": "Hot and sour soup",
-   "country": "China",
-   "recipes": 32,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q689950",
-   "dish": "Naan",
-   "country": "India",
-   "recipes": 32,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q3104721",
-   "dish": "Cioppino",
-   "country": "United States",
-   "recipes": 32,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q115702169",
    "dish": "Cucumber soup",
    "country": "Poland",
@@ -4254,6 +4243,17 @@
    "qid": "Q645522",
    "dish": "Chicken paprikash",
    "country": "United States",
+   "recipes": 31,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q179158",
+   "dish": "Cream of mushroom soup",
+   "country": "Hungary",
    "recipes": 31,
    "answered": 6,
    "missing": [
@@ -4297,15 +4297,17 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q179158",
-   "dish": "Cream of mushroom soup",
-   "country": "Hungary",
-   "recipes": 30,
-   "answered": 6,
+   "qid": "Q166128",
+   "dish": "Picadillo",
+   "country": "Mexico",
+   "recipes": 31,
+   "answered": 4,
    "missing": [
-    "how much of each"
+    "how much of each",
+    "variations",
+    "region that cooks it"
    ],
-   "wikibooks_candidate": false
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q339836",
@@ -4427,19 +4429,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q166128",
-   "dish": "Picadillo",
-   "country": "Mexico",
-   "recipes": 30,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q814709",
    "dish": "Beignet",
    "country": "United States",
@@ -4449,6 +4438,28 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3180957",
+   "dish": "Reuben sandwich",
+   "country": "United States",
+   "recipes": 29,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7398745",
+   "dish": "Saffron rice",
+   "country": "Seychelles",
+   "recipes": 29,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q2916159",
@@ -4579,8 +4590,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3180957",
-   "dish": "Reuben sandwich",
+   "qid": "Q1294686",
+   "dish": "Vichyssoise",
    "country": "United States",
    "recipes": 28,
    "answered": 6,
@@ -4590,15 +4601,28 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7398745",
-   "dish": "Saffron rice",
-   "country": "Seychelles",
+   "qid": "Q683682",
+   "dish": "Bulgogi",
+   "country": "South Korea",
    "recipes": 28,
-   "answered": 6,
+   "answered": 5,
    "missing": [
-    "how much of each"
+    "how much of each",
+    "variations"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q654159",
+   "dish": "Chicken tikka masala",
+   "country": "United Kingdom",
+   "recipes": 28,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q2963582",
@@ -4609,6 +4633,18 @@
    "missing": [
     "how much of each",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q755730",
+   "dish": "Irish stew",
+   "country": "Ireland",
+   "recipes": 28,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -4646,20 +4682,21 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1294686",
-   "dish": "Vichyssoise",
-   "country": "United States",
+   "qid": "Q1034806",
+   "dish": "Caponata",
+   "country": "Italy",
    "recipes": 27,
-   "answered": 6,
+   "answered": 5,
    "missing": [
-    "how much of each"
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q683682",
-   "dish": "Bulgogi",
-   "country": "South Korea",
+   "qid": "Q1204605",
+   "dish": "Char siu",
+   "country": "China",
    "recipes": 27,
    "answered": 5,
    "missing": [
@@ -4681,9 +4718,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q654159",
-   "dish": "Chicken tikka masala",
-   "country": "United Kingdom",
+   "qid": "Q1373466",
+   "dish": "Chiffon cake",
+   "country": "United States",
    "recipes": 27,
    "answered": 5,
    "missing": [
@@ -4693,14 +4730,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1373466",
-   "dish": "Chiffon cake",
-   "country": "United States",
+   "qid": "Q5192125",
+   "dish": "Cuban sandwich",
+   "country": "Cuba",
    "recipes": 27,
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -4717,9 +4754,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q755730",
-   "dish": "Irish stew",
-   "country": "Ireland",
+   "qid": "Q836538",
+   "dish": "Tzatziki",
+   "country": "Greece",
    "recipes": 27,
    "answered": 5,
    "missing": [
@@ -4742,6 +4779,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5371706",
+   "dish": "Ropa vieja",
+   "country": "Spain",
+   "recipes": 26,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q120096",
    "dish": "Tempeh",
    "country": "Indonesia",
@@ -4753,33 +4801,21 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1034806",
-   "dish": "Caponata",
-   "country": "Italy",
-   "recipes": 26,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1204605",
-   "dish": "Char siu",
-   "country": "China",
-   "recipes": 26,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q3743152",
    "dish": "Pizzelle",
    "country": "Italy",
+   "recipes": 26,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7882068",
+   "dish": "Quiche Lorraine",
+   "country": "France",
    "recipes": 26,
    "answered": 5,
    "missing": [
@@ -4813,14 +4849,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q836538",
-   "dish": "Tzatziki",
-   "country": "Greece",
+   "qid": "Q328709",
+   "dish": "Tempura",
+   "country": "Japan",
    "recipes": 26,
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -4832,29 +4868,6 @@
    "answered": 6,
    "missing": [
     "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5371706",
-   "dish": "Ropa vieja",
-   "country": "Spain",
-   "recipes": 25,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5192125",
-   "dish": "Cuban sandwich",
-   "country": "Cuba",
-   "recipes": 25,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -4883,26 +4896,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7882068",
-   "dish": "Quiche Lorraine",
-   "country": "France",
+   "qid": "Q697800",
+   "dish": "Pierogi",
+   "country": "United States",
    "recipes": 25,
    "answered": 5,
    "missing": [
     "how much of each",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q328709",
-   "dish": "Tempura",
-   "country": "Japan",
-   "recipes": 25,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -4944,6 +4945,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1057717",
+   "dish": "Gooey butter cake",
+   "country": "United States",
+   "recipes": 24,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q281558",
    "dish": "Hot chicken",
    "country": "United States",
@@ -4955,6 +4967,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q59134",
+   "dish": "Kheer",
+   "country": "India",
+   "recipes": 24,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q207220",
    "dish": "Muffin",
    "country": "United States",
@@ -4962,6 +4985,42 @@
    "answered": 6,
    "missing": [
     "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q852576",
+   "dish": "Christmas pudding",
+   "country": "Australia",
+   "recipes": 24,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1107669",
+   "dish": "Colcannon",
+   "country": "Ireland",
+   "recipes": 24,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q260765",
+   "dish": "Damper (food)",
+   "country": "Australia",
+   "recipes": 24,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -4978,44 +5037,20 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q697800",
-   "dish": "Pierogi",
-   "country": "United States",
-   "recipes": 24,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1057717",
-   "dish": "Gooey butter cake",
-   "country": "United States",
+   "qid": "Q2478703",
+   "dish": "Khichdi",
+   "country": "India",
    "recipes": 23,
    "answered": 6,
    "missing": [
     "how much of each"
    ],
-   "wikibooks_candidate": false
+   "wikibooks_candidate": true
   },
   {
-   "qid": "Q852576",
-   "dish": "Christmas pudding",
-   "country": "Australia",
-   "recipes": 23,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1107669",
-   "dish": "Colcannon",
-   "country": "Ireland",
+   "qid": "Q836151",
+   "dish": "Cannoli",
+   "country": "Italy",
    "recipes": 23,
    "answered": 5,
    "missing": [
@@ -5037,9 +5072,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q260765",
-   "dish": "Damper (food)",
-   "country": "Australia",
+   "qid": "Q1993581",
+   "dish": "Rugelach",
+   "country": "Poland",
    "recipes": 23,
    "answered": 5,
    "missing": [
@@ -5049,16 +5084,16 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q59134",
-   "dish": "Kheer",
-   "country": "India",
+   "qid": "Q1579751",
+   "dish": "Tres leches cake",
+   "country": "Mexico",
    "recipes": 23,
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
+    "region that cooks it"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
   },
   {
    "qid": "Q1795470",
@@ -5083,17 +5118,6 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2478703",
-   "dish": "Khichdi",
-   "country": "India",
-   "recipes": 22,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q470519",
@@ -5125,18 +5149,6 @@
    "answered": 6,
    "missing": [
     "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q836151",
-   "dish": "Cannoli",
-   "country": "Italy",
-   "recipes": 22,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -5201,18 +5213,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1993581",
-   "dish": "Rugelach",
-   "country": "Poland",
-   "recipes": 22,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q3001949",
    "dish": "Soft-shell crab",
    "country": "Thailand",
@@ -5225,13 +5225,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1579751",
-   "dish": "Tres leches cake",
-   "country": "Mexico",
+   "qid": "Q96475732",
+   "dish": "Lumpia",
+   "country": "Philippines",
    "recipes": 22,
-   "answered": 5,
+   "answered": 4,
    "missing": [
     "how much of each",
+    "variations",
     "region that cooks it"
    ],
    "wikibooks_candidate": false
@@ -5376,19 +5377,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q96475732",
-   "dish": "Lumpia",
-   "country": "Philippines",
-   "recipes": 21,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q141759490",
    "dish": "Pumpkin scone",
    "country": "Australia",
@@ -5459,9 +5447,33 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3301394",
+   "dish": "Fish pie",
+   "country": "United Kingdom",
+   "recipes": 20,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q6411978",
    "dish": "King Ranch chicken",
    "country": "United States",
+   "recipes": 20,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3051553",
+   "dish": "Kulfi",
+   "country": "India",
    "recipes": 20,
    "answered": 5,
    "missing": [
@@ -5612,30 +5624,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3301394",
-   "dish": "Fish pie",
-   "country": "United Kingdom",
-   "recipes": 19,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q3051553",
-   "dish": "Kulfi",
-   "country": "India",
-   "recipes": 19,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5503628",
    "dish": "Fried plantain",
    "country": "Mexico",
@@ -5689,6 +5677,28 @@
    "qid": "Q828043",
    "dish": "Bouillabaisse",
    "country": "France",
+   "recipes": 18,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q752006",
+   "dish": "Chapati",
+   "country": "India",
+   "recipes": 18,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2548408",
+   "dish": "Chicken tikka",
+   "country": "India",
    "recipes": 18,
    "answered": 6,
    "missing": [
@@ -5765,6 +5775,30 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q246703",
+   "dish": "Ciabatta",
+   "country": "Italy",
+   "recipes": 18,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q183599",
+   "dish": "Halva",
+   "country": "Greece",
+   "recipes": 18,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5985600",
    "dish": "Icebox cake",
    "country": "Australia",
@@ -5777,20 +5811,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q752006",
-   "dish": "Chapati",
-   "country": "India",
-   "recipes": 17,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2548408",
-   "dish": "Chicken tikka",
-   "country": "India",
+   "qid": "Q1756289",
+   "dish": "Fried bread",
+   "country": "Ireland",
    "recipes": 17,
    "answered": 6,
    "missing": [
@@ -5810,33 +5833,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q396184",
+   "dish": "Poutine",
+   "country": "Canada",
+   "recipes": 17,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q119828752",
    "dish": "Babka",
    "country": "Poland",
-   "recipes": 17,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q246703",
-   "dish": "Ciabatta",
-   "country": "Italy",
-   "recipes": 17,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q183599",
-   "dish": "Halva",
-   "country": "Greece",
    "recipes": 17,
    "answered": 5,
    "missing": [
@@ -5906,13 +5916,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1756289",
-   "dish": "Fried bread",
-   "country": "Ireland",
-   "recipes": 16,
-   "answered": 6,
+   "qid": "Q7323066",
+   "dish": "Rice and peas",
+   "country": "Jamaica",
+   "recipes": 17,
+   "answered": 4,
    "missing": [
-    "how much of each"
+    "how much of each",
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -5920,17 +5932,6 @@
    "qid": "Q2096475",
    "dish": "Palmier",
    "country": "Mexico",
-   "recipes": 16,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q396184",
-   "dish": "Poutine",
-   "country": "Canada",
    "recipes": 16,
    "answered": 6,
    "missing": [
@@ -6096,19 +6097,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7323066",
-   "dish": "Rice and peas",
-   "country": "Jamaica",
-   "recipes": 16,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q642702",
    "dish": "Arepa",
    "country": "Colombia",
@@ -6150,6 +6138,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q4948227",
+   "dish": "Boston baked beans",
+   "country": "United States",
+   "recipes": 15,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -6201,6 +6201,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q888720",
+   "dish": "Lefse",
+   "country": "United States",
+   "recipes": 14,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7892214",
    "dish": "Taffy (candy)",
    "country": "Poland",
@@ -6212,9 +6223,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4948227",
-   "dish": "Boston baked beans",
-   "country": "United States",
+   "qid": "Q59059",
+   "dish": "Affogato",
+   "country": "Italy",
    "recipes": 14,
    "answered": 5,
    "missing": [
@@ -6248,6 +6259,30 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q57223",
+   "dish": "Stollen",
+   "country": "United States",
+   "recipes": 14,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q182339",
+   "dish": "Turkish delight",
+   "country": "Greece",
+   "recipes": 14,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q594675",
    "dish": "Fishcake",
    "country": "Canada",
@@ -6257,6 +6292,17 @@
     "how much of each",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q545985",
+   "dish": "Fish sauce",
+   "country": "Thailand",
+   "recipes": 13,
+   "answered": 6,
+   "missing": [
+    "how much of each"
    ],
    "wikibooks_candidate": false
   },
@@ -6275,17 +6321,6 @@
    "qid": "Q2740122",
    "dish": "Lebkuchen",
    "country": "Germany",
-   "recipes": 13,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q888720",
-   "dish": "Lefse",
-   "country": "United States",
    "recipes": 13,
    "answered": 6,
    "missing": [
@@ -6338,18 +6373,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q59059",
-   "dish": "Affogato",
-   "country": "Italy",
-   "recipes": 13,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2882471",
    "dish": "Bangers and mash",
    "country": "United Kingdom",
@@ -6362,33 +6385,21 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2082064",
+   "dish": "Consommé",
+   "country": "France",
+   "recipes": 13,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "servings"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7405554",
    "dish": "Salmon pie",
    "country": "Canada",
-   "recipes": 13,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q57223",
-   "dish": "Stollen",
-   "country": "United States",
-   "recipes": 13,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q182339",
-   "dish": "Turkish delight",
-   "country": "Greece",
    "recipes": 13,
    "answered": 5,
    "missing": [
@@ -6407,6 +6418,19 @@
     "how much of each",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2992515",
+   "dish": "Duck confit",
+   "country": "France",
+   "recipes": 13,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -6433,9 +6457,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q545985",
-   "dish": "Fish sauce",
-   "country": "Thailand",
+   "qid": "Q510666",
+   "dish": "Nasi goreng",
+   "country": "Indonesia",
    "recipes": 12,
    "answered": 6,
    "missing": [
@@ -6536,14 +6560,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2082064",
-   "dish": "Consommé",
-   "country": "France",
+   "qid": "Q2948542",
+   "dish": "Champ (food)",
+   "country": "Ireland",
    "recipes": 12,
    "answered": 5,
    "missing": [
     "how much of each",
-    "servings"
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -6560,9 +6584,45 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1398251",
+   "dish": "Fattoush",
+   "country": "Lebanon",
+   "recipes": 12,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1554207",
    "dish": "Gulab jamun",
    "country": "India",
+   "recipes": 12,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1202255",
+   "dish": "Loco moco",
+   "country": "United States",
+   "recipes": 12,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1868851",
+   "dish": "Lomo saltado",
+   "country": "Peru",
    "recipes": 12,
    "answered": 5,
    "missing": [
@@ -6584,6 +6644,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q862569",
+   "dish": "Sukiyaki",
+   "country": "Japan",
+   "recipes": 12,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7995632",
    "dish": "White hot",
    "country": "United States",
@@ -6596,16 +6668,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2992515",
-   "dish": "Duck confit",
-   "country": "France",
+   "qid": "Q257971",
+   "dish": "Semolina pudding",
+   "country": "Netherlands",
    "recipes": 12,
-   "answered": 3,
+   "answered": 4,
    "missing": [
     "how much of each",
-    "servings",
-    "how long",
-    "variations"
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -6676,17 +6747,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q510666",
-   "dish": "Nasi goreng",
-   "country": "Indonesia",
-   "recipes": 11,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q138585",
    "dish": "Oreo",
    "country": "United States",
@@ -6733,9 +6793,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1139527",
-   "dish": "California roll",
-   "country": "Canada",
+   "qid": "Q2601887",
+   "dish": "Boxty",
+   "country": "Ireland",
    "recipes": 11,
    "answered": 5,
    "missing": [
@@ -6745,9 +6805,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2948542",
-   "dish": "Champ (food)",
-   "country": "Ireland",
+   "qid": "Q1139527",
+   "dish": "California roll",
+   "country": "Canada",
    "recipes": 11,
    "answered": 5,
    "missing": [
@@ -6769,45 +6829,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1398251",
-   "dish": "Fattoush",
-   "country": "Lebanon",
-   "recipes": 11,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1057975",
    "dish": "Gemelli (pasta)",
    "country": "Italy",
-   "recipes": 11,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1202255",
-   "dish": "Loco moco",
-   "country": "United States",
-   "recipes": 11,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1868851",
-   "dish": "Lomo saltado",
-   "country": "Peru",
    "recipes": 11,
    "answered": 5,
    "missing": [
@@ -6877,18 +6901,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q862569",
-   "dish": "Sukiyaki",
-   "country": "Japan",
-   "recipes": 11,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q113859684",
    "dish": "Zucchini slice",
    "country": "Australia",
@@ -6914,22 +6926,22 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q28130016",
-   "dish": "Okra stew",
-   "country": "Egypt",
+   "qid": "Q252630",
+   "dish": "Gravlax",
+   "country": "Sweden",
    "recipes": 11,
    "answered": 4,
    "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q257971",
-   "dish": "Semolina pudding",
-   "country": "Netherlands",
+   "qid": "Q28130016",
+   "dish": "Okra stew",
+   "country": "Egypt",
    "recipes": 11,
    "answered": 4,
    "missing": [
@@ -6987,18 +6999,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2601887",
-   "dish": "Boxty",
-   "country": "Ireland",
-   "recipes": 10,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q13377687",
    "dish": "Bun",
    "country": "Norway",
@@ -7043,6 +7043,18 @@
    "missing": [
     "how much of each",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2904240",
+   "dish": "Israeli salad",
+   "country": "Israel",
+   "recipes": 10,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -7126,19 +7138,6 @@
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q252630",
-   "dish": "Gravlax",
-   "country": "Sweden",
-   "recipes": 10,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -7371,18 +7370,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2904240",
-   "dish": "Israeli salad",
-   "country": "Israel",
-   "recipes": 9,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1644022",
    "dish": "Kibbeh",
    "country": "Lebanon",
@@ -7540,6 +7527,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5096288",
+   "dish": "Chicken bog",
+   "country": "United States",
+   "recipes": 9,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q16550306",
    "dish": "Easter cake",
    "country": "Czech Republic",
@@ -7579,6 +7579,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1429062",
+   "dish": "Springerle",
+   "country": "Germany",
+   "recipes": 9,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q8705390",
    "dish": "Buñuelo",
    "country": "Mexico",
@@ -7612,9 +7625,31 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1298577",
+   "dish": "Mapo tofu",
+   "country": "China",
+   "recipes": 8,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q61888328",
    "dish": "Poppy seed roll",
    "country": "Poland",
+   "recipes": 8,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q188420",
+   "dish": "Sambar (dish)",
+   "country": "India",
    "recipes": 8,
    "answered": 6,
    "missing": [
@@ -7682,9 +7717,33 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5096316",
+   "dish": "Chicken riggies",
+   "country": "United States",
+   "recipes": 8,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5125472",
    "dish": "Clams casino",
    "country": "United States",
+   "recipes": 8,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q58610",
+   "dish": "Dal makhani",
+   "country": "India",
    "recipes": 8,
    "answered": 5,
    "missing": [
@@ -7862,6 +7921,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q749593",
+   "dish": "Steak tartare",
+   "country": "Denmark",
+   "recipes": 8,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3515853",
    "dish": "Tarte au sucre",
    "country": "Canada",
@@ -7911,6 +7982,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2981415",
+   "dish": "Coddle",
+   "country": "Ireland",
+   "recipes": 8,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5503620",
    "dish": "Fried clams",
    "country": "United States",
@@ -7927,6 +8011,19 @@
    "qid": "Q5504556",
    "dish": "Frijoles negros",
    "country": "Mexico",
+   "recipes": 8,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q205328",
+   "dish": "Gambas al ajillo",
+   "country": "Spain",
    "recipes": 8,
    "answered": 4,
    "missing": [
@@ -7958,19 +8055,6 @@
    "missing": [
     "how much of each",
     "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1429062",
-   "dish": "Springerle",
-   "country": "Germany",
-   "recipes": 8,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -8044,9 +8128,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1298577",
-   "dish": "Mapo tofu",
-   "country": "China",
+   "qid": "Q13393",
+   "dish": "Onigiri",
+   "country": "Japan",
    "recipes": 7,
    "answered": 6,
    "missing": [
@@ -8088,9 +8172,20 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q188420",
-   "dish": "Sambar (dish)",
-   "country": "India",
+   "qid": "Q192199",
+   "dish": "Soy milk",
+   "country": "China",
+   "recipes": 7,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1759775",
+   "dish": "Tartiflette",
+   "country": "France",
    "recipes": 7,
    "answered": 6,
    "missing": [
@@ -8126,18 +8221,6 @@
    "qid": "Q923490",
    "dish": "Boule (bread)",
    "country": "France",
-   "recipes": 7,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5096316",
-   "dish": "Chicken riggies",
-   "country": "United States",
    "recipes": 7,
    "answered": 5,
    "missing": [
@@ -8186,18 +8269,6 @@
    "qid": "Q7007443",
    "dish": "Clambake",
    "country": "United States",
-   "recipes": 7,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q58610",
-   "dish": "Dal makhani",
-   "country": "India",
    "recipes": 7,
    "answered": 5,
    "missing": [
@@ -8315,6 +8386,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3269528",
+   "dish": "Haupia",
+   "country": "United States",
+   "recipes": 7,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q13305",
    "dish": "Italian ice",
    "country": "United States",
@@ -8335,6 +8418,18 @@
    "missing": [
     "how much of each",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1737699",
+   "dish": "Kedgeree",
+   "country": "United Kingdom",
+   "recipes": 7,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -8435,9 +8530,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q749593",
-   "dish": "Steak tartare",
-   "country": "Denmark",
+   "qid": "Q15042119",
+   "dish": "Stracciatella (soup)",
+   "country": "Italy",
    "recipes": 7,
    "answered": 5,
    "missing": [
@@ -8495,15 +8590,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2981415",
-   "dish": "Coddle",
-   "country": "Ireland",
+   "qid": "Q1187678",
+   "dish": "Candied almonds",
+   "country": "Spain",
    "recipes": 7,
    "answered": 4,
    "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -8555,19 +8650,6 @@
    "missing": [
     "how much of each",
     "servings",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q205328",
-   "dish": "Gambas al ajillo",
-   "country": "Spain",
-   "recipes": 7,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
     "region that cooks it"
    ],
    "wikibooks_candidate": false
@@ -8701,6 +8783,28 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q598222",
+   "dish": "Bigos",
+   "country": "Poland",
+   "recipes": 6,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2914862",
+   "dish": "Brigadeiro",
+   "country": "Brazil",
+   "recipes": 6,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3141050",
    "dish": "Chicago-style hot dog",
    "country": "United States",
@@ -8723,9 +8827,20 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q701075",
-   "dish": "Okonomiyaki",
-   "country": "Japan",
+   "qid": "Q5300145",
+   "dish": "Doubles (food)",
+   "country": "Trinidad and Tobago",
+   "recipes": 6,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
+   "qid": "Q17077846",
+   "dish": "Maja blanca",
+   "country": "Philippines",
    "recipes": 6,
    "answered": 6,
    "missing": [
@@ -8734,8 +8849,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q13393",
-   "dish": "Onigiri",
+   "qid": "Q701075",
+   "dish": "Okonomiyaki",
    "country": "Japan",
    "recipes": 6,
    "answered": 6,
@@ -8781,17 +8896,6 @@
    "qid": "Q20065",
    "dish": "Spätzle",
    "country": "Italy",
-   "recipes": 6,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1759775",
-   "dish": "Tartiflette",
-   "country": "France",
    "recipes": 6,
    "answered": 6,
    "missing": [
@@ -8954,18 +9058,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3269528",
-   "dish": "Haupia",
-   "country": "United States",
-   "recipes": 6,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q978758",
    "dish": "Herring salad",
    "country": "Sweden",
@@ -8990,6 +9082,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q935807",
+   "dish": "Injera",
+   "country": "Ethiopia",
+   "recipes": 6,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q6267210",
    "dish": "Johnny Marzetti",
    "country": "United States",
@@ -9005,18 +9109,6 @@
    "qid": "Q426103",
    "dish": "Johnnycake",
    "country": "Canada",
-   "recipes": 6,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1737699",
-   "dish": "Kedgeree",
-   "country": "United Kingdom",
    "recipes": 6,
    "answered": 5,
    "missing": [
@@ -9182,19 +9274,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1187678",
-   "dish": "Candied almonds",
-   "country": "Spain",
-   "recipes": 6,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5159611",
    "dish": "Coney Island hot dog",
    "country": "United States",
@@ -9311,42 +9390,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q598222",
-   "dish": "Bigos",
-   "country": "Poland",
-   "recipes": 5,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2914862",
-   "dish": "Brigadeiro",
-   "country": "Brazil",
-   "recipes": 5,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2918079",
    "dish": "Falooda",
    "country": "Iran",
-   "recipes": 5,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q17077846",
-   "dish": "Maja blanca",
-   "country": "Philippines",
    "recipes": 5,
    "answered": 6,
    "missing": [
@@ -9399,9 +9445,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q192199",
-   "dish": "Soy milk",
-   "country": "China",
+   "qid": "Q2268672",
+   "dish": "Tom kha kai",
+   "country": "Thailand",
    "recipes": 5,
    "answered": 6,
    "missing": [
@@ -9454,6 +9500,18 @@
    "missing": [
     "how much of each",
     "servings"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1025010",
+   "dish": "Cachapa",
+   "country": "Venezuela",
+   "recipes": 5,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -9566,21 +9624,21 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5300145",
-   "dish": "Doubles (food)",
-   "country": "Trinidad and Tobago",
+   "qid": "Q5504736",
+   "dish": "Frita",
+   "country": "Cuba",
    "recipes": 5,
    "answered": 5,
    "missing": [
     "how much of each",
     "variations"
    ],
-   "wikibooks_candidate": true
+   "wikibooks_candidate": false
   },
   {
-   "qid": "Q5504736",
-   "dish": "Frita",
-   "country": "Cuba",
+   "qid": "Q1572040",
+   "dish": "Halo-halo",
+   "country": "Philippines",
    "recipes": 5,
    "answered": 5,
    "missing": [
@@ -9605,18 +9663,6 @@
    "qid": "Q17116108",
    "dish": "Honey bun",
    "country": "United States",
-   "recipes": 5,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q935807",
-   "dish": "Injera",
-   "country": "Ethiopia",
    "recipes": 5,
    "answered": 5,
    "missing": [
@@ -9734,6 +9780,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1369093",
+   "dish": "Peanut butter and jelly sandwich",
+   "country": "United States",
+   "recipes": 5,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3776982",
    "dish": "Prawn cocktail",
    "country": "Mexico",
@@ -9794,8 +9852,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q17119288",
-   "dish": "Stack cake",
+   "qid": "Q7579159",
+   "dish": "Spoonbread",
    "country": "United States",
    "recipes": 5,
    "answered": 5,
@@ -9806,9 +9864,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q15042119",
-   "dish": "Stracciatella (soup)",
-   "country": "Italy",
+   "qid": "Q17119288",
+   "dish": "Stack cake",
+   "country": "United States",
    "recipes": 5,
    "answered": 5,
    "missing": [
@@ -9842,6 +9900,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q282620",
+   "dish": "Vetkoek",
+   "country": "South Africa",
+   "recipes": 5,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1144102",
    "dish": "Yakisoba",
    "country": "Japan",
@@ -9866,6 +9936,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2548021",
+   "dish": "Appam",
+   "country": "Indonesia",
+   "recipes": 5,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q806099",
    "dish": "Banana chips",
    "country": "Indonesia",
@@ -9877,19 +9960,6 @@
     "region that cooks it"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5096288",
-   "dish": "Chicken bog",
-   "country": "United States",
-   "recipes": 5,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q12421702",
@@ -9996,6 +10066,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q190715",
+   "dish": "Sashimi",
+   "country": "Canada",
+   "recipes": 5,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q4405719",
    "dish": "Snickers salad",
    "country": "United States",
@@ -10012,6 +10095,19 @@
    "qid": "Q10751991",
    "dish": "Sope (food)",
    "country": "Mexico",
+   "recipes": 5,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1419233",
+   "dish": "Spaghetti aglio e olio",
+   "country": "Italy",
    "recipes": 5,
    "answered": 4,
    "missing": [
@@ -10172,9 +10268,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2268672",
-   "dish": "Tom kha kai",
-   "country": "Thailand",
+   "qid": "Q13147213",
+   "dish": "Varenyky",
+   "country": "Ukraine",
    "recipes": 4,
    "answered": 6,
    "missing": [
@@ -10183,9 +10279,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q13147213",
-   "dish": "Varenyky",
-   "country": "Ukraine",
+   "qid": "Q635675",
+   "dish": "Waterzooi",
+   "country": "Belgium",
    "recipes": 4,
    "answered": 6,
    "missing": [
@@ -10290,18 +10386,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1025010",
-   "dish": "Cachapa",
-   "country": "Venezuela",
-   "recipes": 4,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5019109",
    "dish": "Caldo de pollo",
    "country": "Mexico",
@@ -10341,6 +10425,18 @@
    "qid": "Q30324437",
    "dish": "Chicken chasseur",
    "country": "France",
+   "recipes": 4,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q841908",
+   "dish": "Chilli crab",
+   "country": "Malaysia",
    "recipes": 4,
    "answered": 5,
    "missing": [
@@ -10446,9 +10542,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1572040",
-   "dish": "Halo-halo",
-   "country": "Philippines",
+   "qid": "Q266540",
+   "dish": "Kaiserschmarrn",
+   "country": "Hungary",
    "recipes": 4,
    "answered": 5,
    "missing": [
@@ -10482,6 +10578,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q341707",
+   "dish": "Lamington",
+   "country": "Australia",
+   "recipes": 4,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q2894864",
    "dish": "Lobster Thermidor",
    "country": "Jamaica",
@@ -10502,6 +10610,18 @@
    "missing": [
     "how much of each",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q9027344",
+   "dish": "Mandazi",
+   "country": "Tanzania",
+   "recipes": 4,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -10545,18 +10665,6 @@
    "qid": "Q432308",
    "dish": "Papa a la huancaína",
    "country": "Peru",
-   "recipes": 4,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1369093",
-   "dish": "Peanut butter and jelly sandwich",
-   "country": "United States",
    "recipes": 4,
    "answered": 5,
    "missing": [
@@ -10650,14 +10758,26 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q190715",
-   "dish": "Sashimi",
-   "country": "Canada",
+   "qid": "Q3544562",
+   "dish": "Sinigang",
+   "country": "Philippines",
    "recipes": 4,
    "answered": 5,
    "missing": [
     "how much of each",
-    "how long"
+    "servings"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q275621",
+   "dish": "Smørrebrød",
+   "country": "Norway",
+   "recipes": 4,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "servings"
    ],
    "wikibooks_candidate": false
   },
@@ -10686,9 +10806,21 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7579159",
-   "dish": "Spoonbread",
-   "country": "United States",
+   "qid": "Q5488067",
+   "dish": "Soy sauce chicken",
+   "country": "China",
+   "recipes": 4,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1636488",
+   "dish": "Stovies",
+   "country": "United Kingdom",
    "recipes": 4,
    "answered": 5,
    "missing": [
@@ -10734,8 +10866,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q282620",
-   "dish": "Vetkoek",
+   "qid": "Q1435874",
+   "dish": "Ugali",
    "country": "South Africa",
    "recipes": 4,
    "answered": 5,
@@ -10765,19 +10897,6 @@
    "answered": 5,
    "missing": [
     "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2548021",
-   "dish": "Appam",
-   "country": "Indonesia",
-   "recipes": 4,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -10822,6 +10941,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q4804467",
+   "dish": "Cochinita pibil",
+   "country": "Mexico",
+   "recipes": 4,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q115634221",
    "dish": "Fava (Greek dish)",
    "country": "Greece",
@@ -10848,6 +10980,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5910768",
+   "dish": "Hot milk cake",
+   "country": "United States",
+   "recipes": 4,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q6745014",
    "dish": "Malva pudding",
    "country": "South Africa",
@@ -10857,6 +11002,19 @@
     "how much of each",
     "servings",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q137921897",
+   "dish": "Masa (Nigerian food)",
+   "country": "Nigeria",
+   "recipes": 4,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -10895,32 +11053,6 @@
    "missing": [
     "how much of each",
     "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q275621",
-   "dish": "Smørrebrød",
-   "country": "Norway",
-   "recipes": 4,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1419233",
-   "dish": "Spaghetti aglio e olio",
-   "country": "Italy",
-   "recipes": 4,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -11026,6 +11158,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q890360",
+   "dish": "Fårikål",
+   "country": "Norway",
+   "recipes": 3,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q16639817",
    "dish": "Grands-pères",
    "country": "Canada",
@@ -11114,6 +11257,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3359952",
+   "dish": "Pabellón criollo",
+   "country": "Venezuela",
+   "recipes": 3,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q664137",
    "dish": "Pastilla",
    "country": "Morocco",
@@ -11136,6 +11290,28 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1635129",
+   "dish": "Salmorejo",
+   "country": "Spain",
+   "recipes": 3,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q21196174",
+   "dish": "Slinger (dish)",
+   "country": "United States",
+   "recipes": 3,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q20046",
    "dish": "Tagliolini",
    "country": "Italy",
@@ -11150,17 +11326,6 @@
    "qid": "Q3550480",
    "dish": "Tinola",
    "country": "Philippines",
-   "recipes": 3,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q635675",
-   "dish": "Waterzooi",
-   "country": "Belgium",
    "recipes": 3,
    "answered": 6,
    "missing": [
@@ -11239,6 +11404,18 @@
     "variations"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q4939431",
+   "dish": "Boliche",
+   "country": "Cuba",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q4949468",
@@ -11349,18 +11526,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q841908",
-   "dish": "Chilli crab",
-   "country": "Malaysia",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q29019793",
    "dish": "Clam pie",
    "country": "United States",
@@ -11445,6 +11610,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3351904",
+   "dish": "Egg butter",
+   "country": "Estonia",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q60762070",
    "dish": "Embutido (Filipino cuisine)",
    "country": "Philippines",
@@ -11496,6 +11673,18 @@
    "qid": "Q5505245",
    "dish": "Frog eye salad",
    "country": "United States",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1473422",
+   "dish": "Ful medames",
+   "country": "Lebanon",
    "recipes": 3,
    "answered": 5,
    "missing": [
@@ -11565,9 +11754,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q266540",
-   "dish": "Kaiserschmarrn",
-   "country": "Hungary",
+   "qid": "Q247969",
+   "dish": "Indian ice cream (Canada)",
+   "country": "Canada",
    "recipes": 3,
    "answered": 5,
    "missing": [
@@ -11601,6 +11790,30 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q6588272",
+   "dish": "Kubaneh",
+   "country": "Yemen",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1690265",
+   "dish": "Kugelis",
+   "country": "Poland",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1414887",
    "dish": "Lahmacun",
    "country": "Lebanon",
@@ -11609,18 +11822,6 @@
    "missing": [
     "how much of each",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q341707",
-   "dish": "Lamington",
-   "country": "Australia",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -11645,18 +11846,6 @@
    "missing": [
     "how much of each",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q9027344",
-   "dish": "Mandazi",
-   "country": "Tanzania",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -11829,6 +12018,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q15181",
+   "dish": "Shashlik",
+   "country": "Russia",
+   "recipes": 3,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q2901547",
    "dish": "Shumai",
    "country": "Thailand",
@@ -11844,42 +12045,6 @@
    "qid": "Q2121797",
    "dish": "Sicilian pizza",
    "country": "Italy",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q3544562",
-   "dish": "Sinigang",
-   "country": "Philippines",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "servings"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5488067",
-   "dish": "Soy sauce chicken",
-   "country": "China",
-   "recipes": 3,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1636488",
-   "dish": "Stovies",
-   "country": "United Kingdom",
    "recipes": 3,
    "answered": 5,
    "missing": [
@@ -11985,6 +12150,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2395974",
+   "dish": "Ají de gallina",
+   "country": "Peru",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q35056",
    "dish": "Angel wings",
    "country": "Italy",
@@ -12037,6 +12215,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3545233",
+   "dish": "Champorado",
+   "country": "Philippines",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q2955932",
    "dish": "Champurrado",
    "country": "Mexico",
@@ -12063,8 +12254,21 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4804467",
-   "dish": "Cochinita pibil",
+   "qid": "Q613665",
+   "dish": "Cullen skink",
+   "country": "United Kingdom",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q5195625",
+   "dish": "Curtido",
    "country": "Mexico",
    "recipes": 3,
    "answered": 4,
@@ -12115,28 +12319,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5910768",
-   "dish": "Hot milk cake",
-   "country": "United States",
+   "qid": "Q877538",
+   "dish": "Kifli",
+   "country": "Hungary",
    "recipes": 3,
    "answered": 4,
    "missing": [
     "how much of each",
     "servings",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q137921897",
-   "dish": "Masa (Nigerian food)",
-   "country": "Nigeria",
-   "recipes": 3,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -12193,6 +12384,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q695101",
+   "dish": "Pickled herring",
+   "country": "Sweden",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q105550816",
    "dish": "Pigs in a blanket",
    "country": "United States",
@@ -12202,6 +12406,19 @@
     "how much of each",
     "servings",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3520287",
+   "dish": "Puttu",
+   "country": "India",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -12228,6 +12445,19 @@
     "how much of each",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q96404818",
+   "dish": "Saj bread",
+   "country": "Lebanon",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -12271,6 +12501,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1262980",
+   "dish": "Spaghetti alla puttanesca",
+   "country": "Italy",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q17022289",
    "dish": "Staffordshire oatcake",
    "country": "United Kingdom",
@@ -12297,6 +12540,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q12070251",
+   "dish": "Sukuma wiki",
+   "country": "Kenya",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1726195",
    "dish": "Syrniki",
    "country": "Russia",
@@ -12305,6 +12561,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q34715",
+   "dish": "Tarta de Santiago",
+   "country": "Spain",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -12336,6 +12605,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q941230",
+   "dish": "Vitello tonnato",
+   "country": "Italy",
+   "recipes": 3,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q22980",
    "dish": "Zwiebelkuchen",
    "country": "Germany",
@@ -12344,6 +12626,34 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q25041872",
+   "dish": "Bua loi",
+   "country": "Thailand",
+   "recipes": 3,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1397036",
+   "dish": "Farofa",
+   "country": "Brazil",
+   "recipes": 3,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -12363,16 +12673,16 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q877538",
-   "dish": "Kifli",
-   "country": "Hungary",
+   "qid": "Q3349241",
+   "dish": "Malpua",
+   "country": "India",
    "recipes": 3,
    "answered": 3,
    "missing": [
     "how much of each",
     "servings",
     "how long",
-    "variations"
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -12431,6 +12741,31 @@
     "region that cooks it"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1095315",
+   "dish": "Toum",
+   "country": "Lebanon",
+   "recipes": 3,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1059273",
+   "dish": "Chakalaka",
+   "country": "South Africa",
+   "recipes": 2,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q5780954",
@@ -12521,17 +12856,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3359952",
-   "dish": "Pabellón criollo",
-   "country": "Venezuela",
-   "recipes": 2,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q7132009",
    "dish": "Panzerotti",
    "country": "Italy",
@@ -12543,9 +12867,31 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q918148",
+   "dish": "Papadam",
+   "country": "India",
+   "recipes": 2,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q780115",
    "dish": "Pastiera",
    "country": "Italy",
+   "recipes": 2,
+   "answered": 6,
+   "missing": [
+    "how much of each"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q317781",
+   "dish": "Pease pudding",
+   "country": "China",
    "recipes": 2,
    "answered": 6,
    "missing": [
@@ -12579,28 +12925,6 @@
    "qid": "Q3543297",
    "dish": "Puto (food)",
    "country": "Philippines",
-   "recipes": 2,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1635129",
-   "dish": "Salmorejo",
-   "country": "Spain",
-   "recipes": 2,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q21196174",
-   "dish": "Slinger (dish)",
-   "country": "United States",
    "recipes": 2,
    "answered": 6,
    "missing": [
@@ -12774,6 +13098,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q995299",
+   "dish": "Bryndzové halušky",
+   "country": "Slovakia",
+   "recipes": 2,
+   "answered": 5,
+   "missing": [
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q895789",
    "dish": "Butterkuchen",
    "country": "Germany",
@@ -12846,6 +13182,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2713498",
+   "dish": "Choripán",
+   "country": "Argentina",
+   "recipes": 2,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q868158",
    "dish": "Cocido",
    "country": "Mexico",
@@ -12870,14 +13218,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3351904",
-   "dish": "Egg butter",
-   "country": "Estonia",
+   "qid": "Q1067842",
+   "dish": "Daifuku",
+   "country": "Japan",
    "recipes": 2,
    "answered": 5,
    "missing": [
-    "how much of each",
-    "variations"
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -12954,18 +13302,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1473422",
-   "dish": "Ful medames",
-   "country": "Lebanon",
-   "recipes": 2,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q682384",
    "dish": "Galbi",
    "country": "Japan",
@@ -13026,14 +13362,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q247969",
-   "dish": "Indian ice cream (Canada)",
-   "country": "Canada",
+   "qid": "Q16852074",
+   "dish": "Ka'ak",
+   "country": "Lebanon",
    "recipes": 2,
    "answered": 5,
    "missing": [
-    "how much of each",
-    "variations"
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -13158,30 +13494,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q6588272",
-   "dish": "Kubaneh",
-   "country": "Yemen",
-   "recipes": 2,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1690265",
-   "dish": "Kugelis",
-   "country": "Poland",
-   "recipes": 2,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1124851",
    "dish": "Käsespätzle",
    "country": "Germany",
@@ -13202,6 +13514,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1809371",
+   "dish": "Lahoh",
+   "country": "Somalia",
+   "recipes": 2,
+   "answered": 5,
+   "missing": [
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -13238,6 +13562,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q575790",
+   "dish": "Lángos",
+   "country": "Hungary",
+   "recipes": 2,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "servings"
    ],
    "wikibooks_candidate": false
   },
@@ -13386,14 +13722,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3520287",
-   "dish": "Puttu",
-   "country": "India",
+   "qid": "Q7248936",
+   "dish": "Proja",
+   "country": "Serbia",
    "recipes": 2,
    "answered": 5,
    "missing": [
     "how much of each",
-    "how long"
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -13437,18 +13773,6 @@
    "qid": "Q7462729",
    "dish": "Shaker lemon pie",
    "country": "United States",
-   "recipes": 2,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q15181",
-   "dish": "Shashlik",
-   "country": "Russia",
    "recipes": 2,
    "answered": 5,
    "missing": [
@@ -13650,18 +13974,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1435874",
-   "dish": "Ugali",
-   "country": "South Africa",
-   "recipes": 2,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q8047029",
    "dish": "Yaka mein",
    "country": "United States",
@@ -13724,19 +14036,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2395974",
-   "dish": "Ají de gallina",
-   "country": "Peru",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q4745483",
    "dish": "American goulash",
    "country": "United States",
@@ -13746,6 +14045,19 @@
     "how much of each",
     "how long",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q192892",
+   "dish": "Ayran",
+   "country": "Lebanon",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -13841,6 +14153,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5034353",
+   "dish": "Cao lầu",
+   "country": "Vietnam",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q136393820",
    "dish": "Caribou stew",
    "country": "Canada",
@@ -13850,19 +14175,6 @@
     "how much of each",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q3545233",
-   "dish": "Champorado",
-   "country": "Philippines",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -13880,15 +14192,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q613665",
-   "dish": "Cullen skink",
-   "country": "United Kingdom",
+   "qid": "Q1959504",
+   "dish": "Chivito (sandwich)",
+   "country": "Uruguay",
    "recipes": 2,
    "answered": 4,
    "missing": [
     "how much of each",
     "servings",
-    "variations"
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -13906,14 +14218,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5195625",
-   "dish": "Curtido",
-   "country": "Mexico",
+   "qid": "Q181761",
+   "dish": "Deep-fried Mars bar",
+   "country": "United Kingdom",
    "recipes": 2,
    "answered": 4,
    "missing": [
-    "how much of each",
     "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -13967,19 +14279,6 @@
     "how much of each",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1397036",
-   "dish": "Farofa",
-   "country": "Brazil",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -14088,6 +14387,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5684686",
+   "dish": "Hawawshi",
+   "country": "Egypt",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q151862",
    "dish": "Himmel und Erde",
    "country": "Germany",
@@ -14104,6 +14416,19 @@
    "qid": "Q716820",
    "dish": "Hiyashi chūka",
    "country": "Japan",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1701367",
+   "dish": "Hutspot",
+   "country": "Netherlands",
    "recipes": 2,
    "answered": 4,
    "missing": [
@@ -14135,6 +14460,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2427282",
+   "dish": "Lapis legit",
+   "country": "Netherlands",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -14188,6 +14526,19 @@
     "how much of each",
     "servings",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q6881572",
+   "dish": "Mishti doi",
+   "country": "India",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -14283,6 +14634,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q11697503",
+   "dish": "Pan de jamón",
+   "country": "Venezuela",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q10346967",
    "dish": "Pavê",
    "country": "Brazil",
@@ -14304,6 +14668,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1642157",
+   "dish": "Pinakbet",
+   "country": "Philippines",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -14357,6 +14734,19 @@
     "how much of each",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7227262",
+   "dish": "Pomegranate soup",
+   "country": "Iraq",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -14420,6 +14810,19 @@
    "answered": 4,
    "missing": [
     "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q131442",
+   "dish": "Sachertorte",
+   "country": "Hungary",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
     "how long",
     "variations"
    ],
@@ -14491,14 +14894,14 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1262980",
-   "dish": "Spaghetti alla puttanesca",
-   "country": "Italy",
+   "qid": "Q7605238",
+   "dish": "Steak and kidney pudding",
+   "country": "United Kingdom",
    "recipes": 2,
    "answered": 4,
    "missing": [
     "how much of each",
-    "how long",
+    "servings",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -14507,19 +14910,6 @@
    "qid": "Q30682135",
    "dish": "Stew peas",
    "country": "Jamaica",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q12070251",
-   "dish": "Sukuma wiki",
-   "country": "Kenya",
    "recipes": 2,
    "answered": 4,
    "missing": [
@@ -14569,19 +14959,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q34715",
-   "dish": "Tarta de Santiago",
-   "country": "Spain",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q685352",
    "dish": "Tteokguk",
    "country": "South Korea",
@@ -14621,6 +14998,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q376845",
+   "dish": "Vanillekipferl",
+   "country": "Hungary",
+   "recipes": 2,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q46623421",
    "dish": "Veneziana",
    "country": "Italy",
@@ -14629,19 +15019,6 @@
    "missing": [
     "how much of each",
     "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q941230",
-   "dish": "Vitello tonnato",
-   "country": "Italy",
-   "recipes": 2,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -14716,34 +15093,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4939431",
-   "dish": "Boliche",
-   "country": "Cuba",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
-   "qid": "Q25041872",
-   "dish": "Bua loi",
-   "country": "Thailand",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q961051",
    "dish": "Cacciucco",
    "country": "Italy",
@@ -14786,6 +15135,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q5331480",
+   "dish": "Eba",
+   "country": "Nigeria",
+   "recipes": 2,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5504554",
    "dish": "Frijoles charros",
    "country": "Mexico",
@@ -14798,20 +15161,6 @@
     "region that cooks it"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q890360",
-   "dish": "Fårikål",
-   "country": "Norway",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q159754",
@@ -14870,20 +15219,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3349241",
-   "dish": "Malpua",
-   "country": "India",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q11771087",
    "dish": "Masala dosa",
    "country": "India",
@@ -14908,34 +15243,6 @@
     "how long",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q695101",
-   "dish": "Pickled herring",
-   "country": "Sweden",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q7227262",
-   "dish": "Pomegranate soup",
-   "country": "Iraq",
-   "recipes": 2,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -15043,21 +15350,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1095315",
-   "dish": "Toum",
-   "country": "Lebanon",
-   "recipes": 2,
-   "answered": 2,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q4745482",
    "dish": "American fried rice",
    "country": "Thailand",
@@ -15113,6 +15405,28 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3026484",
+   "dish": "Dibi (food)",
+   "country": "Senegal",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
+   "qid": "Q2500197",
+   "dish": "Dovga",
+   "country": "Azerbaijan",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q1421521",
    "dish": "Fluffernutter",
    "country": "United States",
@@ -15157,6 +15471,17 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q6421494",
+   "dish": "Kuli-kuli",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
    "qid": "Q1124761",
    "dish": "Mazurek (cake)",
    "country": "Poland",
@@ -15166,6 +15491,28 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q112860630",
+   "dish": "Miyan taushe",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
+  },
+  {
+   "qid": "Q113070503",
+   "dish": "Otong soup",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q710618",
@@ -15182,28 +15529,6 @@
    "qid": "Q15918345",
    "dish": "Palt",
    "country": "Sweden",
-   "recipes": 1,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q918148",
-   "dish": "Papadam",
-   "country": "India",
-   "recipes": 1,
-   "answered": 6,
-   "missing": [
-    "how much of each"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q317781",
-   "dish": "Pease pudding",
-   "country": "China",
    "recipes": 1,
    "answered": 6,
    "missing": [
@@ -15243,6 +15568,17 @@
     "how much of each"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q107358612",
+   "dish": "Sinasir",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 6,
+   "missing": [
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q388983",
@@ -15334,18 +15670,6 @@
    "missing": [
     "how much of each",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q192892",
-   "dish": "Ayran",
-   "country": "Lebanon",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -15554,18 +15878,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1059273",
-   "dish": "Chakalaka",
-   "country": "South Africa",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q2878791",
    "dish": "Changua",
    "country": "Colombia",
@@ -15698,18 +16010,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1067842",
-   "dish": "Daifuku",
-   "country": "Japan",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q929364",
    "dish": "Dal bhat",
    "country": "Nepal",
@@ -15730,6 +16030,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3543525",
+   "dish": "Dinuguan",
+   "country": "Philippines",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -15840,6 +16152,18 @@
     "variations"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q5465590",
+   "dish": "Fool's Gold Loaf",
+   "country": "United States",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q681770",
@@ -15962,18 +16286,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q16852074",
-   "dish": "Ka'ak",
-   "country": "Lebanon",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "servings"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q10566528",
    "dish": "Kahk",
    "country": "Indonesia",
@@ -15994,6 +16306,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q5262436",
+   "dish": "Klepon",
+   "country": "Indonesia",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -16042,18 +16366,6 @@
    "missing": [
     "how much of each",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q575790",
-   "dish": "Lángos",
-   "country": "Hungary",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "servings"
    ],
    "wikibooks_candidate": false
   },
@@ -16142,6 +16454,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q55593280",
+   "dish": "Nasi minyak",
+   "country": "Indonesia",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "servings"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q500445",
    "dish": "Neapolitan pizza",
    "country": "Italy",
@@ -16212,6 +16536,18 @@
     "how long"
    ],
    "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q316244",
+   "dish": "Pickert",
+   "country": "Germany",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": true
   },
   {
    "qid": "Q1784786",
@@ -16286,18 +16622,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7248936",
-   "dish": "Proja",
-   "country": "Serbia",
-   "recipes": 1,
-   "answered": 5,
-   "missing": [
-    "how much of each",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2571599",
    "dish": "Qatayef",
    "country": "Egypt",
@@ -16346,6 +16670,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1287919",
+   "dish": "Roti jala",
+   "country": "Indonesia",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3443152",
    "dish": "Rougaille",
    "country": "Mauritius",
@@ -16354,6 +16690,18 @@
    "missing": [
     "how much of each",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q493749",
+   "dish": "Rødgrød",
+   "country": "Germany",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "how much of each",
+    "servings"
    ],
    "wikibooks_candidate": false
   },
@@ -16413,6 +16761,18 @@
    "answered": 5,
    "missing": [
     "how much of each",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q9077681",
+   "dish": "Sincronizada",
+   "country": "Mexico",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "servings",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -16682,6 +17042,18 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q96067581",
+   "dish": "Zalabiyeh",
+   "country": "Palestine",
+   "recipes": 1,
+   "answered": 5,
+   "missing": [
+    "servings",
+    "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q15630073",
    "dish": "Acquacotta",
    "country": "Italy",
@@ -16708,9 +17080,35 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q4739207",
+   "dish": "Amala (food)",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q2735024",
    "dish": "Anticucho",
    "country": "Peru",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q4796278",
+   "dish": "Arroz a la cubana",
+   "country": "Spain",
    "recipes": 1,
    "answered": 4,
    "missing": [
@@ -16825,6 +17223,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q4948232",
+   "dish": "Boston bun",
+   "country": "Australia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q12881337",
    "dish": "Bouyiourdi",
    "country": "Greece",
@@ -16890,6 +17301,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q181418",
+   "dish": "Buchteln",
+   "country": "Germany",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q4996659",
    "dish": "Bulla cake",
    "country": "Jamaica",
@@ -16923,6 +17347,32 @@
    "answered": 4,
    "missing": [
     "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q564567",
+   "dish": "Bánh chưng",
+   "country": "Vietnam",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2060858",
+   "dish": "Cachupa",
+   "country": "Cape Verde",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
     "how long",
     "variations"
    ],
@@ -17029,19 +17479,6 @@
     "how much of each",
     "variations",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1959504",
-   "dish": "Chivito (sandwich)",
-   "country": "Uruguay",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -17163,19 +17600,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q181761",
-   "dish": "Deep-fried Mars bar",
-   "country": "United Kingdom",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q3301197",
    "dish": "Deep-fried pizza",
    "country": "Italy",
@@ -17215,6 +17639,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q1238597",
+   "dish": "Domoda",
+   "country": "The Gambia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q837620",
    "dish": "Egg waffle",
    "country": "China",
@@ -17223,6 +17660,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q107358554",
+   "dish": "Ekwang",
+   "country": "Cameroon",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -17306,6 +17756,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2482440",
+   "dish": "Fit-fit",
+   "country": "Ethiopia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q316849",
    "dish": "Flammekueche",
    "country": "France",
@@ -17358,6 +17821,32 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q941004",
+   "dish": "Fufu",
+   "country": "Cuba",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q5509249",
+   "dish": "Funkaso",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1037853",
    "dish": "Galbi-tang",
    "country": "South Korea",
@@ -17366,6 +17855,19 @@
    "missing": [
     "how much of each",
     "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q18343466",
+   "dish": "Garmugia",
+   "country": "Italy",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -17397,6 +17899,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q495360",
+   "dish": "Gimbap",
+   "country": "South Korea",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5565095",
    "dish": "Githeri",
    "country": "Kenya",
@@ -17405,6 +17920,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2060624",
+   "dish": "Gored gored",
+   "country": "Ethiopia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -17436,6 +17964,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q980840",
+   "dish": "Gudeg",
+   "country": "Indonesia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q12964466",
    "dish": "Hamonado",
    "country": "Philippines",
@@ -17457,19 +17998,6 @@
    "missing": [
     "how much of each",
     "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5684686",
-   "dish": "Hawawshi",
-   "country": "Egypt",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -17501,19 +18029,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1701367",
-   "dish": "Hutspot",
-   "country": "Netherlands",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q27909648",
    "dish": "Hủ tiếu",
    "country": "Vietnam",
@@ -17523,6 +18038,19 @@
     "how much of each",
     "servings",
     "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q109039280",
+   "dish": "Ifisashi",
+   "country": "Zambia",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -17592,6 +18120,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q3195568",
+   "dish": "Kesra (bread)",
+   "country": "Algeria",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q279575",
    "dish": "Khachapuri",
    "country": "Georgia",
@@ -17601,6 +18142,32 @@
     "how much of each",
     "servings",
     "how long"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1275518",
+   "dish": "Kilishi",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q3197476",
+   "dish": "Kisra",
+   "country": "South Sudan",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -17683,19 +18250,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2427282",
-   "dish": "Lapis legit",
-   "country": "Netherlands",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2074267",
    "dish": "Lomi-lomi salmon",
    "country": "United States",
@@ -17703,6 +18257,19 @@
    "answered": 4,
    "missing": [
     "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2907412",
+   "dish": "Malawach",
+   "country": "Israel",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
     "how long",
     "variations"
    ],
@@ -17787,19 +18354,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q55593280",
-   "dish": "Nasi minyak",
-   "country": "Indonesia",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q6968581",
    "dish": "Natchitoches meat pie",
    "country": "United States",
@@ -17808,6 +18362,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q505711",
+   "dish": "Natto",
+   "country": "Japan",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -17839,9 +18406,48 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q22328037",
+   "dish": "Nyama choma",
+   "country": "Kenya",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q595744",
    "dish": "Oatmeal ball",
    "country": "Sweden",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q107358874",
+   "dish": "Ofe Owerri",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q112610072",
+   "dish": "Okpa",
+   "country": "Nigeria",
    "recipes": 1,
    "answered": 4,
    "missing": [
@@ -17874,19 +18480,6 @@
     "how much of each",
     "how long",
     "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q11697503",
-   "dish": "Pan de jamón",
-   "country": "Venezuela",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "variations",
-    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -18008,19 +18601,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1642157",
-   "dish": "Pinakbet",
-   "country": "Philippines",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5145957",
    "dish": "Pot liquor",
    "country": "United States",
@@ -18099,6 +18679,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q28457520",
+   "dish": "Rolex (food)",
+   "country": "Uganda",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q19958364",
    "dish": "Rollò",
    "country": "Italy",
@@ -18151,15 +18744,15 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q493749",
-   "dish": "Rødgrød",
-   "country": "Germany",
+   "qid": "Q2143166",
+   "dish": "Rømmegrøt",
+   "country": "Norway",
    "recipes": 1,
    "answered": 4,
    "missing": [
     "how much of each",
     "servings",
-    "how long"
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -18173,6 +18766,32 @@
     "how much of each",
     "servings",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2488715",
+   "dish": "Shiro (food)",
+   "country": "India",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q65040984",
+   "dish": "Silog",
+   "country": "Philippines",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long"
    ],
    "wikibooks_candidate": false
   },
@@ -18224,6 +18843,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7565043",
+   "dish": "Soup joumou",
+   "country": "Haiti",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -18281,19 +18913,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7605238",
-   "dish": "Steak and kidney pudding",
-   "country": "United Kingdom",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q16941232",
    "dish": "Steak de Burgo",
    "country": "United States",
@@ -18328,6 +18947,19 @@
    "missing": [
     "how much of each",
     "servings",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7684416",
+   "dish": "Tapalapa (bread)",
+   "country": "Senegal",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
     "variations"
    ],
    "wikibooks_candidate": false
@@ -18398,6 +19030,19 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q356690",
+   "dish": "Tripes à la mode de Caen",
+   "country": "France",
+   "recipes": 1,
+   "answered": 4,
+   "missing": [
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1190475",
    "dish": "Tteokbokki",
    "country": "South Korea",
@@ -18427,19 +19072,6 @@
    "qid": "Q2304005",
    "dish": "Uszka",
    "country": "Russia",
-   "recipes": 1,
-   "answered": 4,
-   "missing": [
-    "how much of each",
-    "servings",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q376845",
-   "dish": "Vanillekipferl",
-   "country": "Hungary",
    "recipes": 1,
    "answered": 4,
    "missing": [
@@ -18480,20 +19112,6 @@
    "qid": "Q447296",
    "dish": "Aloo gobhi",
    "country": "India",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q4796278",
-   "dish": "Arroz a la cubana",
-   "country": "Spain",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -18547,6 +19165,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2904916",
+   "dish": "Bagel toast",
+   "country": "Israel",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q2880033",
    "dish": "Bajadera",
    "country": "Croatia",
@@ -18571,6 +19203,20 @@
     "how long",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q107323701",
+   "dish": "Banga rice",
+   "country": "Nigeria",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -18659,51 +19305,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4948232",
-   "dish": "Boston bun",
-   "country": "Australia",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q995299",
-   "dish": "Bryndzové halušky",
-   "country": "Slovakia",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q3814037",
    "dish": "Buko pie",
    "country": "Philippines",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5034353",
-   "dish": "Cao lầu",
-   "country": "Vietnam",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -18785,8 +19389,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5102127",
-   "dish": "Chislic",
+   "qid": "Q7570647",
+   "dish": "Chicken mull",
    "country": "United States",
    "recipes": 1,
    "answered": 3,
@@ -18799,9 +19403,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2713498",
-   "dish": "Choripán",
-   "country": "Argentina",
+   "qid": "Q5102127",
+   "dish": "Chislic",
+   "country": "United States",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -18897,8 +19501,8 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5331480",
-   "dish": "Eba",
+   "qid": "Q113038928",
+   "dish": "Egbo (food)",
    "country": "Nigeria",
    "recipes": 1,
    "answered": 3,
@@ -18911,9 +19515,37 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q7553206",
+   "dish": "Egg soda",
+   "country": "Vietnam",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q1297721",
    "dish": "Eggs Sardou",
    "country": "United States",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q10271107",
+   "dish": "Ekuru",
+   "country": "Nigeria",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -18967,20 +19599,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q941004",
-   "dish": "Fufu",
-   "country": "Cuba",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q111443336",
    "dish": "Fyrstekake",
    "country": "Norway",
@@ -18995,9 +19613,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q18343466",
-   "dish": "Garmugia",
-   "country": "Italy",
+   "qid": "Q1320701",
+   "dish": "Genfo",
+   "country": "Ethiopia",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -19033,6 +19651,20 @@
     "servings",
     "how long",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q134817183",
+   "dish": "Isombe",
+   "country": "Rwanda",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -19121,6 +19753,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q2671154",
+   "dish": "Kitfo",
+   "country": "Ethiopia",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q219123",
    "dish": "Knafeh",
    "country": "Greece",
@@ -19187,6 +19833,20 @@
     "servings",
     "how long",
     "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q17116189",
+   "dish": "Kwacoco",
+   "country": "Cameroon",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
    ],
    "wikibooks_candidate": false
   },
@@ -19275,6 +19935,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q152336",
+   "dish": "Machacado con huevo",
+   "country": "United States",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q5408968",
    "dish": "Makki ki roti",
    "country": "India",
@@ -19285,6 +19959,20 @@
     "how long",
     "variations",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q6748129",
+   "dish": "Mandoca",
+   "country": "Venezuela",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -19373,20 +20061,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q6881572",
-   "dish": "Mishti doi",
-   "country": "India",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q6914349",
    "dish": "Mortadella sandwich",
    "country": "Brazil",
@@ -19404,6 +20078,20 @@
    "qid": "Q2905196",
    "dish": "Mulukhiyah",
    "country": "Lebanon",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q948994",
+   "dish": "Musakhan",
+   "country": "Palestine",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -19541,6 +20229,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q681301",
+   "dish": "Papet Vaudois",
+   "country": "Switzerland",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7171328",
    "dish": "Pesarattu",
    "country": "India",
@@ -19551,6 +20253,20 @@
     "servings",
     "how long",
     "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7191338",
+   "dish": "Pie floater",
+   "country": "Australia",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -19572,6 +20288,20 @@
    "qid": "Q65049504",
    "dish": "Poi (dessert)",
    "country": "Samoa",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q1069603",
+   "dish": "Rassolnik",
+   "country": "Russia",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -19611,6 +20341,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q17099188",
+   "dish": "Rosół",
+   "country": "Poland",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q7370537",
    "dish": "Roti john",
    "country": "Indonesia",
@@ -19625,37 +20369,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2143166",
-   "dish": "Rømmegrøt",
-   "country": "Norway",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2293551",
    "dish": "Sabzi polo",
    "country": "Iran",
-   "recipes": 1,
-   "answered": 3,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q131442",
-   "dish": "Sachertorte",
-   "country": "Hungary",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -19863,6 +20579,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q4748563",
+   "dish": "Tempoyak",
+   "country": "Indonesia",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q3995818",
    "dish": "Tortelli",
    "country": "Italy",
@@ -19880,6 +20610,20 @@
    "qid": "Q3539309",
    "dish": "Trinxat",
    "country": "France",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q7856139",
+   "dish": "Turon (food)",
+   "country": "Philippines",
    "recipes": 1,
    "answered": 3,
    "missing": [
@@ -19933,6 +20677,20 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q8075336",
+   "dish": "Zuppa alla modenese",
+   "country": "Italy",
+   "recipes": 1,
+   "answered": 3,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q249169",
    "dish": "Zōni",
    "country": "Japan",
@@ -19950,6 +20708,21 @@
    "qid": "Q138542244",
    "dish": "Acarajé",
    "country": "Brazil",
+   "recipes": 1,
+   "answered": 2,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
+   "qid": "Q2984652",
+   "dish": "Asida",
+   "country": "Sudan",
    "recipes": 1,
    "answered": 2,
    "missing": [
@@ -20067,6 +20840,21 @@
    "wikibooks_candidate": false
   },
   {
+   "qid": "Q17110849",
+   "dish": "Kondowole",
+   "country": "Malawi",
+   "recipes": 1,
+   "answered": 2,
+   "missing": [
+    "how much of each",
+    "servings",
+    "how long",
+    "variations",
+    "region that cooks it"
+   ],
+   "wikibooks_candidate": false
+  },
+  {
    "qid": "Q108568436",
    "dish": "Nilaga",
    "country": "Philippines",
@@ -20085,21 +20873,6 @@
    "qid": "Q3594122",
    "dish": "Oeufs en meurette",
    "country": "France",
-   "recipes": 1,
-   "answered": 2,
-   "missing": [
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q681301",
-   "dish": "Papet Vaudois",
-   "country": "Switzerland",
    "recipes": 1,
    "answered": 2,
    "missing": [
@@ -20201,20 +20974,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q4739207",
-   "dish": "Amala (food)",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q14595838",
    "dish": "Amplang",
    "country": "Indonesia",
@@ -20297,20 +21056,6 @@
     "how long"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q122999857",
-   "dish": "Asaro (food)",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q4807004",
@@ -20859,20 +21604,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q564567",
-   "dish": "Bánh chưng",
-   "country": "Vietnam",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5004810",
    "dish": "Bánh rế",
    "country": "Vietnam",
@@ -21279,20 +22010,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3543525",
-   "dish": "Dinuguan",
-   "country": "Philippines",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q3033269",
    "dish": "Dobara (Algerian dish)",
    "country": "Algeria",
@@ -21604,20 +22321,6 @@
    "qid": "Q1522820",
    "dish": "Gibanica",
    "country": "Serbia",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q495360",
-   "dish": "Gimbap",
-   "country": "South Korea",
    "recipes": 0,
    "answered": 3,
    "missing": [
@@ -22119,20 +22822,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5262436",
-   "dish": "Klepon",
-   "country": "Indonesia",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q17107651",
    "dish": "Koba (sweet)",
    "country": "Madagascar",
@@ -22346,20 +23035,6 @@
    "qid": "Q1799455",
    "dish": "Lablabi",
    "country": "Tunisia",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1809371",
-   "dish": "Lahoh",
-   "country": "Somalia",
    "recipes": 0,
    "answered": 3,
    "missing": [
@@ -23757,20 +24432,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q65040984",
-   "dish": "Silog",
-   "country": "Philippines",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q7525342",
    "dish": "Siomay",
    "country": "Indonesia",
@@ -24460,20 +25121,6 @@
    "qid": "Q303956",
    "dish": "Zakuski",
    "country": "Russia",
-   "recipes": 0,
-   "answered": 3,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q96067581",
-   "dish": "Zalabiyeh",
-   "country": "Palestine",
    "recipes": 0,
    "answered": 3,
    "missing": [
@@ -25859,21 +26506,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2904916",
-   "dish": "Bagel toast",
-   "country": "Israel",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5696815",
    "dish": "Baghali ghatogh",
    "country": "Iran",
@@ -26110,21 +26742,6 @@
     "servings",
     "how long",
     "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q107323701",
-   "dish": "Banga rice",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
    ],
    "wikibooks_candidate": false
   },
@@ -27479,21 +28096,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q181418",
-   "dish": "Buchteln",
-   "country": "Germany",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q852261",
    "dish": "Buckling (fish)",
    "country": "Norway",
@@ -27992,21 +28594,6 @@
    "qid": "Q28134919",
    "dish": "Cachito",
    "country": "Venezuela",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2060858",
-   "dish": "Cachupa",
-   "country": "Cape Verde",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -28847,21 +29434,6 @@
    "qid": "Q7249903",
    "dish": "Chiayi turkey rice",
    "country": "Taiwan",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q7570647",
-   "dish": "Chicken mull",
-   "country": "United States",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -30269,21 +30841,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3026484",
-   "dish": "Dibi (food)",
-   "country": "Senegal",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q20981512",
    "dish": "Dikgobe",
    "country": "Botswana",
@@ -30434,21 +30991,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1238597",
-   "dish": "Domoda",
-   "country": "The Gambia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q141293",
    "dish": "Dondurma",
    "country": "Turkey",
@@ -30507,21 +31049,6 @@
     "variations"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2500197",
-   "dish": "Dovga",
-   "country": "Azerbaijan",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q13466069",
@@ -30794,21 +31321,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q113038928",
-   "dish": "Egbo (food)",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q7145091",
    "dish": "Eggplant kebab",
    "country": "Turkey",
@@ -30887,36 +31399,6 @@
    "qid": "Q4699128",
    "dish": "Eish merahrah",
    "country": "Egypt",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q10271107",
-   "dish": "Ekuru",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q107358554",
-   "dish": "Ekwang",
-   "country": "Cameroon",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -31439,21 +31921,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2482440",
-   "dish": "Fit-fit",
-   "country": "Ethiopia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q8961756",
    "dish": "Flaki",
    "country": "Poland",
@@ -31587,21 +32054,6 @@
     "variations"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q5465590",
-   "dish": "Fool's Gold Loaf",
-   "country": "United States",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q3080408",
@@ -31844,21 +32296,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q5509249",
-   "dish": "Funkaso",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q843549",
    "dish": "Fuqi feipian",
    "country": "China",
@@ -32087,21 +32524,6 @@
    "qid": "Q3759296",
    "dish": "Gelo di melone",
    "country": "Italy",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1320701",
-   "dish": "Genfo",
-   "country": "Ethiopia",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -32459,21 +32881,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2060624",
-   "dish": "Gored gored",
-   "country": "Ethiopia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q5719932",
    "dish": "Gosh-e fil",
    "country": "Afghanistan",
@@ -32552,21 +32959,6 @@
    "qid": "Q130513962",
    "dish": "Guastedda dolce nissena",
    "country": "Italy",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q980840",
-   "dish": "Gudeg",
-   "country": "Indonesia",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -33272,21 +33664,6 @@
    "qid": "Q106578055",
    "dish": "Ice kenkey",
    "country": "Ghana",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q109039280",
-   "dish": "Ifisashi",
-   "country": "Zambia",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -34499,21 +34876,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3195568",
-   "dish": "Kesra (bread)",
-   "country": "Algeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q10314235",
    "dish": "Kesäkeitto",
    "country": "Finland",
@@ -34814,21 +35176,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1275518",
-   "dish": "Kilishi",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q6407655",
    "dish": "Killie pie",
    "country": "United Kingdom",
@@ -34934,21 +35281,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q3197476",
-   "dish": "Kisra",
-   "country": "South Sudan",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q111914087",
    "dish": "Kissuto rombo",
    "country": "Angola",
@@ -34997,21 +35329,6 @@
    "qid": "Q6418060",
    "dish": "Kitchener bun",
    "country": "Australia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2671154",
-   "dish": "Kitfo",
-   "country": "Ethiopia",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -35622,21 +35939,6 @@
     "variations"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q6421494",
-   "dish": "Kuli-kuli",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q12492887",
@@ -36704,21 +37006,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2907412",
-   "dish": "Malawach",
-   "country": "Israel",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q3183248",
    "dish": "Malay sponge cake",
    "country": "Malaysia",
@@ -36887,21 +37174,6 @@
    "qid": "Q6747205",
    "dish": "Manchamanteles",
    "country": "Mexico",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q6748129",
-   "dish": "Mandoca",
-   "country": "Venezuela",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -37784,21 +38056,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q112860630",
-   "dish": "Miyan taushe",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q716842",
    "dish": "Miyeok-guk",
    "country": "South Korea",
@@ -38237,21 +38494,6 @@
    "qid": "Q1587123",
    "dish": "Murtabak",
    "country": "Indonesia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q948994",
-   "dish": "Musakhan",
-   "country": "Palestine",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -38894,21 +39136,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q505711",
-   "dish": "Natto",
-   "country": "Japan",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q12555954",
    "dish": "Nauryz kozhe",
    "country": "Kazakhstan",
@@ -39134,21 +39361,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q22328037",
-   "dish": "Nyama choma",
-   "country": "Kenya",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q11696257",
    "dish": "Nürnberger Rostbratwurst",
    "country": "Germany",
@@ -39269,21 +39481,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q107358874",
-   "dish": "Ofe Owerri",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q138854971",
    "dish": "Ofe akwụ",
    "country": "Nigeria",
@@ -39347,21 +39544,6 @@
    "qid": "Q1136876",
    "dish": "Okinawa soba",
    "country": "Japan",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q112610072",
-   "dish": "Okpa",
-   "country": "Nigeria",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -39627,21 +39809,6 @@
     "variations"
    ],
    "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q113070503",
-   "dish": "Otong soup",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
   },
   {
    "qid": "Q983032",
@@ -40769,39 +40936,9 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q316244",
-   "dish": "Pickert",
-   "country": "Germany",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
    "qid": "Q7190902",
    "dish": "Pickled beet egg",
    "country": "United States",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q7191338",
-   "dish": "Pie floater",
-   "country": "Australia",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -42254,21 +42391,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q1069603",
-   "dish": "Rassolnik",
-   "country": "Russia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q4390491",
    "dish": "Rasstegai",
    "country": "Russia",
@@ -42479,21 +42601,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q28457520",
-   "dish": "Rolex (food)",
-   "country": "Uganda",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q22230854",
    "dish": "Rolled flour porridge",
    "country": "South Sudan",
@@ -42614,21 +42721,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q17099188",
-   "dish": "Rosół",
-   "country": "Poland",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q13568060",
    "dish": "Roti (wrap)",
    "country": "Trinidad and Tobago",
@@ -42676,21 +42768,6 @@
   {
    "qid": "Q19747511",
    "dish": "Roti gambang",
-   "country": "Indonesia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q1287919",
-   "dish": "Roti jala",
    "country": "Indonesia",
    "recipes": 0,
    "answered": 2,
@@ -42932,21 +43009,6 @@
    "qid": "Q15983343",
    "dish": "Sago soup",
    "country": "China",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q96404818",
-   "dish": "Saj bread",
-   "country": "Lebanon",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -44024,21 +44086,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q2488715",
-   "dish": "Shiro (food)",
-   "country": "India",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q623247",
    "dish": "Shkedei marak",
    "country": "Israel",
@@ -44207,36 +44254,6 @@
    "qid": "Q903997",
    "dish": "Simit",
    "country": "Greece",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q107358612",
-   "dish": "Sinasir",
-   "country": "Nigeria",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": true
-  },
-  {
-   "qid": "Q9077681",
-   "dish": "Sincronizada",
-   "country": "Mexico",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -44627,21 +44644,6 @@
    "qid": "Q12709581",
    "dish": "Soto padang",
    "country": "Indonesia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q7565043",
-   "dish": "Soup joumou",
-   "country": "Haiti",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -45584,21 +45586,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7684416",
-   "dish": "Tapalapa (bread)",
-   "country": "Senegal",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q518108",
    "dish": "Tarhonya",
    "country": "Hungary",
@@ -45796,21 +45783,6 @@
   {
    "qid": "Q7695520",
    "dish": "Tekwan",
-   "country": "Indonesia",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q4748563",
-   "dish": "Tempoyak",
    "country": "Indonesia",
    "recipes": 0,
    "answered": 2,
@@ -46454,21 +46426,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q356690",
-   "dish": "Tripes à la mode de Caen",
-   "country": "France",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q28228815",
    "dish": "Troccoli",
    "country": "Italy",
@@ -46607,21 +46564,6 @@
    "qid": "Q18355112",
    "dish": "Turkey Devonshire",
    "country": "United States",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q7856139",
-   "dish": "Turon (food)",
-   "country": "Philippines",
    "recipes": 0,
    "answered": 2,
    "missing": [
@@ -47609,21 +47551,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q8075336",
-   "dish": "Zuppa alla modenese",
-   "country": "Italy",
-   "recipes": 0,
-   "answered": 2,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q2444993",
    "dish": "Çiğ köfte",
    "country": "Turkey",
@@ -47936,22 +47863,6 @@
    "qid": "Q8205079",
    "dish": "Arroz carreteiro",
    "country": "Brazil",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q2984652",
-   "dish": "Asida",
-   "country": "Sudan",
    "recipes": 0,
    "answered": 1,
    "missing": [
@@ -49309,22 +49220,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q7553206",
-   "dish": "Egg soda",
-   "country": "Vietnam",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q16834748",
    "dish": "Eggplant papoutsaki",
    "country": "Greece",
@@ -50045,22 +49940,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q134817183",
-   "dish": "Isombe",
-   "country": "Rwanda",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q1537922",
    "dish": "Isterband",
    "country": "Sweden",
@@ -50653,22 +50532,6 @@
    "wikibooks_candidate": false
   },
   {
-   "qid": "Q17110849",
-   "dish": "Kondowole",
-   "country": "Malawi",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
    "qid": "Q21588272",
    "dish": "Krantz cake",
    "country": "Israel",
@@ -50720,22 +50583,6 @@
    "qid": "Q57206027",
    "dish": "Kung sarong",
    "country": "Thailand",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q17116189",
-   "dish": "Kwacoco",
-   "country": "Cameroon",
    "recipes": 0,
    "answered": 1,
    "missing": [
@@ -50992,22 +50839,6 @@
    "qid": "Q1578447",
    "dish": "Lucanica",
    "country": "Italy",
-   "recipes": 0,
-   "answered": 1,
-   "missing": [
-    "ingredients",
-    "how much of each",
-    "servings",
-    "how long",
-    "variations",
-    "region that cooks it"
-   ],
-   "wikibooks_candidate": false
-  },
-  {
-   "qid": "Q152336",
-   "dish": "Machacado con huevo",
-   "country": "United States",
    "recipes": 0,
    "answered": 1,
    "missing": [

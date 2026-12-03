@@ -24,7 +24,7 @@ def frame(**overrides: list) -> pd.DataFrame:
 
 def test_a_full_recipe_without_measurements_stops_at_level_4() -> None:
     g = recipe_debt.recipe_gaps(frame()).iloc[0]
-    assert g["level"] == 4 and g["missing measurements"] and g["score"] == 83     # 5 of the 6 parts
+    assert g["level"] == 4 and g["missing measurements"] and g["score"] == 80     # all but measurements (20 of 100)
 
 
 def test_each_level_needs_the_ones_below() -> None:
@@ -67,3 +67,12 @@ def test_the_committed_audit_adds_up_its_debt() -> None:
     debt = json.loads((ROOT / "data" / "knowledge" / "quality" / "recipe_debt.json").read_text(encoding="utf-8"))
     assert debt["summary"]["total_debt"] == sum(r["debt"] for r in debt["rows"])
     assert sum(debt["summary"]["bands"].values()) == debt["with_a_recipe"]
+
+
+def test_one_total_time_counts_and_a_measured_page_reaches_level_5() -> None:
+    g = recipe_debt.recipe_gaps(frame(source=["wikibooks"], prep_minutes=[None], cook_minutes=[None], minutes=[60.0],
+                                      measured=[True])).iloc[0]
+    assert not g["missing prep time"] and not g["missing cook time"] and not g["missing measurements"]
+    assert g["level"] == 5 and g["score"] == 100
+    g = recipe_debt.recipe_gaps(frame(prep_minutes=[None], cook_minutes=[None], minutes=[None])).iloc[0]
+    assert g["missing prep time"] and g["missing cook time"] and g["level"] == 3 and g["score"] == 60
