@@ -1,4 +1,4 @@
-# Atlas health (2026-11-30)
+# Atlas health (2026-12-02)
 
 The five measures, the atlas debt and release readiness, from `scripts/knowledge/atlas_health.py` (metrics built 2026-11-30). **Audit only.** Start a session with [curator_handoff.md](curator_handoff.md); what to review first: [review_impact.md](review_impact.md).
 
@@ -8,6 +8,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 - UN members: 163 of 193
 - Atlas debt: 3.1 per country
 - Story debt: 26 countries
+- Recipe debt: 19,908 parts; 0 complete recipes
 - Campaign: Q1. Regional source discovery
 - Blocked by: source (a second free regional source (Wikidata links few dishes, item 36))
 
@@ -17,7 +18,7 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 - **Representation:** dish families and categories 711; countries with three dishes or more 130; countries with a story 145; Indigenous traditions tracked 6
 - **Enrichment:** entries with a story (History or Origin sentences) 2,759; entries with a Wikidata origin 4,194; entries linked to a family 4,095; entries with a culinary region 644; rich dishes 579; fair dishes 1,567; thin dishes 1,723
 - **Preservation:** entries with an Indigenous tradition 29; Indigenous traditions tracked 6
-- **Governance:** 43 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 12 answered by a person; none closed by Claude.
+- **Governance:** 44 review items logged in [needs_human_review.md](../governance/needs_human_review.md), 13 answered by a person; none closed by Claude.
 
 ## Atlas debt
 
@@ -31,6 +32,10 @@ The five measures, the atlas debt and release readiness, from `scripts/knowledge
 | one dish only | 2 | 28 | 56 |
 | no photo | 1 | 43 | 43 |
 | weak Walter | 1 | 3 | 3 |
+
+## Recipe debt
+
+From [recipe_debt.md](recipe_debt.md): 19,908 missing recipe parts of 27,083 (seven per dish; a dish with no recipe owes all seven). 1,649 of 3,869 dishes have a recipe, 0 are complete (level 5 or 6); average score 71.0%, 0 dishes at 90% or more, 272 under 50%. Under the recipe accuracy charter (2026-12-02) lowering it comes before adding dishes.
 
 ### Regions with the most debt per country
 

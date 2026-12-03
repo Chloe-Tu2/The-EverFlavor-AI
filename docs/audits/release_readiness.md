@@ -1,4 +1,4 @@
-# Release readiness (2026-11-30)
+# Release readiness (2026-12-02)
 
 Done, waiting on a person, open for Claude, per release gate in the planner. From `scripts/knowledge/atlas_health.py`.
 
