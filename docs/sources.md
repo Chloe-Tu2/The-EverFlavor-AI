@@ -12,10 +12,11 @@ Every dataset the pipeline uses, with its license and how it is accessed. The no
 | Hugging Face: recipes-with-nutrition | <https://huggingface.co/datasets/datahiveai/recipes-with-nutrition> | See the dataset page | `datasets.load_dataset` | Revision `33ff70ba3dc1a1a77395fc477934b4ffb18a347d` | 2.4.3 |
 | US Census Bureau: 2025 ZCTA Gazetteer | <https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html> | Public domain (US government work) | One download; `data/reference/houston_zcta.csv` keeps the 163 ZIP areas in the Greater Houston box (GEOID and centre) | 2025 national file, downloaded 2026-11-23 | the map (store locator) |
 | CulinaryDB (Complex Systems Lab, IIIT-Delhi) | <https://cosylab.iiitd.edu.in/culinarydb/> | CC BY-NC-SA 3.0 (non-commercial, with credit) | Official zip download | `CulinaryDB.zip` as downloaded | 2.4.5 |
+| Mpichi dataset (Congolese recipes, Mpichi / Likeur) | <https://github.com/Likeur/mpichi-dataset> | CC BY 4.0 (with credit: "Mpichi / Likeur", <https://mpichi.likeur.xyz>) | `data/recipes.jsonl` downloaded from the repository (photos not used: each has its own licence) | Version 1.6.0, updated 2026-11-04; read 2026-12-03 | `scripts/knowledge/mpichi_recipes.py` |
 | TheMealDB | <https://www.themealdb.com> | See the site's terms | Public JSON API (free test key `1`), paced requests | As collected | 2.4.6 |
 
-The live site (`data/demo/`, public in git) carries only the recipes we may share: Hugging Face and CulinaryDB
-(73,148 rows, `scripts/demo_recipes.py`). CulinaryDB's rows there stay under CC BY-NC-SA 3.0, credited to the
+The live site (`data/demo/`, public in git) carries only the recipes we may share: Hugging Face, CulinaryDB and Mpichi
+(73,305 rows, `scripts/demo_recipes.py`). CulinaryDB's rows there stay under CC BY-NC-SA 3.0, credited to the
 Complex Systems Lab, IIIT-Delhi, for non-commercial use. Food.com and TheMealDB stay off the live site.
 
 ## Nutrition and product data

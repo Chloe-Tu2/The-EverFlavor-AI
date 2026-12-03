@@ -1883,7 +1883,7 @@ with settings_spot.container(key="settings"), st.popover("Settings"):
     idea_col.link_button("Suggest a feature", FEEDBACK["idea"], width="stretch")
     with st.expander("Data on this computer"):
         edition = {"full": "the full recipe data (notebook 01)",
-                   "demo": "the shared recipe data (73,148 freely licensed recipes, as on the live site)"}.get(DATA_STATUS["edition"], "none")
+                   "demo": "the shared recipe data (73,305 freely licensed recipes, as on the live site)"}.get(DATA_STATUS["edition"], "none")
         st.caption(f"Running on {edition}.")
         for name, adds, how in DATA_STATUS["missing"]:
             st.caption(f"Missing `{name}`: no {adds} ({how}).")
