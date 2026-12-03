@@ -646,7 +646,7 @@ A pack is for the team's own computers or private storage only: several recipe s
 | **About this dish** | Ingredients, cookware ("You'll need"), the steps one at a time, nutrition per serving, "Where to buy" (specialty ingredients, then stores), a YouTube search for the dish, and your waiter (below) |
 | **Check my recipe** | Paste anything (a list, a whole recipe, a family card). Each finding gets a pixel sign for how serious it is (stop sign, warning, caution, information, all clear) and says how sure we are (verified, likely, possible, unknown), with "may contain" foods, how the dish is made (raw, fermented, charred, aged) and a nutrition estimate for the servings you give |
 | **Map: Houston** | 5,473 grocers, restaurants and butchers in Greater Houston from OpenStreetMap; each diet or cuisine claim shows its evidence (verified, likely, unknown) and why. A card copies the address in one tap and links to the place's website. No location is asked |
-| **Ingredient check** (testing) | Take or upload a photo of one ingredient: CLIP suggests what it is, and notebook 05's freshness models say whether it looks fresh, aging or may be spoiled (13 fruits and vegetables, and fish by the eye). Marked as being tested: accuracy varies and the AI can be wrong; it only judges how food looks, never that it is safe to eat. The photo is not saved. Needs PyTorch and the models, so it runs on a computer with the full project |
+| **Ingredient check** (testing) | Take or upload a photo of one ingredient: CLIP suggests what it is, and notebook 05's freshness models say whether it looks fresh, aging or may be spoiled (13 fruits and vegetables, and fish by the eye). Marked as being tested: accuracy varies and the AI can be wrong; it only judges how food looks, never that it is safe to eat. The photo is not saved. On the live site too (CPU-only PyTorch and the six models in `models/freshness/`, 36 MB); there the person picks the item, because CLIP is too large for the free hosting |
 | **Saved** (top right) | Recipes you save stay in this browser on this device (beta), with a backup file to move them; Settings can turn remembering off or clear them |
 | **What's new** (the bell) | The latest notes, under the team's banners |
 | **Report a bug / Suggest a feature** | In Settings and the footer: the project's GitHub issue forms, with the version filled in |
@@ -795,7 +795,7 @@ The-EverFlavor-AI/
 │   ├── governance/         # Secret, PII, provenance and hygiene scans (the secret scan fails CI)
 │   └── knowledge/          # Collect the waiter's dish facts, the audits, coverage and work queues
 ├── design/           # Pixel art (kitchens, chefs, signs, banners, all drawn by code), icons and the design plan
-├── models/           # Fitted baseline pipeline (generated, not committed)
+├── models/           # Fitted baseline pipeline (generated, not committed); freshness/: the six freshness models (committed)
 ├── src/
 │   └── everflavor/   # Shared code: imported by the notebook now and by the agents later
 │       ├── sources.py, environment.py   # downloads, secrets, download checker

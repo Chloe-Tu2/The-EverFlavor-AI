@@ -21,7 +21,9 @@ __pycache__/
 venv/
 
 # Fitted models - recreated by the notebook (section 6.6)
-models/
+models/*
+# ...except the freshness models (6 x 6 MB), which the live site needs for the Ingredient check
+!models/freshness/
 
 # Personal editor and assistant settings - each person keeps their own
 .vscode/*
