@@ -1,0 +1,383 @@
+{
+ "by": "scripts/knowledge/wikibooks_cookbook.py",
+ "built_on": "2026-12-02",
+ "dump": "enwikibooks-20261201-pages-articles.xml.bz2",
+ "licence": "CC BY-SA 4.0 (Wikibooks contributors)",
+ "measured_rule": "at least 3 ingredient lines, 75% of them with an amount",
+ "numbers": {
+  "pages": 3675,
+  "with_ingredients": 3428,
+  "measured": 2413,
+  "with_steps": 3385,
+  "with_servings": 459,
+  "with_yield_only": 164,
+  "with_time": 276,
+  "with_temperature": 906,
+  "tagged_incomplete": 87,
+  "with_conflicts": 3,
+  "measured_steps_servings": 252,
+  "atlas_dishes_matched": 386,
+  "atlas_dishes_with_a_full_candidate": 34,
+  "candidates_by_current_level": {
+   "0": 9,
+   "1": 1,
+   "2": 2,
+   "3": 1,
+   "4": 21
+  }
+ },
+ "conflicts": [
+  {
+   "title": "Cookbook:Pea Soup (Québécois Style)",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Pea_Soup_(Québécois_Style)",
+   "conflicts": [
+    "time: 280 min vs 270 min"
+   ]
+  },
+  {
+   "title": "Cookbook:Jollof Rice",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Jollof_Rice",
+   "conflicts": [
+    "servings: 4 vs 6",
+    "time: 90 min vs 60 min"
+   ]
+  },
+  {
+   "title": "Cookbook:Abacha",
+   "url": "https://en.wikibooks.org/wiki/Cookbook:Abacha",
+   "conflicts": [
+    "servings: 5 vs 6"
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "qid": "Q1059273",
+   "dish": "Chakalaka",
+   "country": "South Africa",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Chakalaka (South African Vegetable Stew)"
+   ]
+  },
+  {
+   "qid": "Q107358612",
+   "dish": "Sinasir",
+   "country": "Nigeria",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Sinasir (Nigerian Rice Pancake)"
+   ]
+  },
+  {
+   "qid": "Q112860630",
+   "dish": "Miyan taushe",
+   "country": "Nigeria",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Miyan Taushe (Hausa Pumpkin Soup)"
+   ]
+  },
+  {
+   "qid": "Q113070503",
+   "dish": "Otong soup",
+   "country": "Nigeria",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Otong Soup"
+   ]
+  },
+  {
+   "qid": "Q11339918",
+   "dish": "Macaroni salad",
+   "country": "Indonesia",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Macaroni Salad"
+   ]
+  },
+  {
+   "qid": "Q122999857",
+   "dish": "Asaro (food)",
+   "country": "Nigeria",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Asaro"
+   ]
+  },
+  {
+   "qid": "Q1364509",
+   "dish": "Jambalaya",
+   "country": "United States",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Jambalaya I",
+    "Cookbook:Jambalaya II"
+   ]
+  },
+  {
+   "qid": "Q166128",
+   "dish": "Picadillo",
+   "country": "Mexico",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Picadillo (Beef with Potatoes and Tomatoes)"
+   ]
+  },
+  {
+   "qid": "Q1710389",
+   "dish": "Hash browns",
+   "country": "United States",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Hash Browns"
+   ]
+  },
+  {
+   "qid": "Q183095",
+   "dish": "Ratatouille",
+   "country": "France",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Ratatouille I",
+    "Cookbook:Ratatouille II"
+   ]
+  },
+  {
+   "qid": "Q2478703",
+   "dish": "Khichdi",
+   "country": "India",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Khichdi (South Asian Rice and Lentils)"
+   ]
+  },
+  {
+   "qid": "Q2500197",
+   "dish": "Dovga",
+   "country": "Azerbaijan",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Dovga (Azerbaijani Yogurt Soup)"
+   ]
+  },
+  {
+   "qid": "Q25004446",
+   "dish": "Breakfast burrito",
+   "country": "United States",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Breakfast Burrito"
+   ]
+  },
+  {
+   "qid": "Q2681008",
+   "dish": "Huevos rancheros",
+   "country": "United States",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Huevos Rancheros"
+   ]
+  },
+  {
+   "qid": "Q3026484",
+   "dish": "Dibi (food)",
+   "country": "Senegal",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Dibi (Senegalese Grilled Meat)"
+   ]
+  },
+  {
+   "qid": "Q312839",
+   "dish": "Crème brûlée",
+   "country": "France",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Crème Brûlée I",
+    "Cookbook:Crème Brûlée II",
+    "Cookbook:Crème Brûlée III"
+   ]
+  },
+  {
+   "qid": "Q316244",
+   "dish": "Pickert",
+   "country": "Germany",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Pickert (German Potato Dumpling)"
+   ]
+  },
+  {
+   "qid": "Q3276353",
+   "dish": "Apple cake",
+   "country": "Germany",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Apple Cake"
+   ]
+  },
+  {
+   "qid": "Q378341",
+   "dish": "Macaroni and cheese",
+   "country": "Jamaica",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Macaroni and Cheese (Vegan)",
+    "Cookbook:Macaroni and Cheese (Baked)",
+    "Cookbook:Macaroni and Cheese (Microwaved)",
+    "Cookbook:Macaroni and Cheese I",
+    "Cookbook:Macaroni and Cheese II"
+   ]
+  },
+  {
+   "qid": "Q4939431",
+   "dish": "Boliche",
+   "country": "Cuba",
+   "level_now": 1,
+   "pages": [
+    "Cookbook:Boliche (Cuban Chorizo-Stuffed Roast)"
+   ]
+  },
+  {
+   "qid": "Q5096288",
+   "dish": "Chicken bog",
+   "country": "United States",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Chicken Bog I",
+    "Cookbook:Chicken Bog II",
+    "Cookbook:Chicken Bog III",
+    "Cookbook:Chicken Bog (Grand Strand)"
+   ]
+  },
+  {
+   "qid": "Q5096312",
+   "dish": "Chicken parmesan",
+   "country": "Australia",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Chicken Parmesan"
+   ]
+  },
+  {
+   "qid": "Q5139863",
+   "dish": "Coconut rice",
+   "country": "Jamaica",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Coconut Rice (Nasi Lemak)",
+    "Cookbook:Coconut Rice (Indonesian)",
+    "Cookbook:Coconut Rice (Indian)"
+   ]
+  },
+  {
+   "qid": "Q527323",
+   "dish": "Coq au vin",
+   "country": "France",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Coq au Vin I",
+    "Cookbook:Coq au Vin II",
+    "Cookbook:Coq au Vin III"
+   ]
+  },
+  {
+   "qid": "Q5300145",
+   "dish": "Doubles (food)",
+   "country": "Trinidad and Tobago",
+   "level_now": 3,
+   "pages": [
+    "Cookbook:Doubles (Trinidadian Bread with Curried Chickpeas)"
+   ]
+  },
+  {
+   "qid": "Q5465590",
+   "dish": "Fool's Gold Loaf",
+   "country": "United States",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Fool's Gold Loaf"
+   ]
+  },
+  {
+   "qid": "Q59134",
+   "dish": "Kheer",
+   "country": "India",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Kheer (Rice Pudding)"
+   ]
+  },
+  {
+   "qid": "Q5946107",
+   "dish": "Mexican rice",
+   "country": "Mexico",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Mexican Rice I",
+    "Cookbook:Mexican Rice II"
+   ]
+  },
+  {
+   "qid": "Q607690",
+   "dish": "Tabbouleh",
+   "country": "Lebanon",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Tabbouleh II",
+    "Cookbook:Tabbouleh III",
+    "Cookbook:Tabbouleh I",
+    "Cookbook:Tabbouleh VI",
+    "Cookbook:Tabbouleh IV"
+   ]
+  },
+  {
+   "qid": "Q6421494",
+   "dish": "Kuli-kuli",
+   "country": "Nigeria",
+   "level_now": 0,
+   "pages": [
+    "Cookbook:Kuli-kuli"
+   ]
+  },
+  {
+   "qid": "Q7398745",
+   "dish": "Saffron rice",
+   "country": "Seychelles",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Saffron Rice"
+   ]
+  },
+  {
+   "qid": "Q832791",
+   "dish": "Focaccia",
+   "country": "Italy",
+   "level_now": 4,
+   "pages": [
+    "Cookbook:Focaccia II",
+    "Cookbook:Focaccia I",
+    "Cookbook:Focaccia (Genovese)"
+   ]
+  },
+  {
+   "qid": "Q890360",
+   "dish": "Fårikål",
+   "country": "Norway",
+   "level_now": 2,
+   "pages": [
+    "Cookbook:Fårikål (Norwegian Lamb and Cabbage Stew)"
+   ]
+  },
+  {
+   "qid": "Q995299",
+   "dish": "Bryndzové halušky",
+   "country": "Slovakia",
+   "level_now": 2,
+   "pages": [
+    "Cookbook:Bryndzové Halušky (Slovak Dumplings with Cheese)"
+   ]
+  }
+ ]
+}

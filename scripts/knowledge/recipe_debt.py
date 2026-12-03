@@ -20,6 +20,11 @@ gets a level (0 no recipe, 1 ingredients, 2 + steps, 3 + servings, 4 + prep and 
 prep time, cook time). Only levels 5 and 6 count as complete. Not checked yet: that each ingredient maps to a known
 ingredient, and contradictory quantities (no source keeps quantities).
 
+Recipe debt in numbers (med27-coder's overnight charter, 2026-12-02): a dish's debt is how many of the seven
+parts (the six above and a source link) its best recipe lacks; a dish with no recipe owes all seven. The total is
+the sum over all dishes, so "debt removed" is one number between two runs. Also reported: the average score, the
+score bands, recipes at 90% or more and under 50%, and the debt per country and per cuisine family.
+
 Writes data/knowledge/quality/recipe_debt.json (per dish: the gaps of its best recipe) and docs/audits/recipe_debt.md.
 """
 from __future__ import annotations
@@ -52,6 +57,40 @@ MAX_SERVINGS = 50
 MAX_PREP_MINUTES = 48 * 60
 MAX_COOK_MINUTES = 72 * 60
 REVIEWED_SOURCES: set[str] = set()   # recipe sources a person has reviewed (level 6): none yet, review item 44
+BANDS = [(90, 100, "90-100%"), (70, 89, "70-89%"), (50, 69, "50-69%"), (0, 49, "under 50%")]
+
+
+def dish_debt(gaps: list[str]) -> int:
+    """How many of the seven parts (GAPS) a dish's best recipe lacks; a dish with no recipe owes all seven."""
+    return len(GAPS) if gaps == ["no recipe"] else len(gaps)
+
+
+def summary(rows: list[dict], scores: pd.Series) -> dict:
+    """The run's numbers: total debt, average score of the dishes with a recipe and of every linked recipe, the
+    score bands, and how many dishes are at 90% or more and under 50%."""
+    dish_scores = pd.Series([r["score"] for r in rows if r["recipes"]], dtype=float)
+    return {"total_debt": sum(r["debt"] for r in rows), "debt_if_nothing": len(rows) * len(GAPS),
+            "average_dish_score": round(float(dish_scores.mean()), 1) if len(dish_scores) else 0.0,
+            "average_recipe_score": round(float(scores.mean()), 1) if len(scores) else 0.0,
+            "recipes_scored": len(scores),
+            "bands": {name: int(dish_scores.between(lo, hi).sum()) for lo, hi, name in BANDS},
+            "at_least_90": int((dish_scores >= 90).sum()), "under_50": int((dish_scores < 50).sum())}
+
+
+def debt_by(rows: list[dict], key: str) -> list[dict]:
+    """Debt per country or cuisine family, the largest first."""
+    out: dict[str, dict] = {}
+    for r in rows:
+        g = out.setdefault(r[key] or "", {key: r[key] or "", "dishes": 0, "with_a_recipe": 0, "debt": 0, "scores": []})
+        g["dishes"] += 1
+        g["debt"] += r["debt"]
+        if r["recipes"]:
+            g["with_a_recipe"] += 1
+            g["scores"].append(r["score"])
+    for g in out.values():
+        scores = g.pop("scores")
+        g["average_score"] = round(sum(scores) / len(scores), 1) if scores else 0.0
+    return sorted(out.values(), key=lambda g: (-g["debt"], g[key]))
 
 
 def _names(v: object) -> list[str]:
@@ -102,7 +141,7 @@ def main() -> None:
               if d.get("kind") == "dish"}
     links = match_recipes()
     links = links[links.qid.isin(dishes)]
-    cols = ["recipe_id", "source", "ingredient_list", "instructions", "servings", "minutes", "url"]
+    cols = ["recipe_id", "source", "recipe_name", "cuisine_family", "ingredient_list", "instructions", "servings", "minutes", "url"]
     recipes = pd.concat([pd.read_parquet(DATA / f"recipes_{s}.parquet", columns=cols) for s in SPLITS],
                         ignore_index=True)
     details = pd.read_parquet(DATA / "foodcom_details.parquet", columns=["recipe_id", "servings_listed",
@@ -116,24 +155,28 @@ def main() -> None:
             .drop_duplicates("qid").set_index("qid"))
     per_level: Counter = Counter()
     per_flag: Counter = Counter()
-    rows, per_gap, per_country = [], Counter(), Counter()
+    rows, per_gap = [], Counter()
     for qid, d in dishes.items():
         country = d.get("country") or ""
         if qid not in best.index:
-            row_gaps, level, score, flags = ["no recipe"], 0, 0, []
+            row_gaps, level, score, flags, cuisine, best_name = ["no recipe"], 0, 0, [], "", ""
         else:
             row_gaps = [g for g in GAPS if bool(best.at[qid, g])]
             level, score = int(best.at[qid, "level"]), int(best.at[qid, "score"])
             flags = [f for f in FLAGS if bool(best.at[qid, f])]
+            cuisine = str(best.at[qid, "cuisine_family"] or "") if pd.notna(best.at[qid, "cuisine_family"]) else ""
+            best_name, source = str(best.at[qid, "recipe_name"]), str(best.at[qid, "source"])
         per_level[level] += 1
         per_flag.update(flags)
         per_gap.update(row_gaps)
-        if row_gaps:
-            per_country[country] += 1
-        rows.append({"qid": qid, "dish": d["name"], "country": country,
+        rows.append({"qid": qid, "dish": d["name"], "country": country, "cuisine_family": cuisine,
+                     "best_recipe": best_name, "best_source": source if best_name else "",
                      "recipes": int((recipes.qid == qid).sum()), "level": level, "score": score,
+                     "debt": dish_debt(row_gaps),
                      "gaps": row_gaps, "flags": flags,
                      "status": "recipe complete" if level >= 5 else "recipe incomplete"})
+    numbers = summary(rows, recipes.drop_duplicates("recipe_id")["score"])
+    by_country, by_cuisine = debt_by(rows, "country"), debt_by([r for r in rows if r["recipes"]], "cuisine_family")
     complete = sum(r["status"] == "recipe complete" for r in rows)
     with_recipe = sum(r["recipes"] > 0 for r in rows)
     without_measure_only = sum(r["gaps"] == ["missing measurements"] for r in rows)
@@ -144,7 +187,8 @@ def main() -> None:
                  "servings, prep time and cook time (recipe validation rules, med27-coder, 2026-12-02)"),
         "dishes": len(rows), "with_a_recipe": with_recipe, "recipe_complete": complete,
         "per_level": {str(k): per_level[k] for k in range(7)}, "per_gap": dict(per_gap.most_common()),
-        "per_flag": dict(per_flag.most_common()), "rows": rows}, ensure_ascii=False, indent=1) + "\n",
+        "per_flag": dict(per_flag.most_common()), "summary": numbers, "by_country": by_country,
+        "by_cuisine_family": by_cuisine, "rows": rows}, ensure_ascii=False, indent=1) + "\n",
         encoding="utf-8", newline="\n")
     by_source = recipes.groupby("source")[GAPS].mean().mul(100).round(0)
     lines = [f"# Recipe debt (recipe completion, phase 0, {date.today().isoformat()})", "",
@@ -164,7 +208,14 @@ def main() -> None:
               f"{MAX_COOK_MINUTES // 60} h, 1 to {MAX_SERVINGS} servings) counts as missing and is flagged. The score "
               "is the share of the six parts a dish's best recipe has. Not checked yet: that each ingredient maps to "
               "a known ingredient, and contradictory quantities."), "",
-             "## Dishes by level (their best recipe)", ""]
+             "## Recipe debt in numbers", "",
+             (f"**Total recipe debt: {numbers['total_debt']:,}** missing parts of {numbers['debt_if_nothing']:,} "
+              f"(seven parts per dish; a dish with no recipe owes all seven). Average score of the dishes with a "
+              f"recipe: **{numbers['average_dish_score']}%**; of all {numbers['recipes_scored']:,} linked recipes: "
+              f"{numbers['average_recipe_score']}%. Dishes at 90% or more: {numbers['at_least_90']:,}; under 50%: "
+              f"{numbers['under_50']:,}."), ""]
+    lines += table(["Score band (dishes with a recipe)", "Dishes"], [[k, v] for k, v in numbers["bands"].items()])
+    lines += ["", "## Dishes by level (their best recipe)", ""]
     lines += table(["Level", "Dishes"], [[k, per_level[k]] for k in range(7)])
     lines += ["", "## Flags for review (their best recipe)", ""]
     lines += table(["Flag", "Dishes"], [[f, per_flag[f]] for f in FLAGS])
@@ -174,9 +225,21 @@ def main() -> None:
     lines += table(["Source", "Recipes", *GAPS],
                    [[s, int((recipes.source == s).sum()), *[int(by_source.at[s, g]) for g in GAPS]]
                     for s in by_source.index])
-    lines += ["", "## Countries with the most incomplete dishes", ""]
-    lines += table(["Country", "Incomplete dishes"], [[c or "(no country)", n] for c, n in per_country.most_common(15)])
+    lines += ["", "## Countries with the largest recipe debt", ""]
+    lines += table(["Country", "Dishes", "With a recipe", "Average score", "Debt"],
+                   [[g["country"] or "(no country)", g["dishes"], g["with_a_recipe"], g["average_score"], g["debt"]]
+                    for g in by_country[:20]])
+    lines += ["", "## Cuisine families by recipe debt (dishes with a recipe)", ""]
+    lines += table(["Cuisine family", "Dishes", "Average score", "Debt"],
+                   [[g["cuisine_family"] or "(none)", g["dishes"], g["average_score"], g["debt"]]
+                    for g in by_cuisine[:20]])
+    lines += ["", "## The most complete dishes (best recipe)", ""]
+    top = sorted((r for r in rows if r["recipes"]), key=lambda r: (-r["score"], -r["level"], r["dish"]))[:10]
+    lines += table(["Dish", "Country", "Best recipe", "Source", "Level", "Score"],
+                   [[r["dish"], r["country"], r["best_recipe"], r["best_source"], r["level"], r["score"]] for r in top])
     save_md("recipe_debt.md", lines)
+    print(f"debt {numbers['total_debt']} of {numbers['debt_if_nothing']}; avg dish score {numbers['average_dish_score']}; "
+          f"bands {numbers['bands']}")
     print(f"{len(rows)} dishes; {with_recipe} with a recipe; {complete} complete; levels "
           f"{dict(sorted(per_level.items()))}; flags {dict(per_flag)}; gaps {dict(per_gap.most_common())}")
 

@@ -16,6 +16,12 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
 
 ### Added
 
+- **Recipe debt in numbers and the Wikibooks Cookbook audit** (2026-12-02, recipe accuracy charter): the recipe
+  debt audit now gives one total (19,908 missing parts over 3,869 dishes, seven parts each), the average score
+  (71% for the 1,649 dishes with a recipe), score bands, and the debt per country and per cuisine family. A new
+  audit reads the official Wikibooks dump (CC BY-SA): 3,675 recipe pages, 2,413 measured, 34 atlas dishes with a
+  measured recipe with steps and servings. Evidence for review item 44 only; no source adopted, no value filled in.
+
 - **World Explorer in the Find recipes search** (2026-12-02): under the search box, pick a region, sub-region,
   area and country from the UN's M49 regions (every country and territory, those without dishes too, each with
   its food region), then a dish from that country, grouped by family. The pick narrows Find recipes, so every

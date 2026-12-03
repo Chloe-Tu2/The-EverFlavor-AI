@@ -48,3 +48,22 @@ def test_the_committed_audit_follows_the_rule() -> None:
     assert sum(debt["per_level"].values()) == debt["dishes"]
     assert debt["recipe_complete"] == debt["per_level"]["5"] + debt["per_level"]["6"]
     assert all((r["level"] >= 5) == (r["status"] == "recipe complete") for r in debt["rows"])
+
+
+def test_debt_counts_missing_parts_and_a_dish_without_recipe_owes_all() -> None:
+    assert recipe_debt.dish_debt(["no recipe"]) == len(recipe_debt.GAPS)
+    assert recipe_debt.dish_debt(["missing measurements", "missing source link"]) == 2
+    rows = [{"recipes": 1, "score": 95, "debt": 1, "country": "Peru", "cuisine_family": "Latin"},
+            {"recipes": 0, "score": 0, "debt": 7, "country": "Peru", "cuisine_family": ""},
+            {"recipes": 2, "score": 40, "debt": 4, "country": "Chad", "cuisine_family": "African"}]
+    s = recipe_debt.summary(rows, pd.Series([95.0, 40.0, 60.0]))
+    assert s["total_debt"] == 12 and s["at_least_90"] == 1 and s["under_50"] == 1
+    assert s["average_dish_score"] == 67.5 and s["average_recipe_score"] == 65.0
+    by = recipe_debt.debt_by(rows, "country")
+    assert by[0]["country"] == "Peru" and by[0]["debt"] == 8 and by[0]["average_score"] == 95.0
+
+
+def test_the_committed_audit_adds_up_its_debt() -> None:
+    debt = json.loads((ROOT / "data" / "knowledge" / "quality" / "recipe_debt.json").read_text(encoding="utf-8"))
+    assert debt["summary"]["total_debt"] == sum(r["debt"] for r in debt["rows"])
+    assert sum(debt["summary"]["bands"].values()) == debt["with_a_recipe"]
