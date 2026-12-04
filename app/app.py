@@ -61,7 +61,7 @@ with sys.__dict__.setdefault("_everflavor_import_lock", threading.Lock()):
     _DATA_STAMP = tuple((str(p.relative_to(ROOT)), p.stat().st_size, p.stat().st_mtime)
                         for folder in ("data/demo", "data/knowledge") for p in sorted((ROOT / folder).glob("*"))
                         if p.is_file())
-    if sys.__dict__.get("_everflavor_data_stamp", _DATA_STAMP) != _DATA_STAMP:
+    if sys.__dict__.get("_everflavor_data_stamp") != _DATA_STAMP:   # none yet: caches may predate this check
         st.cache_data.clear()
         st.cache_resource.clear()
     sys.__dict__["_everflavor_data_stamp"] = _DATA_STAMP

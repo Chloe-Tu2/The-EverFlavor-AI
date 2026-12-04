@@ -364,6 +364,14 @@ contributions and moderation. Only after 1.0.
 governance should not slip (open review items logged, none silently closed). The sprint impact report
 (`docs/audits/sprints/`) shows all five.
 
+### Foundation priority shift (med27-coder, 2026-12-03)
+
+The live data now holds about 198,273 recipes, so getting recipes is no longer the bottleneck: their quality
+and usefulness is. Improve existing recipes before collecting more. Do not optimize for the recipe count;
+optimize for trusted recipe knowledge. The order: (1) recipe normalization, (2) recipe completeness, (3) recipe
+provenance, (4) recipe search quality, (5) cultural context, (6) regional context, (7) recipe discovery,
+(8) additional collections. Image work, photo reviews and more collections pause until then. The USDA MyPlate download (an additional collection) is postponed under this order.
+
 ### Priority order (med27-coder, 2026-12-02)
 
 A missing photo means a page without a picture; a bad recipe means a dish nobody can cook. So the order is now:
