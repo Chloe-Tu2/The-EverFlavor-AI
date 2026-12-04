@@ -54,7 +54,8 @@ What the app checks for you, 78 rules in all (`src/everflavor/restrictions.py`):
 The allergen word lists follow the food-allergen rules of the US, the EU and UK, Canada, Australia and New
 Zealand, Japan and South Korea, and catch hidden allergens (Worcestershire sauce has fish). Diet labels say
 "-friendly ingredients": they read the ingredients, they are not a certification. Medical screens are screens, not
-advice. The live site has about 198,000 recipes from open sources, each with its source credited
+advice. Results that pass are ordered by how well they match, then by a documented Recipe Quality Score
+(photo, completeness, source, mapping), shown on each card ([recipe_ranking.md](docs/architecture/recipe_ranking.md)). The live site has about 198,000 recipes from open sources, each with its source credited
 ([docs/sources.md](docs/sources.md)).
 
 - **What it is:** a recipe and food-discovery app that only suggests what you can eat. Every recipe is checked
@@ -903,6 +904,7 @@ The-EverFlavor-AI/
 │   ├── test_app_camera.py  # The camera asks only after the user turns it on
 │   ├── test_app_landing.py  # Guest first; Sign in and Sign up ask for nothing yet
 │   ├── test_app_photos.py  # A photo never repeats down a list of recipes
+│   ├── test_quality_ranking.py  # Recipe Quality Score; name match first, then 70% relevance, 30% quality
 │   ├── test_app_art.py, test_app_contrast.py  # Every picture the app names is drawn; theme colours readable
 │   └── test_version.py      # The version, CHANGELOG and What's new agree
 ├── docs/

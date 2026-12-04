@@ -119,6 +119,8 @@ from everflavor.places import (
     zip_center,
 )
 from everflavor.preferences import clean_names, common_ingredients, simplest
+from everflavor.quality import WEIGHTS as QUALITY_WEIGHTS
+from everflavor.quality import quality_score
 from everflavor.recipe_check import extract_ingredients, review
 from everflavor.recommend import (
     baseline_recommend,
@@ -210,6 +212,13 @@ def nice_diet(diet: str) -> str:
     return f"{nice(diet)}-friendly" if diet.endswith("_friendly") else nice(diet)
 
 
+QUALITY_HELP = (
+    "How complete and source-backed this recipe is, out of 100: a checked photo "
+    f"({QUALITY_WEIGHTS['image']}), ingredients, amounts, servings and times and steps "
+    f"({QUALITY_WEIGHTS['completeness']}), its source and its own page ({QUALITY_WEIGHTS['provenance']}), the country "
+    f"and cuisine its source gives ({QUALITY_WEIGHTS['mapping']}) and no conflicting labels "
+    f"({QUALITY_WEIGHTS['conflict_free']}). Results are ordered by how well they match first (70%), then by this "
+    "score (30%); it never hides a recipe or changes a safety check.")
 PHOTO_CUTOFF = -0.03     # clip_score below this: the photo does not show the dish (a first cutoff; the team refines it)
 
 
@@ -270,6 +279,15 @@ def load_recipes() -> pd.DataFrame:
     if fixes.exists() and "url" in df:
         moved = pd.read_csv(fixes, dtype=str).set_index("old_url")["new_url"]
         df["url"] = df["url"].map(lambda u: moved.get(u, u) if isinstance(u, str) else u)
+    # The Recipe Quality Score (everflavor.quality; docs/architecture/recipe_ranking.md): shown on each card and used
+    # as 30% of the order among recipes that match the search, never instead of the match or the safety checks
+    sources = pd.read_csv(ROOT / "data" / "reference" / "recipe_sources.csv", dtype=str).fillna("")
+    links = ROOT / "data" / "knowledge" / "recipe_geo_links.parquet"
+    clean = None
+    if links.exists():
+        geo = pd.read_parquet(links, columns=["recipe_id", "conflict"])
+        clean = set(geo.loc[geo["conflict"].fillna("") == "", "recipe_id"].astype(str))
+    df["quality_score"] = quality_score(df, set(sources.loc[sources["recipe_tier"] != "", "source"]), clean)
     return df
 
 
@@ -2313,6 +2331,12 @@ with find_tab:
             pool = pool[pool["recipe_id"].astype(str).isin(dish_ids)]
         for word in dish_words:
             pool = pool[pool["recipe_name"].str.contains(word, case=False, regex=False)]
+        if dish_words:   # how well the name matches: the ranking rule puts a better match first, always
+            wanted = " ".join(dish_words).lower()
+            names = pool["recipe_name"].astype(str).str.lower().str.strip()
+            dish_names = pool["dish_name"].astype(str).str.lower().str.strip() if "dish_name" in pool else names
+            pool = pool.assign(name_match=(dish_names.eq(wanted) | names.eq(wanted)).astype(int) * 2
+                               + ((names.str.startswith(wanted)) & ~(dish_names.eq(wanted) | names.eq(wanted))).astype(int))
         if query or picked or (explore and explore != "world"):   # what the search is doing, above the results
             where = picked or (" › ".join(n.name for n in TAX.path(explore)[1:]) if explore else country)
             looking_for = [f"dishes from {where}"] if where else []
@@ -2408,6 +2432,8 @@ with find_tab:
                 known = graph_card_line(dish, where)   # its family, versions and food region, from the Food Graph
                 if known:
                     info.caption(known)
+                if pd.notna(row.get("quality_score")):   # the Recipe Quality Score, shown so the order is never hidden
+                    info.caption(f"Recipe quality {int(row['quality_score'])}/100", help=QUALITY_HELP)
                 ticks = checks + (["within your calorie target"]
                                   if within_calories(row["calories_per_serving"], calories) else [])
                 if checks:
