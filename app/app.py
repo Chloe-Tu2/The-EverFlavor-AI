@@ -907,19 +907,10 @@ def walter_panel(row: pd.Series, dish: str, country: object) -> None:
         words.markdown(" · ".join(f"[{link['title']}]({link['url']})" for link in reply.links))
 
 
-@st.cache_data
-def cuisine_images() -> dict[str, dict]:
-    """Country -> its cuisine photo (scripts/knowledge/cuisine_images.py), only the ones a person kept that pass
-    the photo rules; {} until then."""
-    path = ROOT / "data" / "knowledge" / "media" / "cuisine_image_queue.json"
-    if not path.exists():
-        return {}
-    return {i["country"]: i for i in json.loads(path.read_text(encoding="utf-8")).get("images", []) if i.get("approved")}
-
-
 def photo_for(row: pd.Series, dish: str) -> tuple[str, str, str] | None:
-    """(image, alt text, credit line) for a recipe: its own photo, else a photo of the dish in general, else one of
-    its country's cuisine (approved); None when there is none."""
+    """(image, alt text, credit line) for a recipe: its own checked photo, else the reviewed photo of its dish; None
+    when there is none. A country's cuisine photo is no longer used for a recipe: it put one picture on every
+    recipe of that country (China's, 2026-12-03); only photos confirmed for the recipe or its dish are shown."""
     photo, link, site = row.get("image_url"), row.get("url"), row.get("source")
     ok = row.get("photo_ok")             # False: a logo, an icon or not the dish; missing: no check
     if ok is not None and not pd.isna(ok) and not bool(ok):
@@ -934,14 +925,6 @@ def photo_for(row: pd.Series, dish: str) -> tuple[str, str, str] | None:
         return (row["thumb_url"], f"A photo of {row['dish_label']} in general, not this recipe",
                 (f"A photo of {plain(row['dish_label'])} in general, not this recipe. "
                 f"[{plain(row['credit'])}]({row['file_page']})"))
-    if (cuisine := cuisine_images().get(str(row.get("origin_country")))) and from_commons(cuisine["file_page"]):
-        # 0.8.0: no photo of the dish: a photo of its country's cuisine, only one a person approved, said so plainly
-        url = ("https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(cuisine["file"].replace(" ", "_"))
-               + "?width=640")
-        page = plain(cuisine["cuisine_page"])
-        return (url, f"A photo of {page}, not this dish",
-                (f"A photo of {page}, not this dish. [{plain(cuisine['author'])}, {plain(cuisine['licence'])}]"
-                f"({cuisine['file_page']})"))
     return None
 
 
