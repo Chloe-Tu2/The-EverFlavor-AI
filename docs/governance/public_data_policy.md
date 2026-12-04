@@ -27,6 +27,14 @@ Claude (AI); the team confirms it.
 - **Public business details** (a shop's listed phone or address on the map): allowed only as the map source
   publishes them.
 
+### Decisions on imported recipe collections
+
+| Date | Decision | Decided by |
+|---|---|---|
+| 2026-12-03 | The live site's data (`data/demo/`) may hold up to about 200,000 recipes (was 150,000), to test how GitHub and Streamlit Cloud handle it. | med27-coder |
+| 2026-12-03 | Kaggle sets that their uploader labels CC0 or public domain may be used, credited to the uploader and the original site: Food.com - Recipes and Reviews (`irkaal`) and Recipes Dataset (`thedevastator`, Allrecipes pages). The original sites' own terms were not checked, so only facts are published: name, ingredients, nutrition, times, servings, category and the link to the original page. Instructions, descriptions, photos and author names stay out. | med27-coder (use); Claude (AI) proposed the facts-only limit |
+| 2026-12-03 | One exception to the no-scraping rule: the USDA MyPlate Kitchen recipes (public domain, 17 U.S.C. 105; the site was retired in January 2026) may be read from the Internet Archive's copies, slowly (several seconds between pages), credited to USDA. | med27-coder |
+
 ## Prohibited (never committed)
 
 - **User data:** profiles, saved preferences, chat history, audit logs (`data/user/`, `logs/`;

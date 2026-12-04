@@ -26,7 +26,8 @@ __all__ = [
 FIGURE_DIR = Path("data/processed/figures")
 
 SOURCE_LABELS = {"foodcom": "Food.com", "huggingface": "Hugging Face",
-                 "culinarydb": "CulinaryDB", "themealdb": "TheMealDB", "mpichi": "Mpichi"}
+                 "culinarydb": "CulinaryDB", "themealdb": "TheMealDB", "mpichi": "Mpichi",
+                 "myplate": "USDA MyPlate Kitchen", "foodcom_cc0": "Food.com (Kaggle CC0 copy)"}
 FAMILY_ORDER = ["African", "Middle Eastern", "Latin American", "Asian", "European", "Other"]
 # Same color for each cuisine family in every chart
 FAMILY_COLORS = dict(zip(FAMILY_ORDER, sns.color_palette("muted", 5) + [(0.7, 0.7, 0.7)]))
