@@ -48,12 +48,14 @@ def test_the_caches_are_emptied_once_when_a_data_file_changed(monkeypatch):
     monkeypatch.delitem(sys.__dict__, "_everflavor_data_stamp", raising=False)
     fake = FakeStreamlit()
     names = {"ROOT": ROOT, "sys": sys, "st": fake}
-    exec(block, names)   # noqa: S102 - the app's own block; first start: nothing to empty
+    # No stamp yet (the first run after this check was deployed): the caches may hold the old data, so empty them
+    exec(block, names)   # noqa: S102 - the app's own block
+    assert fake.cache_data.cleared == 1 and fake.cache_resource.cleared == 1
     exec(block, names)   # noqa: S102 - same files: kept
-    assert fake.cache_data.cleared == 0 and fake.cache_resource.cleared == 0
+    assert fake.cache_data.cleared == 1 and fake.cache_resource.cleared == 1
     sys.__dict__["_everflavor_data_stamp"] = (("data/demo/old.parquet", 1, 0.0),)   # the files changed
     exec(block, names)   # noqa: S102
-    assert fake.cache_data.cleared == 1 and fake.cache_resource.cleared == 1
+    assert fake.cache_data.cleared == 2 and fake.cache_resource.cleared == 2
     assert '"data/demo", "data/knowledge"' in SOURCE   # the recipe tables and the knowledge files both count
 
 

@@ -1,0 +1,133 @@
+{
+ "built_on": "2026-12-03",
+ "by": "scripts/knowledge/foundation_report.py",
+ "data": "data/demo",
+ "recipes": {
+  "all": 198273,
+  "culinarydb": 35325,
+  "foodcom_cc0": 124968,
+  "huggingface": 37823,
+  "mpichi": 157
+ },
+ "measures": {
+  "cuisine named by the source": {
+   "all": 129839,
+   "culinarydb": 21984,
+   "foodcom_cc0": 87093,
+   "huggingface": 20605,
+   "mpichi": 157
+  },
+  "country given by the source": {
+   "all": 102980,
+   "culinarydb": 26759,
+   "foodcom_cc0": 47579,
+   "huggingface": 28485,
+   "mpichi": 157
+  },
+  "country from a title word (criteria: fail)": {
+   "all": 105,
+   "culinarydb": 103,
+   "foodcom_cc0": 0,
+   "huggingface": 2,
+   "mpichi": 0
+  },
+  "country predicted by a model (criteria: fail)": {
+   "all": 7314,
+   "culinarydb": 4457,
+   "foodcom_cc0": 0,
+   "huggingface": 2857,
+   "mpichi": 0
+  },
+  "no country": {
+   "all": 87874,
+   "culinarydb": 4006,
+   "foodcom_cc0": 77389,
+   "huggingface": 6479,
+   "mpichi": 0
+  },
+  "region named by the source": {
+   "all": 4007,
+   "culinarydb": 0,
+   "foodcom_cc0": 3850,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "source documented (tier, retrieval, review status)": {
+   "all": 198273,
+   "culinarydb": 35325,
+   "foodcom_cc0": 124968,
+   "huggingface": 37823,
+   "mpichi": 157
+  },
+  "link to the recipe's own page": {
+   "all": 162948,
+   "culinarydb": 0,
+   "foodcom_cc0": 124968,
+   "huggingface": 37823,
+   "mpichi": 157
+  },
+  "ingredients": {
+   "all": 198273,
+   "culinarydb": 35325,
+   "foodcom_cc0": 124968,
+   "huggingface": 37823,
+   "mpichi": 157
+  },
+  "measurements": {
+   "all": 157,
+   "culinarydb": 0,
+   "foodcom_cc0": 0,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "servings": {
+   "all": 118062,
+   "culinarydb": 0,
+   "foodcom_cc0": 80082,
+   "huggingface": 37823,
+   "mpichi": 157
+  },
+  "prep time": {
+   "all": 120522,
+   "culinarydb": 0,
+   "foodcom_cc0": 120365,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "cook or total time": {
+   "all": 123226,
+   "culinarydb": 0,
+   "foodcom_cc0": 123069,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "instructions": {
+   "all": 157,
+   "culinarydb": 0,
+   "foodcom_cc0": 0,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "complete (all six fields)": {
+   "all": 157,
+   "culinarydb": 0,
+   "foodcom_cc0": 0,
+   "huggingface": 0,
+   "mpichi": 157
+  }
+ },
+ "completeness_score": {
+  "all": 47.1,
+  "culinarydb": 16.7,
+  "foodcom_cc0": 59.8,
+  "huggingface": 33.3,
+  "mpichi": 100.0
+ },
+ "ingredients": {
+  "mentions": 1709779,
+  "mentions_with_id": 1709779,
+  "distinct_names": 41139,
+  "distinct_ids": 41089,
+  "canonical_merges_reviewed": 0
+ }
+}
