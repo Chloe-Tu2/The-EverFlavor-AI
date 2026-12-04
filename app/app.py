@@ -55,6 +55,16 @@ with sys.__dict__.setdefault("_everflavor_import_lock", threading.Lock()):
     import everflavor as _everflavor_package  # the package itself, so the stamp goes on this fresh copy
 
     vars(_everflavor_package)["_app_stamp"] = _SRC_STAMP   # these copies match the files on disk now
+    # The same for the data: the caches below are keyed on their code, not on the files they read, so after a
+    # deploy that changed only data the live site kept serving the old recipes (2026-12-03). When a data file
+    # changed since the caches were filled, empty them once; they refill from the new files.
+    _DATA_STAMP = tuple((str(p.relative_to(ROOT)), p.stat().st_size, p.stat().st_mtime)
+                        for folder in ("data/demo", "data/knowledge") for p in sorted((ROOT / folder).glob("*"))
+                        if p.is_file())
+    if sys.__dict__.get("_everflavor_data_stamp", _DATA_STAMP) != _DATA_STAMP:
+        st.cache_data.clear()
+        st.cache_resource.clear()
+    sys.__dict__["_everflavor_data_stamp"] = _DATA_STAMP
 
 from chef_lines import (  # app/chef_lines.py: what the chef says, with its sources
     greeting,

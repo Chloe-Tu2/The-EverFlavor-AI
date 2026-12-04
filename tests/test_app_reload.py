@@ -8,6 +8,7 @@ under one lock, before any `from everflavor... import`.
 import importlib
 import re
 import sys
+import textwrap
 import threading
 from pathlib import Path
 
@@ -27,6 +28,35 @@ def test_the_stamp_is_set_under_the_lock_before_any_project_import():
     assert purge < SOURCE.index("importlib.invalidate_caches()") < stamp   # a file new since the last load is found
 
 
+class FakeCache:
+    def __init__(self) -> None:
+        self.cleared = 0
+
+    def clear(self) -> None:
+        self.cleared += 1
+
+
+class FakeStreamlit:
+    """Only what the reload block uses: the two caches it may empty."""
+    def __init__(self) -> None:
+        self.cache_data, self.cache_resource = FakeCache(), FakeCache()
+
+
+def test_the_caches_are_emptied_once_when_a_data_file_changed(monkeypatch):
+    """After a deploy that changed only data, the old recipes must not stay in the caches (live site, 2026-12-03)."""
+    block = textwrap.dedent("    " + SOURCE[SOURCE.index("_DATA_STAMP = "):SOURCE.index("from chef_lines import")])
+    monkeypatch.delitem(sys.__dict__, "_everflavor_data_stamp", raising=False)
+    fake = FakeStreamlit()
+    names = {"ROOT": ROOT, "sys": sys, "st": fake}
+    exec(block, names)   # noqa: S102 - the app's own block; first start: nothing to empty
+    exec(block, names)   # noqa: S102 - same files: kept
+    assert fake.cache_data.cleared == 0 and fake.cache_resource.cleared == 0
+    sys.__dict__["_everflavor_data_stamp"] = (("data/demo/old.parquet", 1, 0.0),)   # the files changed
+    exec(block, names)   # noqa: S102
+    assert fake.cache_data.cleared == 1 and fake.cache_resource.cleared == 1
+    assert '"data/demo", "data/knowledge"' in SOURCE   # the recipe tables and the knowledge files both count
+
+
 def test_the_reload_block_survives_sessions_running_at_once():
     """Run the block itself in several threads, as Streamlit runs sessions: none may see a module disappear."""
     block = SOURCE[SOURCE.index("_SRC_STAMP = "):SOURCE.index("from chef_lines import")]
@@ -34,7 +64,7 @@ def test_the_reload_block_survives_sessions_running_at_once():
     errors: list[BaseException] = []
 
     def run_block(stamp_shift: float) -> None:
-        names = {"ROOT": ROOT, "sys": sys, "threading": threading, "importlib": importlib}
+        names = {"ROOT": ROOT, "sys": sys, "threading": threading, "importlib": importlib, "st": FakeStreamlit()}
         exec(block.replace("default=0.0)", f"default=0.0) + {stamp_shift}"), names)   # noqa: S102 - the app's own block
 
     def session() -> None:
