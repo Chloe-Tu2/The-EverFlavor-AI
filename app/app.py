@@ -907,42 +907,44 @@ def walter_panel(row: pd.Series, dish: str, country: object) -> None:
         words.markdown(" · ".join(f"[{link['title']}]({link['url']})" for link in reply.links))
 
 
-@st.cache_data
-def cuisine_images() -> dict[str, dict]:
-    """Country -> its cuisine photo (scripts/knowledge/cuisine_images.py), only the ones a person kept that pass
-    the photo rules; {} until then."""
-    path = ROOT / "data" / "knowledge" / "media" / "cuisine_image_queue.json"
-    if not path.exists():
-        return {}
-    return {i["country"]: i for i in json.loads(path.read_text(encoding="utf-8")).get("images", []) if i.get("approved")}
-
-
-def recipe_photo(place, row: pd.Series, dish: str) -> None:
-    """The recipe's photo with its credit, the same on its card and its page."""
+def photo_for(row: pd.Series, dish: str) -> tuple[str, str, str] | None:
+    """(image, alt text, credit line) for a recipe: its own checked photo, else the reviewed photo of its dish; None
+    when there is none. A country's cuisine photo is no longer used for a recipe: it put one picture on every
+    recipe of that country (China's, 2026-12-03); only photos confirmed for the recipe or its dish are shown."""
     photo, link, site = row.get("image_url"), row.get("url"), row.get("source")
     ok = row.get("photo_ok")             # False: a logo, an icon or not the dish; missing: no check
     if ok is not None and not pd.isna(ok) and not bool(ok):
         photo = None
     if isinstance(photo, str) and photo.startswith("https://"):
         # The photo comes with the recipe from its website; the credit links there, so anyone can check
-        place.image(photo, width="stretch", alt=f"Photo of {dish} from the recipe's page")
-        if isinstance(link, str) and link.startswith("http"):
-            place.caption(f"Photo: [{html.escape(str(site or 'the recipe page'))}]({link})")
-    elif from_commons(row.get("thumb_url")) and from_commons(row.get("file_page")):
+        credit = (f"Photo: [{html.escape(str(site or 'the recipe page'))}]({link})"
+                  if isinstance(link, str) and link.startswith("http") else "")
+        return photo, f"Photo of {dish} from the recipe's page", credit
+    if from_commons(row.get("thumb_url")) and from_commons(row.get("file_page")):
         # No photo of its own: a free photo of the dish in general (Wikimedia Commons), said so plainly
-        place.image(row["thumb_url"], width="stretch", alt=f"A photo of {row['dish_label']} in general, not this recipe")
-        place.caption(f"A photo of {plain(row['dish_label'])} in general, not this recipe. "
-                      f"[{plain(row['credit'])}]({row['file_page']})")
-    elif (cuisine := cuisine_images().get(str(row.get("origin_country")))) and from_commons(cuisine["file_page"]):
-        # 0.8.0: no photo of the dish: a photo of its country's cuisine, only one a person approved, said so plainly
-        url = ("https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(cuisine["file"].replace(" ", "_"))
-               + "?width=640")
-        page = plain(cuisine["cuisine_page"])
-        place.image(url, width="stretch", alt=f"A photo of {page}, not this dish")
-        place.caption(f"A photo of {page}, not this dish. "
-                      f"[{plain(cuisine['author'])}, {plain(cuisine['licence'])}]({cuisine['file_page']})")
+        return (row["thumb_url"], f"A photo of {row['dish_label']} in general, not this recipe",
+                (f"A photo of {plain(row['dish_label'])} in general, not this recipe. "
+                f"[{plain(row['credit'])}]({row['file_page']})"))
+    return None
+
+
+def recipe_photo(place, row: pd.Series, dish: str, shown: set[str] | None = None) -> None:
+    """The recipe's photo with its credit, the same on its card and its page. In a list (`shown`: the photos
+    already on it), a photo that is already there gives way to the no-photo picture, so one photo (a country's
+    cuisine, a dish in general) never repeats down the list (med27-coder, 2026-12-03)."""
+    found = photo_for(row, dish)
+    if found is not None and shown is not None:
+        found = None if found[0] in shown else found
+        if found is not None:
+            shown.add(found[0])
+    if found is not None:
+        image, alt, credit = found
+        place.image(image, width="stretch", alt=alt)
+        if credit:
+            place.caption(credit)
     else:
-        # No photo at all: the kitchen's own picture, which says plainly that it is not the dish
+        # No photo at all (or one already shown above): the kitchen's own picture, which says plainly that it is
+        # not the dish
         place.markdown(f'<div class="no-photo" role="img" aria-label="No photo of this dish yet">'
                        f'<span class="ico" style="background-image: url({art("no_photo_skillet")})"></span>'
                        'Cooking up a picture...<small>No photo of this dish yet</small></div>', unsafe_allow_html=True)
@@ -2382,12 +2384,13 @@ with find_tab:
             chef_says(chef, "happy", f"Here {'is' if len(results) == 1 else 'are'} {len(results)} "
                                      f"{'idea' if len(results) == 1 else 'ideas'} close to {calories} calories. "
                                      "Every one passed the safety check for your profile.", "safe")
+        shown_photos: set[str] = set()   # each photo once per list; a repeat shows the no-photo picture
         for number, (_, row) in enumerate(results.iterrows()):
             with st.container(border=True, key=f"recipe-card-{number}"):
                 named = clean_title(row["recipe_name"])
                 dish = str(named["dish_name"]).title()
                 picture, info = st.columns([1, 2])
-                recipe_photo(picture, row, dish)
+                recipe_photo(picture, row, dish, shown_photos)
                 link = row.get("url")
                 # A short card: the dish's own name and where it is from, the numbers, and the check it passed as
                 # its badge; the other names, how to say it, the ingredients, steps and video are on its own page

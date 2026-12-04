@@ -35,6 +35,28 @@
 
 ## At a glance
 
+**Try it live:** [EverFlavor Kitchen](https://everflavor-ai-kitchen.streamlit.app/?theme=Mediterranean&hour=Evening&cook=Woman&use_clock=0&follow_cuisine=0&walter=Personal+Concierge&tone=Fun&retell=0&waiter=Walter)
+(free, no sign-up; beta).
+
+What the app checks for you, 78 rules in all (`src/everflavor/restrictions.py`):
+
+| Kind | How many | Examples |
+|---|---:|---|
+| Allergies | 13 | peanuts, tree nuts, shellfish, fish, eggs, milk, soy, wheat and gluten, sesame, mustard, celery, lupin, buckwheat |
+| Religious practices | 10 | halal-friendly and kosher-friendly ingredients, no beef (Hindu), Jain, Vaishnava, Buddhist vegetarian, Adventist, Latter-day Saint, Orthodox fasting, Ital |
+| Ethical diets | 4 | vegetarian, vegan, pescatarian, lacto-vegetarian |
+| Medical screens | 9 | celiac disease, alpha-gal syndrome, G6PD deficiency, gout, MAOI medicines, pregnancy, high blood pressure, diabetes, IBS |
+| Personal and cultural rules | 26 | no alcohol, no pork, no gelatin, no honey, no raw fish or meat... |
+| How it's cooked | 8 | no fried, grilled, smoked, fermented or raw food... |
+| Sensitivities | 5 | lactose, caffeine, sulfites, nightshades, garlic and onions |
+| Goals | 3 | low carb, lower sodium, high protein |
+
+The allergen word lists follow the food-allergen rules of the US, the EU and UK, Canada, Australia and New
+Zealand, Japan and South Korea, and catch hidden allergens (Worcestershire sauce has fish). Diet labels say
+"-friendly ingredients": they read the ingredients, they are not a certification. Medical screens are screens, not
+advice. The live site has about 198,000 recipes from open sources, each with its source credited
+([docs/sources.md](docs/sources.md)).
+
 - **What it is:** a recipe and food-discovery app that only suggests what you can eat. Every recipe is checked
   ingredient by ingredient against your allergies, religious and ethical diet and calorie goal, then linked to
   the dish it is, where that dish comes from, and the kinds of shop nearby that likely stock its ingredients.
@@ -880,6 +902,7 @@ The-EverFlavor-AI/
 │   ├── test_domain.py, test_taxonomy.py, test_places.py, test_waiter.py, test_dish_*.py, test_*_photos.py
 │   ├── test_app_camera.py  # The camera asks only after the user turns it on
 │   ├── test_app_landing.py  # Guest first; Sign in and Sign up ask for nothing yet
+│   ├── test_app_photos.py  # A photo never repeats down a list of recipes
 │   ├── test_app_art.py, test_app_contrast.py  # Every picture the app names is drawn; theme colours readable
 │   └── test_version.py      # The version, CHANGELOG and What's new agree
 ├── docs/

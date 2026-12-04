@@ -104,6 +104,13 @@ three agree. Each release is merged to `main`, tagged (`v0.5.1`) and published a
   in `data/knowledge/media/photo_source_candidates.json` for a person to check by eye
   ([photo_source_research.md](docs/audits/photo_source_research.md)).
 
+### Changed
+
+- **Recipe photos** (med27-coder, 2026-12-03): a recipe shows only a photo confirmed for it (its own checked
+  photo, or the reviewed photo of its dish); the photo of its country's cuisine is no longer used, since it put one
+  picture on every recipe of that country (China's). In a list, a photo already shown gives way to the no-photo
+  picture.
+
 ## [0.8.0] - 2026-11-30
 
 **Atlas Foundations.** A person can now browse countries, dishes, maps, photos and related foods with confidence:
