@@ -851,6 +851,7 @@ The-EverFlavor-AI/
 │   ├── test_security.py     # Pre-push checks: no keys or local paths in committed files
 │   ├── test_restrictions.py, test_confidence.py, test_preparation.py, test_alcohol.py, test_recipe_check.py
 │   ├── test_domain.py, test_taxonomy.py, test_places.py, test_waiter.py, test_dish_*.py, test_*_photos.py
+│   ├── test_app_camera.py  # The camera asks only after the user turns it on
 │   ├── test_app_art.py, test_app_contrast.py  # Every picture the app names is drawn; theme colours readable
 │   └── test_version.py      # The version, CHANGELOG and What's new agree
 ├── docs/
