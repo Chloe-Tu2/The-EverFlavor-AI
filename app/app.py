@@ -118,13 +118,19 @@ from everflavor.places import (
     specialty_in,
     zip_center,
 )
-from everflavor.preferences import clean_names, common_ingredients, simplest
+from everflavor.preferences import (
+    clean_names,
+    common_ingredients,
+    drop_skipped,
+    simplest,
+)
 from everflavor.quality import WEIGHTS as QUALITY_WEIGHTS
 from everflavor.quality import quality_score
 from everflavor.recipe_check import extract_ingredients, review
 from everflavor.recommend import (
     baseline_recommend,
     fit_checks,
+    passes_safety_filter,
     what_blocks,
     why_it_fits,
     within_calories,
@@ -904,6 +910,7 @@ def walter_panel(row: pd.Series, dish: str, country: object) -> None:
     with st.spinner(waiter.waiting_line(turn)):
         reply = waiter.ask(typed, ctx, style_name, limiter, log, skill=skill, tone_name=tone.label,
                            last_skill=last.get(dish))
+        suggested = reply.dishes   # the dishes stay cards even when the local AI retells the words
         if PREFS["retell"] and ai["kind"] == "ollama":   # opt-in; story answers only, checked, else the sources' words
             reply = waiter.reword(reply, ai["model"], profile, style_name, dish_name=dish,
                                   tone_name=reply.tone or tone.label, waiter_name=WAITER)
@@ -923,6 +930,74 @@ def walter_panel(row: pd.Series, dish: str, country: object) -> None:
         words.markdown(credit(reply.sources) + f"<small>{note}</small>", unsafe_allow_html=True)
     if reply.links:
         words.markdown(" · ".join(f"[{link['title']}]({link['url']})" for link in reply.links))
+    if suggested:
+        walter_cards(suggested, key=f"{dish}-{turn}")
+
+
+def best_recipe_for(dish: dict) -> pd.Series | None:
+    """The dish's best recipe for this profile: one of its recipes (recipes_by_dish) that passes the same safety
+    check as every result (and leaves out the foods the user skips), the highest Recipe Quality Score first. None
+    when it has no recipe or none fits: Walter then offers the country, never an unchecked recipe."""
+    country = dish.get("country")
+    if not isinstance(country, str) or not dish.get("qid"):
+        return None
+    ids = recipes_by_dish(country, ((str(dish["qid"]), str(dish["name"])),)).get(str(dish["qid"]), [])
+    if not ids:
+        return None
+    table = load_recipes()
+    rows = drop_skipped(table[table["recipe_id"].astype(str).isin(ids)], profile.skip)
+    fits = rows[rows.apply(lambda r: passes_safety_filter(r, profile.avoid, profile.vegetarian, profile.vegan,
+                                                          profile.diets), axis=1).astype(bool)] if len(rows) else rows
+    if fits.empty:
+        return None
+    return fits.sort_values("quality_score", ascending=False, kind="stable").iloc[0]         if "quality_score" in fits else fits.iloc[0]
+
+
+def open_from_walter(recipe_id: str, dish: str) -> None:
+    st.session_state["walter_open"] = (recipe_id, dish)   # the recipe page opens on the next run, outside the popover
+
+
+def walter_cards(dishes: list[dict], key: str) -> None:
+    """Walter's suggestions as cards, each one click from its recipe, its country and its cuisine (med27-coder,
+    2026-12-03: no new search for a dish he already named). The recipe is the dish's best one that passes the
+    profile's checks; the country and its food region open in Find recipes."""
+    for number, dish in enumerate(dishes[:3]):
+        country = dish.get("country") if isinstance(dish.get("country"), str) else None
+        node = TAX.node_for(country) if country else None
+        path = TAX.path(node) if node else []
+        region = path[-2] if len(path) > 2 else None   # the food region the country sits in (West Africa)
+        best = best_recipe_for(dish)
+        with st.container(border=True, key=f"walter-card-{key}-{number}"):
+            st.markdown(f"**{md_text(str(dish['name']))}**")
+            facts = [country or "", region.name if region else ""]
+            if best is not None:
+                minutes = best.get("minutes")
+                servings = best.get("servings")
+                facts += [f"{int(minutes)} min" if minutes is not None and pd.notna(minutes) else "",
+                          f"serves {servings:g}" if isinstance(servings, int | float) and pd.notna(servings) else "",
+                          f"recipe quality {int(best['quality_score'])}/100" if pd.notna(best.get("quality_score"))
+                          else ""]
+            st.caption(" · ".join(f for f in facts if f) or "Where it is from is not known yet")
+            view, save, place, cuisine = st.columns(4)
+            if best is not None:
+                recipe_id = str(best.get("recipe_id", best["recipe_name"]))
+                view.button("View recipe", key=f"walter-view-{key}-{number}", width="stretch", type="primary",
+                            on_click=open_from_walter, args=(recipe_id, str(dish["name"])))
+                saved = recipe_id in st.session_state.get("saved", {})
+                entry = {"name": str(dish["name"]), "lines": [f"From {country}" if country else "From Walter",
+                                                              *([str(best["url"])] if isinstance(best.get("url"), str)
+                                                                else [])]}
+                save.button("Saved" if saved else "Save", key=f"walter-save-{key}-{number}", width="stretch",
+                            on_click=toggle_saved, args=(recipe_id, entry),
+                            help="Kept in this browser. Favorites and collections come with accounts.")
+            else:
+                view.caption("No recipe that fits your profile yet")
+            if node:
+                place.button(f"Explore {country}", key=f"walter-country-{key}-{number}", width="stretch",
+                             on_click=go_to_place, args=(node,))
+            if region:
+                cuisine.button(f"Explore {region.name}", key=f"walter-cuisine-{key}-{number}", width="stretch",
+                               on_click=go_to_place, args=(region.slug,), help="The food region's dishes and recipes")
 
 
 def photo_for(row: pd.Series, dish: str) -> tuple[str, str, str] | None:
@@ -2878,6 +2953,11 @@ with st.container(key="walter-corner"), st.popover(f"Ask {WAITER}, your waiter")
     chef_panel()
     st.button("Change how I tell my stories", key="walter-corner-setup", width="stretch",
               on_click=st.session_state.update, kwargs={"walter_setup_open": True})
+opened = st.session_state.pop("walter_open", None)   # "View recipe" on one of Walter's cards
+if opened:
+    hit = load_recipes()[load_recipes()["recipe_id"].astype(str) == opened[0]]
+    if len(hit):
+        dish_page(hit.iloc[0], opened[1])
 
 # ---------- Footer: disclaimer and contributors ----------
 REPO = "https://github.com/Chloe-Tu2/The-EverFlavor-AI"

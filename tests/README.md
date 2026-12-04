@@ -19,6 +19,7 @@ are (about 30 seconds) and is skipped on GitHub. Run it after rerunning a notebo
 | `test_helpers.py` | Keys, reporting, charts, features, training weights, the recommender |
 | `test_pipeline.py` | `run_pipeline` end to end on tiny tables shaped like each source; refreshing the flags after a rule change (same rules: nothing changes), the rules fingerprint, split files without the refresh-only columns |
 | `test_quality_ranking.py` | The Recipe Quality Score (weights add to 100, only checked photos count) and the ranking rule: a better name match always first, then 70% relevance and 30% quality |
+| `test_walter_cards.py` | Walter's suggestions are cards: View recipe (the best recipe that passes the profile's checks), Save, Explore country, Explore its food region; the recipe page opens outside his popover |
 | `test_app_photos.py` | A photo never repeats down a list of recipes: a repeat shows the no-photo picture; a recipe's own page keeps its photo |
 | `test_app_landing.py` | The landing is guest-first: Continue as guest first and primary; Sign in and Sign up ask for nothing while there are no accounts |
 | `test_app_camera.py` | The camera is opt-in: drawn only in the Ingredient check after "Turn on the camera", with the why-and-limits note first |
