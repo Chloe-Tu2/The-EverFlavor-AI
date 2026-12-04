@@ -151,6 +151,17 @@ ART = ROOT / "design" / "pixel-art" / "assets"   # drawn by design/pixel-art/mak
 DATA_STATUS = data_status(ROOT / "data" / "processed", ROOT / "data" / "demo")
 DATA = DATA_STATUS["folder"] or ROOT / "data" / "processed"
 
+# Shown before the camera is turned on: why the ingredient check asks for it and the limits it keeps
+CAMERA_NOTE = (
+    "**About the camera.** The ingredient check can use your camera to take one photo of a food item, "
+    "so it can judge how fresh the item looks. Your browser asks for permission only after you press "
+    "\"Turn on the camera\", never before.\n\n"
+    "- It is used only here, in the Ingredient check, and only while it is turned on.\n"
+    "- Only the photo you take is used, and only for this check: it goes to this app to be checked, is kept "
+    "in memory, and is not saved, recorded or shared. The camera does not film or stream.\n"
+    "- You can turn it off at any time, or upload a photo instead without using the camera.\n"
+    "- You can also block the camera in your browser's site settings.")
+
 # The chef in kitchens without their own: the classic white-hat chef from the team's references
 # (design/pixel-art/make_chefs.py)
 DEFAULT_CHEF = "ref_classic_"
@@ -2660,7 +2671,19 @@ with fresh_tab:
         st.caption("Take a photo or upload one: one item, close up, in good light. For fish, photograph its eye. "
                    "Checks for now: " + ", ".join(i for i in ingredient_check.ITEMS if i != "fish eye")
                    + " and fish. The photo is not saved or sent anywhere.")
-        shot = st.camera_input("Take a photo", key="fresh-camera")
+        # The camera is opt-in: the browser asks for it only after the person presses the button here, never on
+        # page load (Streamlit draws every tab at once, so an ungated camera_input asked on the landing page).
+        shot = None
+        if not st.session_state.get("fresh-camera-on"):
+            st.markdown(CAMERA_NOTE)
+            if st.button("Turn on the camera", key="fresh-camera-start"):
+                st.session_state["fresh-camera-on"] = True
+                st.rerun()
+        else:
+            shot = st.camera_input("Take a photo", key="fresh-camera")
+            if st.button("Turn off the camera", key="fresh-camera-stop"):
+                st.session_state["fresh-camera-on"] = False
+                st.rerun()
         upload = st.file_uploader("Or upload a photo", type=["jpg", "jpeg", "png", "webp"], key="fresh-upload")
         photo = shot or upload
         if photo is not None:

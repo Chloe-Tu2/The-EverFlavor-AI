@@ -31,6 +31,7 @@ that saves anything.
 | **Saved recipes** (0.6.3 beta) | Kept only in the user's browser (local storage on their device), never sent to us. The user can turn remembering off, clear them, or download a backup. What the browser hands back is checked before use (`everflavor.saved_recipes`). Accounts with an email come after the beta. |
 | **Audit log** (`llm.ask_agent(..., audit_log=...)`) | Records only the time, model, reason and rules of each blocked answer, never the user's words. |
 | **Food photos** (separate photo PC) | Stay on that PC; not sent to outside services. |
+| **Camera** (Ingredient check) | Off until the user presses "Turn on the camera" in that tab, after a note on why it is used and its limits; the browser asks for permission only then. Only the photo taken is used, in memory, for that check: not saved, recorded or shared. The user can turn it off or upload a photo instead (2026-12-03, med27-coder). |
 | **Location** | Used in real time to find stores; not stored. |
 | **Laptop to photo PC** | Ollama talks over plain, unencrypted HTTP: only inside a home network, or through an encrypted tunnel (SSH or a VPN such as Tailscale); never open to the internet. |
 
