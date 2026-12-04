@@ -1,0 +1,36 @@
+label,level,maps_to,atlas_zone,atlas_region,confidence,method,within,note,status
+caribbean,area,Caribbean,Caribbean,Caribbean Islands,high,source label mapping,,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+central american,area,Central America,Latin America,Mexico & Central America,high,source label mapping,,The atlas region also holds Mexico,proposed (Claude 2026-12-03); team to confirm
+misc.: central america,area,Central America,Latin America,Mexico & Central America,high,source label mapping,,CulinaryDB's spelling of Central America,proposed (Claude 2026-12-03); team to confirm
+south american,area,South America,Latin America,South America,high,source label mapping,,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+south america,area,South America,Latin America,South America,high,source label mapping,,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+latin american,area,Latin America,Latin America,,medium,source label mapping,,Zone only: the label spans several atlas regions (and the source's Latin America includes the Caribbean; the atlas puts it in its own zone),proposed (Claude 2026-12-03); team to confirm
+asian,area,Asia,Asia,,high,source label mapping,,Zone only: the label names no region,proposed (Claude 2026-12-03); team to confirm
+south east asian,area,Southeast Asia,Asia,Southeast Asia,high,source label mapping,asian,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+southeast asian,area,Southeast Asia,Asia,Southeast Asia,high,source label mapping,asian,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+south east asia,area,Southeast Asia,Asia,Southeast Asia,high,source label mapping,asian,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+indian subcontinent,area,Indian subcontinent,Asia,South Asia,high,source label mapping,asian,The atlas's South Asia,proposed (Claude 2026-12-03); team to confirm
+south asian,area,Indian subcontinent,Asia,South Asia,high,source label mapping,asian,The atlas's South Asia,proposed (Claude 2026-12-03); team to confirm
+middle eastern,area,Middle East,Middle East & North Africa,,medium,source label mapping,,Zone only: the atlas zone also holds North Africa and the label names no single region (Levant; Arabian Peninsula; Anatolia...),proposed (Claude 2026-12-03); team to confirm
+middle east,area,Middle East,Middle East & North Africa,,medium,source label mapping,,As middle eastern,proposed (Claude 2026-12-03); team to confirm
+southwest asia (middle east),area,Middle East,Middle East & North Africa,,medium,source label mapping,asian,"Food.com's label for the Middle East; as middle eastern. Food.com files it under Asian (seen together on 1,147 recipes; to confirm on the site), so with asian it is the finer label",proposed (Claude 2026-12-03); team to confirm
+north african,area,North Africa,Middle East & North Africa,North Africa,high,source label mapping,african,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+west african,area,West Africa,Africa,West Africa,high,source label mapping,african,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+african,area,Africa,Africa,,medium,source label mapping,,Zone only; the atlas's Africa zone leaves North Africa to Middle East & North Africa while a source's African may include it,proposed (Claude 2026-12-03); team to confirm
+africa,area,Africa,Africa,,medium,source label mapping,,As african,proposed (Claude 2026-12-03); team to confirm
+european,area,Europe,Europe,,high,source label mapping,,Zone only: the label names no region,proposed (Claude 2026-12-03); team to confirm
+british isles,area,British Isles,Europe,British Isles,high,source label mapping,european,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+nordic,area,Nordic,Europe,Nordic Countries,high,source label mapping,european,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+scandinavian,area,Nordic,Europe,Nordic Countries,high,source label mapping,european,The atlas's Nordic Countries (Scandinavia is part of them),proposed (Claude 2026-12-03); team to confirm
+scandinavia,area,Nordic,Europe,Nordic Countries,high,source label mapping,european,As scandinavian,proposed (Claude 2026-12-03); team to confirm
+central europe,area,Central Europe,Europe,Central Europe,high,source label mapping,european,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+dach countries,area,DACH,Europe,Central Europe,high,source label mapping,european,"Germany, Austria and Switzerland: all three are in the atlas's Central Europe",proposed (Claude 2026-12-03); team to confirm
+eastern europe,area,Eastern Europe,Europe,Eastern Europe,high,source label mapping,european,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+australia & nz,area,Australia and New Zealand,Oceania,Australasia,high,source label mapping,,The atlas's Australasia,proposed (Claude 2026-12-03); team to confirm
+polynesian,area,Polynesia,Oceania,Polynesia,high,source label mapping,,The atlas region of the same name,proposed (Claude 2026-12-03); team to confirm
+southwestern u.s.,country,United States,North America,United States & Canada,high,cuisine label mapping,,Food.com's spelling of southwestern united states (Southwestern US),proposed (Claude 2026-12-03); team to confirm
+mediterranean,none,,,,,not mapped,,"Spans Europe, the Middle East and North Africa: no single atlas zone, so no link",proposed (Claude 2026-12-03); team to confirm
+world,none,,,,,not mapped,,Names no place,proposed (Claude 2026-12-03); team to confirm
+georgian,none,,,,,not mapped,,Ambiguous: the country Georgia or the US state,proposed (Claude 2026-12-03); team to confirm
+kosher,none,,,,,not mapped,,A diet; not a place,proposed (Claude 2026-12-03); team to confirm
+ramadan,none,,,,,not mapped,,An occasion; not a place,proposed (Claude 2026-12-03); team to confirm

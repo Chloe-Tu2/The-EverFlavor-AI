@@ -88,6 +88,33 @@ in the app, Walter's five questions, chat with the chef after its red-team tests
 final presentation, and a hosting decision: where the app runs and which data it may show); **2.0.0**, accounts
 and sharing (email accounts through a proven sign-in service, planned, not built).
 
+## Recipe connections: the model
+
+EverFlavor is a source-backed culinary atlas with recipes attached, not a recipe dump. Every recipe is connected
+up this chain:
+
+```text
+World -> Zone -> Region -> Country -> Cuisine -> Dish -> Recipe
+```
+
+**Principles** (foundation brief, med27-coder, 2026-12-03):
+
+- **Source-backed:** a link comes from what a source says (a country it gives, a cuisine label it uses), mapped by
+  a reviewed table ([data/reference/cuisine_labels.csv](data/reference/cuisine_labels.csv)).
+- **No guessing:** a regional label ("nordic", "caribbean") links a recipe to an atlas region, never to a country;
+  countries from a model are kept for review and not counted, and a country from a title word is rejected
+  (review item 45).
+- **Conflicts kept:** when labels disagree, both are recorded and nothing is chosen.
+- **Provenance:** every link says which evidence made it; every source has a tier and a licence
+  ([docs/sources.md](docs/sources.md)).
+- **Foundation first:** connecting, normalizing and completing the recipes we have comes before new sources,
+  recipe count or photos (order of work: [the planner](docs/plans/README.md)).
+
+**Live counters** (rebuilt by their scripts after each data change):
+[recipe connections](docs/audits/recipe_connections.md) (country-, region-backed, discoverable, trusted),
+[foundation baseline](docs/audits/foundation_baseline.md) (completeness, provenance, ingredients) and
+[atlas progress](#atlas-progress) below.
+
 <!-- ATLAS_DASHBOARD_START -->
 
 ## Atlas progress
