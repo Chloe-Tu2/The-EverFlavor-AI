@@ -25,11 +25,14 @@ from .flags import (
 from .preferences import drop_skipped
 
 __all__ = [
+    "RELEVANCE_WEIGHT",
     "SORT_ORDERS",
     "baseline_recommend",
     "fit_checks",
     "passes_safety_filter",
+    "rank_by_quality",
     "recipe_minutes",
+    "relevance",
     "what_blocks",
     "why_it_fits",
     "within_calories",
@@ -248,6 +251,12 @@ def baseline_recommend(
         elif "protein_g" in near.columns:
             results = near.sort_values("protein_g", ascending=False, kind="stable")
 
+    # Step 4b: The Recipe Quality Ranking Rule (docs/architecture/recipe_ranking.md), when the table has a
+    # quality_score: a better name match first, then 70% relevance (the chosen order) and 30% recipe quality.
+    # Ordering only: every candidate still goes through the same safety filter below.
+    if "quality_score" in results.columns and not results.empty:
+        results = rank_by_quality(results, calorie_target, sort_by)
+
     # Step 5: Safety filter, best candidates first, a chunk at a time until top_n pass
     all_avoid = tuple(avoid) + (("contains_gluten",) if gluten_free else ())
     chunk = max(1, top_n * 20)
@@ -268,6 +277,34 @@ def baseline_recommend(
                        checked, len(results), found, top_n)
 
     return pd.concat(safe_parts).head(top_n) if safe_parts else results.head(0)
+
+
+RELEVANCE_WEIGHT = 0.7   # med27-coder, 2026-12-03: search relevance 70%, recipe quality 30%
+
+
+def relevance(results: pd.DataFrame, calorie_target: float, sort_by: str = "calories") -> pd.Series:
+    """How well each recipe answers what was asked, 0 to 100, in the chosen order: closeness to the calorie
+    target (100 on target, 0 at a whole target away), or the share of recipes it beats on time or protein."""
+    if sort_by == "quickest":
+        return (1 - recipe_minutes(results).rank(pct=True, method="average").fillna(1.0)) * 100
+    if sort_by == "protein" and "protein_g" in results.columns:
+        return results["protein_g"].rank(pct=True, method="average").fillna(0.0) * 100
+    distance = (results["calories_per_serving"] - calorie_target).abs()
+    return (100 - 100 * distance / calorie_target).clip(lower=0, upper=100).fillna(0.0)
+
+
+def rank_by_quality(results: pd.DataFrame, calorie_target: float, sort_by: str = "calories") -> pd.DataFrame:
+    """Order recipes by the Recipe Quality Ranking Rule: a better name match always first (`name_match`: 2 the
+    dish's own name, 1 the name starts with the words, 0 contains them; set by the search), then 70% relevance and
+    30% `quality_score`. An image or a complete record never lifts a recipe over a better name match."""
+    score = RELEVANCE_WEIGHT * relevance(results, calorie_target, sort_by)         + (1 - RELEVANCE_WEIGHT) * results["quality_score"].fillna(0)
+    keys = {"_rank": score}
+    order = ["_rank"]
+    if "name_match" in results.columns:
+        keys["_match"] = results["name_match"].fillna(0)
+        order = ["_match", "_rank"]
+    return (results.assign(**keys).sort_values(order, ascending=False, kind="stable")
+            .drop(columns=list(keys)))
 
 
 def why_it_fits(avoid: Iterable[str] = (), diets: Iterable[str] = (), vegetarian: bool = False,

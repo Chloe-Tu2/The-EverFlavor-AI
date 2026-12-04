@@ -28,6 +28,7 @@ flowchart TB
 | Walter | Tells a dish's story and explains its flags from sourced notes; local models through Ollama | `waiter.py`, `dish_knowledge.py`, `llm.py`, `crew.py`, `agent_tools.py` | [src/everflavor/README.md](../../src/everflavor/README.md) |
 | Discovery and map | Recommendations, related dishes, places that sell a cuisine | `recommend.py`, `domain/services.py`, `places.py`, `stores.py` | [src/everflavor/README.md](../../src/everflavor/README.md) |
 | Safety engine | Decides, in plain code, which allergy, diet or screen a recipe breaks, how serious and how sure | `flags.py` ... `recommend.passes_safety_filter` | [safety_engine.md](safety_engine.md) |
+| Recipe ranking | Orders the recipes that pass: a better name match first, then 70% relevance and 30% the Recipe Quality Score (shown on each card) | `quality.py`, `recommend.rank_by_quality` | [recipe_ranking.md](recipe_ranking.md) |
 | Food Graph and taxonomy | Places, dish families, dishes, versions and recipes as one graph, each edge with its evidence | `domain/food_graph.py`, `domain/graph.py`, `taxonomy.py` | [domain/README.md](../../src/everflavor/domain/README.md) |
 | Domain entities | `Dish`, `Recipe`, `Ingredient`, `Place`: one owner per fact | `domain/entities.py`, `domain/loaders.py` | [domain/README.md](../../src/everflavor/domain/README.md) |
 | Knowledge assets | The committed tables and facts, each with its source and licence | `data/` | [data/README.md](../../data/README.md) |
