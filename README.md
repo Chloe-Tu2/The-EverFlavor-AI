@@ -88,6 +88,52 @@ in the app, Walter's five questions, chat with the chef after its red-team tests
 final presentation, and a hosting decision: where the app runs and which data it may show); **2.0.0**, accounts
 and sharing (email accounts through a proven sign-in service, planned, not built).
 
+## Recipe connections: the foundation (2026-12-03)
+
+Finding recipes is no longer the bottleneck: the live site has 198,273 recipes (plus 334 from the Wikibooks
+Cookbook), and the full local data 292,089. The work now is connecting them, with nothing guessed:
+
+```text
+World -> Region -> Country -> Cuisine -> Dish -> Recipe
+```
+
+Order of work (decided 2026-12-03, med27-coder): recipe to cuisine, cuisine to country, country to region,
+ingredient normalization, completeness audits, discoverability (filters), Walter's recipe knowledge, then new
+sources. Recipe count and photos are not goals now.
+
+Baseline on the live data (`scripts/knowledge/foundation_report.py`, run 2026-12-03; details in
+[docs/audits/foundation_baseline.md](docs/audits/foundation_baseline.md)):
+
+| Link | Recipes | Share |
+|---|---:|---:|
+| A cuisine the source names | 129,839 | 65.5% |
+| A country the source gives | 102,980 | 51.9% |
+| A region, through that country's place in the atlas tree | 102,980 | 51.9% |
+| A region the source names itself | 4,007 | 2.0% |
+| No country | 87,874 | 44.3% |
+| ... of which the source names a regional cuisine ("european", "caribbean", "nordic") | 52,380 | 26.4% |
+| ... of which the source gives no place at all | 35,494 | 17.9% |
+| Country from a model (7,314) or a title word (105): fail the criteria, kept apart (review item 45) | 7,419 | 3.7% |
+
+What the numbers say: the thin regions (Africa 1.3%, Oceania 0.4% of live recipes) are partly a
+**classification** gap, not only a recipe gap. Over half of the no-country recipes carry a regional cuisine label
+that can link them to a region of the atlas (West Africa, Nordic Countries, Southeast Asia) without inventing a
+country. The cuisine-label table that does this is the next step; every label's mapping is recorded with its
+method and waits for the team's review.
+
+The three foundation measures (definitions from the 2026-12-03 brief):
+
+| Measure | A recipe has | Live recipes today |
+|---|---|---:|
+| Discoverable | name, country, cuisine, region, source | measured with the cuisine-label table |
+| Cookable | ingredients, instructions, servings, times | 157 (the Mpichi recipes: the Kaggle Food.com copy is kept to facts only, and the other live sets have no written steps) |
+| Trusted | provenance, source tier, conflict status | measured with the cuisine-label table (conflict status is new) |
+
+Completeness score (share of ingredients, measurements, servings, prep time, cook time, instructions): **47.1**.
+Ingredients: 41,139 distinct names give 41,089 ids. The id already joins plain spellings ("tomato", "tomatoes",
+"fresh tomato"), but not varieties or aliases ("roma tomato" is its own id); canonical ingredients are proposed
+with their method and merged only after review.
+
 <!-- ATLAS_DASHBOARD_START -->
 
 ## Atlas progress
