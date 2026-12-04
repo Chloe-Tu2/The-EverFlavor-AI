@@ -622,7 +622,7 @@ uv pip install -r config/requirements-app.txt   # or pip install -r ...
 streamlit run app/app.py
 ```
 
-The browser opens at `http://localhost:8501` on a short welcome page; **Find a safe recipe** opens the kitchen.
+The browser opens at `http://localhost:8501` on a short welcome page; **Continue as guest** opens the kitchen (Sign in and Sign up say accounts come after the beta).
 
 **Which data it runs on.** With notebook 01's full data in `data/processed/` the app has all 291,755 recipes; on
 a fresh copy it falls back to the shared data in `data/demo/` (what the live site uses: 198,273 recipes we may
@@ -852,6 +852,7 @@ The-EverFlavor-AI/
 │   ├── test_restrictions.py, test_confidence.py, test_preparation.py, test_alcohol.py, test_recipe_check.py
 │   ├── test_domain.py, test_taxonomy.py, test_places.py, test_waiter.py, test_dish_*.py, test_*_photos.py
 │   ├── test_app_camera.py  # The camera asks only after the user turns it on
+│   ├── test_app_landing.py  # Guest first; Sign in and Sign up ask for nothing yet
 │   ├── test_app_art.py, test_app_contrast.py  # Every picture the app names is drawn; theme colours readable
 │   └── test_version.py      # The version, CHANGELOG and What's new agree
 ├── docs/
