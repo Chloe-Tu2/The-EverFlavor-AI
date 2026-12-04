@@ -1713,6 +1713,26 @@ def recipes_in_app() -> tuple[int, int]:
     return recipes, len(countries - {"Unknown"})
 
 
+ACCOUNT_PERKS = ("Your saved recipes on every device, not only this browser", "Favorites and your own recipe collections",
+                 "Your profile (foods to avoid, diet, calories) loaded when you sign in", "Recipe history and sharing")
+GUEST_CAN = ("Browse and search every recipe, checked against your profile", "Explore countries and their dishes",
+             "Check your own recipe line by line", "Ask Walter about a dish",
+             "Save recipes in this browser (they stay on this device)")
+
+
+@st.dialog("Accounts are coming after the beta")
+def accounts_soon(action: str) -> None:
+    """Sign In and Sign Up on the landing: guest-first for the beta (med27-coder, 2026-12-03). No account system
+    exists yet, so nothing is asked for or stored; this says what accounts will unlock and lets the visitor go on."""
+    st.markdown(f"**{action} is not open yet.** EverFlavor is in beta, and accounts come later, so nothing you "
+                "enter is stored by us. You can use everything below right now as a guest, no account needed.")
+    st.markdown("**As a guest you can:**\n" + "".join(f"\n- {item}" for item in GUEST_CAN))
+    st.markdown("**An account will add:**\n" + "".join(f"\n- {item}" for item in ACCOUNT_PERKS))
+    if st.button("Continue as guest", type="primary", key=f"guest-from-{action}"):
+        st.session_state["started"] = True
+        st.rerun()
+
+
 def landing() -> None:
     """What people see first (docs/plans/LANDING_PAGE.md, option A): the promise, one button into the app, how it
     works and how we check, drawn before the recipes load. The chef's "catch" is a fixed, reviewed fact from the
@@ -1720,8 +1740,16 @@ def landing() -> None:
     st.markdown('<p class="tagline">Allergies, religious and ethical diets, calorie goals: tell the chef once, and '
                 'every recipe is checked for you.</p>', unsafe_allow_html=True)
     with st.container(key="landing-start"):
-        st.button("Find a safe recipe", type="primary", key="start", on_click=st.session_state.update,
-                  kwargs={"started": True})
+        # Three ways in, guest first: people explore before any account is asked for (guest-first, 2026-12-03)
+        st.markdown("**Welcome to EverFlavor.** Explore the world's recipes, dishes and food history, checked for "
+                    "what you can eat. No account needed.")
+        guest, sign_in, sign_up = st.columns([2, 1, 1])
+        guest.button("Continue as guest", type="primary", key="start", on_click=st.session_state.update,
+                     kwargs={"started": True}, width="stretch")
+        if sign_in.button("Sign in", key="sign-in", width="stretch"):
+            accounts_soon("Sign in")
+        if sign_up.button("Sign up", key="sign-up", width="stretch"):
+            accounts_soon("Sign up")
         st.markdown('<div class="trust">' + "".join(
             f'<span class="chip"><span class="ico" style="background-image: url({art(icon)})"></span>{text}</span>'
             for icon, text in TRUST) + "</div>", unsafe_allow_html=True)

@@ -18,6 +18,7 @@ are (about 30 seconds) and is skipped on GitHub. Run it after rerunning a notebo
 | `test_everflavor.py` | Flags, diets, ingredient names: what each shared function promises |
 | `test_helpers.py` | Keys, reporting, charts, features, training weights, the recommender |
 | `test_pipeline.py` | `run_pipeline` end to end on tiny tables shaped like each source; refreshing the flags after a rule change (same rules: nothing changes), the rules fingerprint, split files without the refresh-only columns |
+| `test_app_landing.py` | The landing is guest-first: Continue as guest first and primary; Sign in and Sign up ask for nothing while there are no accounts |
 | `test_app_camera.py` | The camera is opt-in: drawn only in the Ingredient check after "Turn on the camera", with the why-and-limits note first |
 | `test_app_reload.py` | The app's fresh-code reload is safe when sessions start together: the stamp is set under one lock before any project import, and 12 sessions after one deploy all import cleanly |
 | `test_sources.py` | Download helpers, with fake network answers |
