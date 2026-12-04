@@ -372,6 +372,18 @@ optimize for trusted recipe knowledge. The order: (1) recipe normalization, (2) 
 provenance, (4) recipe search quality, (5) cultural context, (6) regional context, (7) recipe discovery,
 (8) additional collections. Image work, photo reviews and more collections pause until then. The USDA MyPlate download (an additional collection) is postponed under this order.
 
+Refined the same day (connecting recipes to the atlas): (1) cuisine label mapping, (2) country audit, (3) region
+audit, (4) provenance coverage, (5) ingredient normalization, (6) conflict tracking, (7) completeness. Rules: map
+existing evidence, never infer a missing country, never overwrite a conflict, keep provenance.
+
+- **Done (2026-12-03):** the cuisine-label table (`data/reference/cuisine_labels.csv`, proposed, team to confirm)
+  and `scripts/knowledge/recipe_connections.py`: region-backed recipes 102,980 to 117,121, country-backed 102,980
+  to 103,462, recipes with no country and no region 87,874 to 81,152; 4,858 conflicts recorded, none resolved
+  ([recipe_connections.md](../audits/recipe_connections.md)). Review item 45 answered and applied in the links.
+- **Next:** the team confirms the label table; the app's country pages and search read the links (model and
+  title-word countries out); region filters; ingredient aliases (proposed, never auto-merged); cookable recipes
+  (157 today).
+
 ### Priority order (med27-coder, 2026-12-02)
 
 A missing photo means a page without a picture; a bad recipe means a dish nobody can cook. So the order is now:

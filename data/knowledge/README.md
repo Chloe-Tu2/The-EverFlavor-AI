@@ -34,6 +34,10 @@ Facts the waiter may tell, collected from open sources, never invented (for the 
   Food.com from the Kaggle set labelled CC0: 124,968 recipes, facts only, no instructions
   (`scripts/knowledge/kaggle_cc0_recipes.py`). Sources and decisions: `docs/sources.md`,
   `docs/governance/public_data_policy.md`.
+- `recipe_geo_links.parquet`: each live recipe's links to the atlas (zone, region, country) with the evidence
+  for each, its source's labels and any conflict, from `scripts/knowledge/recipe_connections.py` with the label
+  table `data/reference/cuisine_labels.csv` (2026-12-03). Mapping only: no country is inferred. Counts in
+  `quality/recipe_connections.json` (`docs/audits/recipe_connections.md`).
 - `quality/recipe_debt.json`: recipe debt per atlas dish (recipe completion, phase 0): the gaps of its best linked
   recipe (ingredients, measurements, steps, servings, source time, source link), from
   `scripts/knowledge/recipe_debt.py` (`docs/audits/recipe_debt.md`). Counts and dish ids only, no recipe text.

@@ -1,0 +1,160 @@
+{
+ "built_on": "2026-12-03",
+ "by": "scripts/knowledge/recipe_connections.py",
+ "data": "data/demo",
+ "labels": "data/reference/cuisine_labels.csv",
+ "recipes": {
+  "all": 198273,
+  "culinarydb": 35325,
+  "foodcom_cc0": 124968,
+  "huggingface": 37823,
+  "mpichi": 157
+ },
+ "measures": {
+  "country backed by the source": {
+   "all": 102980,
+   "culinarydb": 26759,
+   "foodcom_cc0": 47579,
+   "huggingface": 28485,
+   "mpichi": 157
+  },
+  "country from a cuisine label (new)": {
+   "all": 482,
+   "culinarydb": 0,
+   "foodcom_cc0": 482,
+   "huggingface": 0,
+   "mpichi": 0
+  },
+  "country-backed (both)": {
+   "all": 103462,
+   "culinarydb": 26759,
+   "foodcom_cc0": 48061,
+   "huggingface": 28485,
+   "mpichi": 157
+  },
+  "region-backed (an atlas region)": {
+   "all": 117121,
+   "culinarydb": 34075,
+   "foodcom_cc0": 51063,
+   "huggingface": 31826,
+   "mpichi": 157
+  },
+  "zone only (a region of the world, no finer)": {
+   "all": 39873,
+   "culinarydb": 1250,
+   "foodcom_cc0": 37505,
+   "huggingface": 1118,
+   "mpichi": 0
+  },
+  "no geographic context": {
+   "all": 41279,
+   "culinarydb": 0,
+   "foodcom_cc0": 36400,
+   "huggingface": 4879,
+   "mpichi": 0
+  },
+  "country from a model: needs review, not counted": {
+   "all": 7314,
+   "culinarydb": 4457,
+   "foodcom_cc0": 0,
+   "huggingface": 2857,
+   "mpichi": 0
+  },
+  "country from a title word: rejected": {
+   "all": 105,
+   "culinarydb": 103,
+   "foodcom_cc0": 0,
+   "huggingface": 2,
+   "mpichi": 0
+  },
+  "conflict recorded": {
+   "all": 4858,
+   "culinarydb": 0,
+   "foodcom_cc0": 4403,
+   "huggingface": 455,
+   "mpichi": 0
+  },
+  "cuisine named by the source": {
+   "all": 162990,
+   "culinarydb": 35325,
+   "foodcom_cc0": 90987,
+   "huggingface": 36521,
+   "mpichi": 157
+  },
+  "discoverable (name, country, cuisine, region, source)": {
+   "all": 103462,
+   "culinarydb": 26759,
+   "foodcom_cc0": 48061,
+   "huggingface": 28485,
+   "mpichi": 157
+  },
+  "region-discoverable (name, region, source; no country)": {
+   "all": 13659,
+   "culinarydb": 7316,
+   "foodcom_cc0": 3002,
+   "huggingface": 3341,
+   "mpichi": 0
+  },
+  "cookable (ingredients, instructions, servings, times)": {
+   "all": 157,
+   "culinarydb": 0,
+   "foodcom_cc0": 0,
+   "huggingface": 0,
+   "mpichi": 157
+  },
+  "trusted (source tier, link to its page, no conflict)": {
+   "all": 158090,
+   "culinarydb": 0,
+   "foodcom_cc0": 120565,
+   "huggingface": 37368,
+   "mpichi": 157
+  }
+ },
+ "zones": {
+  "Europe": 61924,
+  "North America": 34354,
+  "Asia": 30435,
+  "Latin America": 17475,
+  "Middle East & North Africa": 5603,
+  "Caribbean": 3253,
+  "Africa": 2876,
+  "Oceania": 1074
+ },
+ "regions": {
+  "United States & Canada": 34354,
+  "Mediterranean Europe": 17189,
+  "Mexico & Central America": 14362,
+  "South Asia": 9641,
+  "East Asia": 7900,
+  "Western Europe": 5661,
+  "Southeast Asia": 5115,
+  "Central Europe": 4526,
+  "British Isles": 3621,
+  "Caribbean Islands": 3253,
+  "South America": 3113,
+  "Nordic Countries": 2954,
+  "North Africa": 1444,
+  "Eastern Europe": 1296,
+  "Australasia": 1062,
+  "Southern Africa": 444,
+  "Levant": 384,
+  "Anatolia": 348,
+  "Central Africa": 157,
+  "East Africa": 126,
+  "Mesopotamia": 110,
+  "West Africa": 49,
+  "Polynesia": 12
+ },
+ "before_after": {
+  "before": {
+   "country-backed": 102980,
+   "region-backed": 102980,
+   "no country and no region": 87874
+  },
+  "after": {
+   "country-backed": 103462,
+   "region-backed": 117121,
+   "no country and no region": 81152
+  }
+ }
+}
