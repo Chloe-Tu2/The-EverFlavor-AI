@@ -274,6 +274,7 @@ class Reply:
     reworded: bool = False   # True when a local model retold it (the facts are still the sources')
     lead: str = ""           # Walter's own lead-in for the tone ("Here's one to tell at the table:"), no facts
     tone: str = ""           # the tone the user just asked for ("make it funny"), for the app to remember
+    dishes: list[dict] = field(default_factory=list)   # dishes he suggests, for the app to show as cards to open
 
 
 @dataclass
@@ -382,7 +383,7 @@ def skill_recommendation(ctx: Context, preset: Preset) -> Reply:
         return Reply("I don't know other dishes from there yet.", "thinking", skill="recommendation")
     where = ctx.dish.get("region") or ctx.dish.get("country")
     lines = "; ".join(f"{d['name']}: {d['summary'][:110].rstrip('.')}" for d in others)
-    return Reply(f"Also from {where}, try {lines}.", "wink", ["Wikipedia"], skill="recommendation")
+    return Reply(f"Also from {where}, try {lines}.", "wink", ["Wikipedia"], skill="recommendation", dishes=others)
 
 
 @dataclass(frozen=True)

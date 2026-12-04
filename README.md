@@ -904,6 +904,7 @@ The-EverFlavor-AI/
 │   ├── test_app_camera.py  # The camera asks only after the user turns it on
 │   ├── test_app_landing.py  # Guest first; Sign in and Sign up ask for nothing yet
 │   ├── test_app_photos.py  # A photo never repeats down a list of recipes
+│   ├── test_walter_cards.py  # Walter's suggestions open the recipe, country or region in one click
 │   ├── test_quality_ranking.py  # Recipe Quality Score; name match first, then 70% relevance, 30% quality
 │   ├── test_app_art.py, test_app_contrast.py  # Every picture the app names is drawn; theme colours readable
 │   └── test_version.py      # The version, CHANGELOG and What's new agree
