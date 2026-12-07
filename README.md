@@ -36,7 +36,7 @@
 ## At a glance
 
 **Try it live:** [EverFlavor Kitchen](https://everflavor-ai-kitchen.streamlit.app/?theme=Mediterranean&hour=Evening&cook=Woman&use_clock=0&follow_cuisine=0&walter=Personal+Concierge&tone=Fun&retell=0&waiter=Walter)
-(free, no sign-up; beta).
+(free, no sign-up; beta). **Final presentation:** [slides](docs/presentation/README.md) (PowerPoint and PDF).
 
 What the app checks for you, 78 rules in all (`src/everflavor/restrictions.py`):
 
@@ -915,6 +915,7 @@ The-EverFlavor-AI/
 │   ├── governance/   # Data policy, approvals, licences, release checklist, scans, open questions for the team
 │   ├── plans/        # The planner (start here) and the finished plans
 │   ├── proposal/     # Capstone proposal slides and Phase 1-2 documents (PDF)
+│   ├── presentation/ # Capstone final presentation slides (PowerPoint and PDF)
 │   ├── flag_review/  # Blind 200-recipe samples per round, their labels, and the human decisions
 │   │                 # (flag_policies.csv, compound_ingredients_review.csv, human_signoff.csv)
 │   ├── CONTRIBUTING.md     # Working rules for every change (team and AI assistants)

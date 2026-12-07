@@ -18,4 +18,5 @@ What the project is, how the data was made, and the rules we work by.
 | [audits/](audits/README.md) | Read-only reports on the data: recipe to dish links, coverage and gaps |
 | [governance/](governance/README.md) | What may be public, who approves what, licences, releases, the secret and PII scans, and the open questions for the team |
 | [proposal/](proposal/) | The capstone proposal and the Phase 1-2 documents |
+| [presentation/](presentation/README.md) | The capstone final presentation slides (PowerPoint and PDF) |
 | [art/](art/) | Scripts that draw the README pictures (`ramen.py`, `flag_recall.py`) and their output |
